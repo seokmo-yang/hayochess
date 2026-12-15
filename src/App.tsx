@@ -75,16 +75,23 @@ export function App() {
   // 대국 세션 ID (새 대국/상대 전환 시 진행 중이던 비동기 AI 응답 무시용)
   const gameSessionRef = useRef<number>(0);
 
-  // 검색어로 필터링된 상대 목록
+  // 검색어로 필터링된 상대 목록 (한글/영문 및 공백 무시 검색 지원)
   const filteredPersonas = useMemo(() => {
     const q = searchQuery.trim().toLowerCase();
     if (!q) return personaList;
-    return personaList.filter(
-      (p) =>
-        p.name.toLowerCase().includes(q) ||
-        p.targetPlayer.toLowerCase().includes(q) ||
-        p.description.toLowerCase().includes(q),
-    );
+    const qCompact = q.replace(/\s+/g, '');
+    return personaList.filter((p) => {
+      const nameLower = p.name.toLowerCase();
+      const targetLower = p.targetPlayer.toLowerCase();
+      const descLower = p.description.toLowerCase();
+      return (
+        nameLower.includes(q) ||
+        nameLower.replace(/\s+/g, '').includes(qCompact) ||
+        targetLower.includes(q) ||
+        targetLower.replace(/\s+/g, '').includes(qCompact) ||
+        descLower.includes(q)
+      );
+    });
   }, [personaList, searchQuery]);
 
   // 초기 페르소나 카탈로그 로드 및 Stockfish 백그라운드 예열
@@ -425,7 +432,7 @@ export function App() {
 
   return (
     <div className="app-shell">
-      {/* 상단 헤더 */}
+      {/* 상단 헤더 (심플 타이틀) */}
       <header className="top-header">
         <div className="brand">
           <Swords size={22} className="brand-icon" />
@@ -433,25 +440,6 @@ export function App() {
             <h1>HayoChess</h1>
             <p>특정 기보(PGN) 상대의 스타일에 맞춰 연습하는 맞춤 AI 대국</p>
           </div>
-        </div>
-        <div className="header-actions">
-          <button
-            type="button"
-            className="icon-pill-btn"
-            onClick={() => setSoundEnabled((v) => !v)}
-            title={soundEnabled ? '소리 끄기' : '소리 켜기'}
-          >
-            {soundEnabled ? <Volume2 size={16} /> : <VolumeX size={16} />}
-            <span>{soundEnabled ? '소리 켜짐' : '음소거'}</span>
-          </button>
-          <button
-            type="button"
-            className="primary-btn"
-            onClick={() => setShowPersonaModal(true)}
-          >
-            <Plus size={17} />
-            새 상대 학습 (PGN)
-          </button>
         </div>
       </header>
 
@@ -498,7 +486,7 @@ export function App() {
             <Search size={15} className="search-icon" />
             <input
               type="text"
-              placeholder="상대 이름 검색 (예: Yang, Kim...)"
+              placeholder="상대 이름 검색 (예: 양하윤, 김도연, Yang...)"
               value={searchQuery}
               onChange={(e) => setSearchQuery(e.target.value)}
             />
@@ -519,7 +507,12 @@ export function App() {
                     onClick={() => handleSelectPersona(p)}
                   >
                     <div className="persona-card-top">
-                      <strong>{p.name}</strong>
+                      <div className="persona-name-wrap">
+                        <strong>{p.name}</strong>
+                        {p.targetPlayer && p.targetPlayer !== p.name && (
+                          <span className="persona-subname">{p.targetPlayer}</span>
+                        )}
+                      </div>
                       <span className={`source-tag ${p.source}`}>
                         {p.source === 'builtin' ? '기본 내장' : '이 기기'}
                       </span>
@@ -819,6 +812,27 @@ export function App() {
           </div>
         </aside>
       </main>
+
+      {/* 하단 도구 바 (소리 옵션 & 새 상대 학습) */}
+      <footer className="bottom-footer">
+        <button
+          type="button"
+          className="icon-pill-btn"
+          onClick={() => setSoundEnabled((v) => !v)}
+          title={soundEnabled ? '소리 끄기' : '소리 켜기'}
+        >
+          {soundEnabled ? <Volume2 size={16} /> : <VolumeX size={16} />}
+          <span>{soundEnabled ? '소리 켜짐' : '음소거'}</span>
+        </button>
+        <button
+          type="button"
+          className="primary-btn"
+          onClick={() => setShowPersonaModal(true)}
+        >
+          <Plus size={17} />
+          새 상대 학습 (PGN)
+        </button>
+      </footer>
 
       {showPersonaModal && (
         <PersonaManagerModal

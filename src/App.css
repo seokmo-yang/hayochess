@@ -215,9 +215,22 @@ textarea {
   gap: 6px;
 }
 
+.persona-name-wrap {
+  display: flex;
+  align-items: baseline;
+  gap: 6px;
+  min-width: 0;
+  flex-wrap: wrap;
+}
+
 .persona-card-top strong {
-  font-size: 0.92rem;
+  font-size: 0.94rem;
   color: var(--text-primary);
+}
+
+.persona-subname {
+  font-size: 0.72rem;
+  color: var(--text-secondary);
 }
 
 .source-tag {
@@ -1087,6 +1100,19 @@ textarea {
   color: #e2e8f0;
 }
 
+.bottom-footer {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  flex-wrap: wrap;
+  background: var(--bg-panel);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  padding: 12px 16px;
+  margin-top: 4px;
+}
+
 /* 태블릿 가로 (860px ~ 1179px): 왼쪽 큼직한 보드 + 오른쪽 탭 패널 2단 레이아웃 */
 @media (max-width: 1179px) {
   .main-layout {
@@ -1186,10 +1212,6 @@ textarea {
   }
 
   .brand p {
-    display: none;
-  }
-
-  .icon-pill-btn span {
     display: none;
   }
 

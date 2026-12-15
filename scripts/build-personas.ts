@@ -65,6 +65,11 @@ function main() {
 
   fs.mkdirSync(OUT_DIR, { recursive: true });
 
+  const mapPath = path.join(ROOT_DIR, 'scripts', 'name-ko-map.json');
+  const koNameMap: Record<string, string> = fs.existsSync(mapPath)
+    ? (JSON.parse(fs.readFileSync(mapPath, 'utf-8')) as Record<string, string>)
+    : {};
+
   const pgnFiles = fs
     .readdirSync(PLAYERS_DIR)
     .filter((f) => f.toLowerCase().endsWith('.pgn'))
@@ -80,6 +85,7 @@ function main() {
   for (let i = 0; i < pgnFiles.length; i++) {
     const fileName = pgnFiles[i];
     const fileBaseName = path.basename(fileName, path.extname(fileName));
+    const displayName = koNameMap[fileBaseName] ?? fileBaseName;
     const fullPath = path.join(PLAYERS_DIR, fileName);
     const pgnText = fs.readFileSync(fullPath, 'utf-8');
 
@@ -92,7 +98,7 @@ function main() {
 
     try {
       const profile: PersonaProfile = analyzePgnForPlayer(pgnText, targetPlayer, {
-        displayName: fileBaseName,
+        displayName,
       });
 
       let slug = toSafeSlug(fileBaseName);
