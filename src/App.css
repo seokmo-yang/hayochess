@@ -634,10 +634,58 @@ textarea {
 }
 
 /* 우측 분석/기보 패널 */
-.inspector-panel {
+.inspector-panel,
+.inspector-group-analysis {
   display: flex;
   flex-direction: column;
   gap: 12px;
+}
+
+/* 태블릿·모바일 전용 탭 바 (PC에서는 숨김) */
+.compact-tabs {
+  display: none;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 6px;
+  background: var(--bg-panel);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  padding: 5px;
+}
+
+.compact-tab-btn {
+  border: none;
+  background: transparent;
+  color: var(--text-secondary);
+  font-size: 0.82rem;
+  font-weight: 700;
+  padding: 9px 6px;
+  border-radius: var(--radius-sm);
+  cursor: pointer;
+  transition: background-color 0.15s, color 0.15s;
+}
+
+.compact-tab-btn.active {
+  background: var(--accent-strong);
+  color: #fff;
+}
+
+.color-badge {
+  font-size: 0.68rem;
+  font-weight: 700;
+  padding: 1px 5px;
+  border-radius: 4px;
+  flex-shrink: 0;
+}
+
+.color-badge.white {
+  background: #f1f5f9;
+  color: #0f172a;
+}
+
+.color-badge.black {
+  background: #0f172a;
+  color: #f1f5f9;
+  border: 1px solid rgba(203, 213, 225, 0.45);
 }
 
 .inspector-card {
@@ -1039,32 +1087,110 @@ textarea {
   color: #e2e8f0;
 }
 
-/* 태블릿·모바일 반응형 */
-@media (max-width: 1100px) {
+/* 태블릿 가로 (860px ~ 1179px): 왼쪽 큼직한 보드 + 오른쪽 탭 패널 2단 레이아웃 */
+@media (max-width: 1179px) {
   .main-layout {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(420px, 1fr) 330px;
+    grid-template-rows: auto 1fr;
+    gap: 12px 16px;
   }
 
   .board-section {
-    order: 1;
+    grid-column: 1;
+    grid-row: 1 / span 2;
   }
 
-  .sidebar-panel {
-    order: 2;
+  .compact-tabs {
+    display: grid;
+    grid-column: 2;
+    grid-row: 1;
   }
 
+  .sidebar-panel,
   .inspector-panel {
-    order: 3;
+    grid-column: 2;
+    grid-row: 2;
+  }
+
+  /* 선택된 탭에 해당하는 패널만 표시 */
+  .main-layout[data-compact-tab='opponents'] .inspector-panel {
+    display: none;
+  }
+
+  .main-layout[data-compact-tab='analysis'] .sidebar-panel,
+  .main-layout[data-compact-tab='analysis'] .inspector-group-moves {
+    display: none;
+  }
+
+  .main-layout[data-compact-tab='moves'] .sidebar-panel,
+  .main-layout[data-compact-tab='moves'] .inspector-group-analysis {
+    display: none;
   }
 
   .persona-list {
-    max-height: none;
+    max-height: 540px;
+  }
+
+  .moves-grid {
+    max-height: 460px;
+  }
+}
+
+/* 모바일 & 태블릿 세로 (859px 이하): 상단 보드 + 하단 탭 패널 1단 레이아웃 */
+@media (max-width: 859px) {
+  .main-layout {
+    grid-template-columns: 1fr;
+    grid-template-rows: auto auto auto;
+    gap: 12px;
+  }
+
+  .board-section {
+    grid-column: 1;
+    grid-row: 1;
+  }
+
+  .compact-tabs {
+    grid-column: 1;
+    grid-row: 2;
+    width: 100%;
+    max-width: 610px;
+    margin: 0 auto;
+  }
+
+  .sidebar-panel,
+  .inspector-panel {
+    grid-column: 1;
+    grid-row: 3;
+    width: 100%;
+    max-width: 610px;
+    margin: 0 auto;
+  }
+
+  .persona-list {
+    max-height: 360px;
+  }
+
+  .moves-grid {
+    max-height: 300px;
   }
 }
 
 @media (max-width: 600px) {
   .app-shell {
-    padding: 10px 10px 24px;
+    padding: 8px 10px 24px;
+    gap: 10px;
+  }
+
+  .top-header {
+    padding: 10px 12px;
+  }
+
+  .brand p {
+    display: none;
+  }
+
+  .icon-pill-btn span {
+    display: none;
   }
 
   .form-grid {

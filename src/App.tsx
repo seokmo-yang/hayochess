@@ -69,6 +69,8 @@ export function App() {
   const [showEvalBar, setShowEvalBar] = useState<boolean>(true);
   const [soundEnabled, setSoundEnabled] = useState<boolean>(true);
   const [copiedPgn, setCopiedPgn] = useState<boolean>(false);
+  // 태블릿·모바일(1179px 이하)용 탭 전환 상태
+  const [compactTab, setCompactTab] = useState<'opponents' | 'analysis' | 'moves'>('opponents');
 
   // 대국 세션 ID (새 대국/상대 전환 시 진행 중이던 비동기 AI 응답 무시용)
   const gameSessionRef = useRef<number>(0);
@@ -453,7 +455,38 @@ export function App() {
         </div>
       </header>
 
-      <main className="main-layout">
+      <main className="main-layout" data-compact-tab={compactTab}>
+        {/* 태블릿·모바일 전용 탭 바 (PC에서는 숨김) */}
+        <div className="compact-tabs" role="tablist" aria-label="패널 전환">
+          <button
+            type="button"
+            role="tab"
+            aria-selected={compactTab === 'opponents'}
+            className={`compact-tab-btn ${compactTab === 'opponents' ? 'active' : ''}`}
+            onClick={() => setCompactTab('opponents')}
+          >
+            상대 선택 ({filteredPersonas.length})
+          </button>
+          <button
+            type="button"
+            role="tab"
+            aria-selected={compactTab === 'analysis'}
+            className={`compact-tab-btn ${compactTab === 'analysis' ? 'active' : ''}`}
+            onClick={() => setCompactTab('analysis')}
+          >
+            스타일·난이도
+          </button>
+          <button
+            type="button"
+            role="tab"
+            aria-selected={compactTab === 'moves'}
+            className={`compact-tab-btn ${compactTab === 'moves' ? 'active' : ''}`}
+            onClick={() => setCompactTab('moves')}
+          >
+            대국 기보 ({moves.length})
+          </button>
+        </div>
+
         {/* 좌측: 연습 상대 목록 */}
         <aside className="sidebar-panel">
           <div className="panel-title-row">
@@ -665,93 +698,95 @@ export function App() {
 
         {/* 우측: 상대 스타일 DNA & 난이도 조절 & 기보 */}
         <aside className="inspector-panel">
-          {selectedPersona && (
-            <>
-              <div className="inspector-card">
-                <div className="panel-title-row">
-                  <h2>상대 스타일 분석</h2>
-                  <span className="muted-small">
-                    오프닝 {Object.keys(selectedPersona.openingBook).length}국면
-                  </span>
-                </div>
-                <div className="radar-wrap">
-                  <StyleRadarChart style={selectedPersona.style} size={205} />
+          <div className="inspector-group-analysis">
+            {selectedPersona && (
+              <>
+                <div className="inspector-card">
+                  <div className="panel-title-row">
+                    <h2>상대 스타일 분석</h2>
+                    <span className="muted-small">
+                      오프닝 {Object.keys(selectedPersona.openingBook).length}국면
+                    </span>
+                  </div>
+                  <div className="radar-wrap">
+                    <StyleRadarChart style={selectedPersona.style} size={205} />
+                  </div>
+
+                  {/* 대표 오프닝 */}
+                  {(selectedPersona.stats.topWhiteOpenings.length > 0 ||
+                    selectedPersona.stats.topBlackOpenings.length > 0) && (
+                    <div className="opening-summary">
+                      <h3>자주 두는 오프닝</h3>
+                      {selectedPersona.stats.topWhiteOpenings.slice(0, 2).map((op) => (
+                        <div key={`w-${op.moves}`} className="opening-row">
+                          <span className="color-badge white">백</span>
+                          <span className="opening-moves">{op.moves}</span>
+                          <span className="opening-count">{op.count}회</span>
+                        </div>
+                      ))}
+                      {selectedPersona.stats.topBlackOpenings.slice(0, 2).map((op) => (
+                        <div key={`b-${op.moves}`} className="opening-row">
+                          <span className="color-badge black">흑</span>
+                          <span className="opening-moves">{op.moves}</span>
+                          <span className="opening-count">{op.count}회</span>
+                        </div>
+                      ))}
+                    </div>
+                  )}
                 </div>
 
-                {/* 대표 오프닝 */}
-                {(selectedPersona.stats.topWhiteOpenings.length > 0 ||
-                  selectedPersona.stats.topBlackOpenings.length > 0) && (
-                  <div className="opening-summary">
-                    <h3>자주 두는 오프닝</h3>
-                    {selectedPersona.stats.topWhiteOpenings.slice(0, 2).map((op) => (
-                      <div key={`w-${op.moves}`} className="opening-row">
-                        <span className="piece-dot white" />
-                        <span className="opening-moves">{op.moves}</span>
-                        <span className="opening-count">{op.count}회</span>
-                      </div>
-                    ))}
-                    {selectedPersona.stats.topBlackOpenings.slice(0, 2).map((op) => (
-                      <div key={`b-${op.moves}`} className="opening-row">
-                        <span className="piece-dot black" />
-                        <span className="opening-moves">{op.moves}</span>
-                        <span className="opening-count">{op.count}회</span>
-                      </div>
-                    ))}
+                {/* 연습 난이도 미세 조절 */}
+                <div className="inspector-card">
+                  <h2>연습 난이도 조절</h2>
+                  <div className="slider-group">
+                    <div className="slider-label">
+                      <span>기력 보정 (실전 Elo {effectiveElo})</span>
+                      <strong>
+                        {eloOffset > 0 ? `+${eloOffset}` : eloOffset}
+                      </strong>
+                    </div>
+                    <input
+                      type="range"
+                      min={-400}
+                      max={400}
+                      step={50}
+                      value={eloOffset}
+                      onChange={(e) => setEloOffset(parseInt(e.target.value, 10))}
+                    />
+                    <p className="slider-help">
+                      AI의 실수 빈도와 수 읽기 깊이를 조절합니다. (<code>-</code>는 쉽게,{' '}
+                      <code>+</code>는 강하게)
+                      <br />
+                      <span className="slider-help-status">현재: {eloLevelHint}</span>
+                    </p>
                   </div>
-                )}
-              </div>
-
-              {/* 연습 난이도 미세 조절 */}
-              <div className="inspector-card">
-                <h2>연습 난이도 조절</h2>
-                <div className="slider-group">
-                  <div className="slider-label">
-                    <span>기력 보정 (실전 Elo {effectiveElo})</span>
-                    <strong>
-                      {eloOffset > 0 ? `+${eloOffset}` : eloOffset}
-                    </strong>
+                  <div className="slider-group">
+                    <div className="slider-label">
+                      <span>스타일 모방 강도</span>
+                      <strong>{Math.round(styleStrength * 100)}%</strong>
+                    </div>
+                    <input
+                      type="range"
+                      min={0}
+                      max={100}
+                      step={10}
+                      value={Math.round(styleStrength * 100)}
+                      onChange={(e) => setStyleStrength(parseInt(e.target.value, 10) / 100)}
+                    />
+                    <p className="slider-help">
+                      오프닝 이후 기보 주인의 습관(공격·교환·캐슬링 등)을 얼마나 강하게 반영할지
+                      정합니다.
+                      <br />
+                      <span className="slider-help-status">{styleStrengthHint}</span>
+                    </p>
                   </div>
-                  <input
-                    type="range"
-                    min={-400}
-                    max={400}
-                    step={50}
-                    value={eloOffset}
-                    onChange={(e) => setEloOffset(parseInt(e.target.value, 10))}
-                  />
-                  <p className="slider-help">
-                    AI의 실수 빈도와 수 읽기 깊이를 조절합니다. (<code>-</code>는 쉽게,{' '}
-                    <code>+</code>는 강하게)
-                    <br />
-                    <span className="slider-help-status">현재: {eloLevelHint}</span>
-                  </p>
                 </div>
-                <div className="slider-group">
-                  <div className="slider-label">
-                    <span>스타일 모방 강도</span>
-                    <strong>{Math.round(styleStrength * 100)}%</strong>
-                  </div>
-                  <input
-                    type="range"
-                    min={0}
-                    max={100}
-                    step={10}
-                    value={Math.round(styleStrength * 100)}
-                    onChange={(e) => setStyleStrength(parseInt(e.target.value, 10) / 100)}
-                  />
-                  <p className="slider-help">
-                    오프닝 이후 기보 주인의 습관(공격·교환·캐슬링 등)을 얼마나 강하게 반영할지
-                    정합니다.
-                    <br />
-                    <span className="slider-help-status">{styleStrengthHint}</span>
-                  </p>
-                </div>
-              </div>
-            </>
-          )}
+              </>
+            )}
+          </div>
 
           {/* 기보 기록 */}
-          <div className="inspector-card moves-card">
+          <div className="inspector-card moves-card inspector-group-moves">
             <div className="panel-title-row">
               <h2>대국 기보</h2>
               <button
