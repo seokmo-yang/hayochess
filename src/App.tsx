@@ -432,17 +432,6 @@ export function App() {
 
   return (
     <div className="app-shell">
-      {/* 상단 헤더 (심플 타이틀) */}
-      <header className="top-header">
-        <div className="brand">
-          <Swords size={22} className="brand-icon" />
-          <div>
-            <h1>HayoChess</h1>
-            <p>특정 기보(PGN) 상대의 스타일에 맞춰 연습하는 맞춤 AI 대국</p>
-          </div>
-        </div>
-      </header>
-
       <main className="main-layout" data-compact-tab={compactTab}>
         {/* 태블릿·모바일 전용 탭 바 (PC에서는 숨김) */}
         <div className="compact-tabs" role="tablist" aria-label="패널 전환">
@@ -813,25 +802,34 @@ export function App() {
         </aside>
       </main>
 
-      {/* 하단 도구 바 (소리 옵션 & 새 상대 학습) */}
+      {/* 하단 푸터 바 (브랜드 타이틀 + 소리 옵션 + 새 상대 학습) */}
       <footer className="bottom-footer">
-        <button
-          type="button"
-          className="icon-pill-btn"
-          onClick={() => setSoundEnabled((v) => !v)}
-          title={soundEnabled ? '소리 끄기' : '소리 켜기'}
-        >
-          {soundEnabled ? <Volume2 size={16} /> : <VolumeX size={16} />}
-          <span>{soundEnabled ? '소리 켜짐' : '음소거'}</span>
-        </button>
-        <button
-          type="button"
-          className="primary-btn"
-          onClick={() => setShowPersonaModal(true)}
-        >
-          <Plus size={17} />
-          새 상대 학습 (PGN)
-        </button>
+        <div className="brand">
+          <Swords size={22} className="brand-icon" />
+          <div>
+            <h1>HayoChess</h1>
+            <p>특정 기보(PGN) 상대의 스타일에 맞춰 연습하는 맞춤 AI 대국</p>
+          </div>
+        </div>
+        <div className="header-actions">
+          <button
+            type="button"
+            className="icon-pill-btn"
+            onClick={() => setSoundEnabled((v) => !v)}
+            title={soundEnabled ? '소리 끄기' : '소리 켜기'}
+          >
+            {soundEnabled ? <Volume2 size={16} /> : <VolumeX size={16} />}
+            <span>{soundEnabled ? '소리 켜짐' : '음소거'}</span>
+          </button>
+          <button
+            type="button"
+            className="primary-btn"
+            onClick={() => setShowPersonaModal(true)}
+          >
+            <Plus size={17} />
+            새 상대 학습 (PGN)
+          </button>
+        </div>
       </footer>
 
       {showPersonaModal && (
