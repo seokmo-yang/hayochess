@@ -161,8 +161,13 @@ function main() {
     }
   }
 
-  // 이름순 정렬 (단, Yang Ha Yoon 등 주요 선수를 찾기 쉽게 알파벳순 정렬)
-  catalog.sort((a, b) => a.name.localeCompare(b.name));
+  // 가나다순 정렬 (기본 샘플 2명은 맨 아래 배치)
+  catalog.sort((a, b) => {
+    const aSample = a.file === 'mikhail_tal.json' || a.file === 'capablanca.json' ? 1 : 0;
+    const bSample = b.file === 'mikhail_tal.json' || b.file === 'capablanca.json' ? 1 : 0;
+    if (aSample !== bSample) return aSample - bSample;
+    return a.name.localeCompare(b.name, 'ko-KR');
+  });
 
   fs.writeFileSync(
     path.join(OUT_DIR, 'catalog.json'),

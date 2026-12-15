@@ -694,6 +694,38 @@ export function App() {
                     <StyleRadarChart style={selectedPersona.style} size={205} />
                   </div>
 
+                  {/* 심층 스타일 요약 (기물 취향 & 전개 방향) */}
+                  {selectedPersona.deepStyle && (
+                    <div className="deep-style-summary">
+                      <div className="deep-chip-row">
+                        <span className="deep-chip">
+                          기물 취향:{' '}
+                          <strong>
+                            {selectedPersona.deepStyle.bishopOverKnight >= 58
+                              ? '비숍 선호'
+                              : selectedPersona.deepStyle.bishopOverKnight <= 42
+                                ? '나이트 선호'
+                                : '균형'}
+                          </strong>
+                        </span>
+                        <span className="deep-chip">
+                          주력 전개:{' '}
+                          <strong>
+                            {selectedPersona.deepStyle.flankPreference.kingside >=
+                              selectedPersona.deepStyle.flankPreference.queenside &&
+                            selectedPersona.deepStyle.flankPreference.kingside >=
+                              selectedPersona.deepStyle.flankPreference.center
+                              ? `킹사이드 (${selectedPersona.deepStyle.flankPreference.kingside}%)`
+                              : selectedPersona.deepStyle.flankPreference.queenside >=
+                                  selectedPersona.deepStyle.flankPreference.center
+                                ? `퀸사이드 (${selectedPersona.deepStyle.flankPreference.queenside}%)`
+                                : `중앙 (${selectedPersona.deepStyle.flankPreference.center}%)`}
+                          </strong>
+                        </span>
+                      </div>
+                    </div>
+                  )}
+
                   {/* 대표 오프닝 */}
                   {(selectedPersona.stats.topWhiteOpenings.length > 0 ||
                     selectedPersona.stats.topBlackOpenings.length > 0) && (

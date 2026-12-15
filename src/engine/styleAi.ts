@@ -1,5 +1,5 @@
 import { Chess } from 'chess.js';
-import { normalizeFen } from './pgnAnalyzer';
+import { normalizeFen, toNormalizedSquareIndex } from './pgnAnalyzer';
 import { stockfishService } from './stockfishService';
 import type {
   EngineCandidate,
@@ -7,9 +7,29 @@ import type {
   OpeningMoveStat,
   PersonaProfile,
   PieceColor,
+  PieceTypeKey,
 } from '../types/chess';
 
 const CENTER_SQUARES = new Set(['d4', 'd5', 'e4', 'e5']);
+
+/** 일반 체스 평균 기물별 이동 비율(%) — 개인 편차 계산 기준 */
+const BASELINE_PIECE_SHARE: Record<PieceTypeKey, number> = {
+  p: 27,
+  n: 18,
+  b: 16,
+  r: 16,
+  q: 13,
+  k: 10,
+};
+
+const PIECE_KO_NAME: Record<PieceTypeKey, string> = {
+  p: '폰',
+  n: '나이트',
+  b: '비숍',
+  r: '룩',
+  q: '퀸',
+  k: '킹',
+};
 
 export interface StyleAiOptions {
   /** 페르소나 추정 Elo에 더하거나 뺄 난이도 보정값 (예: -300 ~ +300) */
@@ -256,6 +276,85 @@ function scoreCandidateByStyle(
       '중앙 핵심 칸을 장악하려는 포지션 스타일 반영',
       '중앙 지배',
     );
+  }
+
+  // 7~10. 심층 스타일(v2): 조용한 중반 턴에서도 기보 주인의 고유 습관을 강하게 반영
+  const deep = persona.deepStyle;
+  if (deep) {
+    const movedPiece = moveRes.piece as PieceTypeKey;
+    const pieceKo = PIECE_KO_NAME[movedPiece];
+
+    // 7. 64칸 기물별 선호 배치 칸 히트맵 (Piece-Square Preference)
+    const normSq = toNormalizedSquareIndex(moveRes.to, aiColor);
+    const heat = deep.pieceSquareHeat[movedPiece]?.[normSq] ?? 0;
+    if (heat >= 35) {
+      const heatBonus = (heat - 25) * 0.52;
+      applyFeature(
+        heatBonus,
+        `기보에서 ${pieceKo}을(를) ${moveRes.to} 칸에 자주 배치하는 습관 반영`,
+        '배치 습관',
+      );
+    }
+
+    // 8. 기물별 활용 빈도 선호 (평균 대비 유독 자주 움직이는 기물 가산점)
+    const shareDiff =
+      (deep.pieceMoveShare[movedPiece] ?? BASELINE_PIECE_SHARE[movedPiece]) -
+      BASELINE_PIECE_SHARE[movedPiece];
+    if (Math.abs(shareDiff) >= 3) {
+      applyFeature(
+        shareDiff * 2.2,
+        `평소 ${pieceKo} 활용 비중이 높은 플레이 습관 반영`,
+        `${pieceKo} 선호`,
+      );
+    }
+
+    // 9. 비숍 vs 나이트 교환 취향
+    if (isCapture && (movedPiece === 'b' || movedPiece === 'n')) {
+      const captured = moveRes.captured;
+      if (movedPiece === 'b' && captured === 'n') {
+        // 비숍으로 나이트를 잡는 교환: 비숍 선호형은 기피(-), 나이트 선호형은 선호(+)
+        const delta = (50 - deep.bishopOverKnight) * 0.9;
+        applyFeature(
+          delta,
+          delta >= 0
+            ? '나이트를 중시해 비숍-나이트 교환을 선호하는 취향 반영'
+            : '비숍을 아끼고 유지하려는 기물 취향 반영',
+          delta >= 0 ? '나이트 선호' : '비숍 보존',
+        );
+      } else if (movedPiece === 'n' && captured === 'b') {
+        // 나이트로 비숍을 잡는 교환: 비숍 선호형은 선호(+), 나이트 선호형은 기피(-)
+        const delta = (deep.bishopOverKnight - 50) * 0.9;
+        applyFeature(
+          delta,
+          delta >= 0
+            ? '상대 비숍을 제거하고 내 비숍을 살리는 취향 반영'
+            : '나이트를 오래 살려두려는 기물 취향 반영',
+          delta >= 0 ? '비숍 우위' : '나이트 보존',
+        );
+      }
+    }
+
+    // 10. 전개 방향(측면) 선호도 (퀸사이드 a~c / 중앙 d~e / 킹사이드 f~h)
+    const destFile = moveRes.to.charCodeAt(0) - 97;
+    if (destFile <= 2) {
+      const diff = deep.flankPreference.queenside - 33;
+      if (Math.abs(diff) >= 4) {
+        applyFeature(
+          diff * 1.4,
+          '퀸사이드 측면 확장을 선호하는 전개 스타일 반영',
+          '퀸사이드 전개',
+        );
+      }
+    } else if (destFile >= 5) {
+      const diff = deep.flankPreference.kingside - 33;
+      if (Math.abs(diff) >= 4) {
+        applyFeature(
+          diff * 1.4,
+          '킹사이드 측면 공략을 선호하는 전개 스타일 반영',
+          '킹사이드 전개',
+        );
+      }
+    }
   }
 
   const scaledBonus = bonus * styleStrength;

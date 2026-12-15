@@ -713,6 +713,32 @@ textarea {
   justify-content: center;
 }
 
+.deep-style-summary {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.deep-chip-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  justify-content: center;
+}
+
+.deep-chip {
+  font-size: 0.74rem;
+  color: var(--text-secondary);
+  background: rgba(15, 23, 42, 0.55);
+  border: 1px solid var(--border-subtle);
+  padding: 4px 8px;
+  border-radius: 6px;
+}
+
+.deep-chip strong {
+  color: #e2e8f0;
+}
+
 .opening-summary h3 {
   margin: 0 0 6px;
   font-size: 0.8rem;

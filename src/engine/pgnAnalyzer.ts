@@ -1,16 +1,32 @@
 import { Chess } from 'chess.js';
 import type {
+  DeepStyleProfile,
   DetectedPlayer,
   OpeningBook,
   OpeningMoveStat,
   PersonaProfile,
   PieceColor,
+  PieceTypeKey,
   StyleDNA,
   TopOpeningSummary,
 } from '../types/chess';
 
-/** 오프닝북에 기록할 최대 반수(플라이) — 각 10수(20플라이) */
-const MAX_OPENING_PLIES = 20;
+/** 오프닝북에 기록할 최대 반수(플라이) — 초반 15수(30플라이)까지 기보 수순 기억 */
+const MAX_OPENING_PLIES = 30;
+
+const PIECE_TYPES: PieceTypeKey[] = ['p', 'n', 'b', 'r', 'q', 'k'];
+
+/**
+ * 칸 문자열(예: "c4")과 이동 주체 색상을 받아 "내 시점 기준 0~63 인덱스"로 정규화한다.
+ * 백: rank 1 -> row 0, rank 8 -> row 7
+ * 흑: rank 8 -> row 0, rank 1 -> row 7 (상하 반전으로 백/흑 기물 배치 패턴 통합 학습)
+ */
+export function toNormalizedSquareIndex(square: string, color: PieceColor): number {
+  const file = square.charCodeAt(0) - 97; // 0(a) ~ 7(h)
+  const rank = parseInt(square[1], 10); // 1 ~ 8
+  const row = color === 'w' ? rank - 1 : 8 - rank;
+  return row * 8 + file;
+}
 
 const CENTER_SQUARES = new Set(['d4', 'd5', 'e4', 'e5']);
 const EXTENDED_CENTER_SQUARES = new Set(['c4', 'c5', 'd4', 'd5', 'e4', 'e5', 'f4', 'f5']);
@@ -255,6 +271,29 @@ export function analyzePgnForPlayer(
   let earlyQueenTradeGames = 0;
   let gamesWithEnoughPliesForQueen = 0;
 
+  // 심층 스타일(v2) 누적 변수: 64칸 기물 배치 히트맵, 기물 활용 비율, 비숍/나이트 선호, 전개 방향
+  const pieceSquareCounts: Record<PieceTypeKey, number[]> = {
+    p: new Array<number>(64).fill(0),
+    n: new Array<number>(64).fill(0),
+    b: new Array<number>(64).fill(0),
+    r: new Array<number>(64).fill(0),
+    q: new Array<number>(64).fill(0),
+    k: new Array<number>(64).fill(0),
+  };
+  const pieceMoveCounts: Record<PieceTypeKey, number> = {
+    p: 0,
+    n: 0,
+    b: 0,
+    r: 0,
+    q: 0,
+    k: 0,
+  };
+  let flankQueensideMoves = 0;
+  let flankCenterMoves = 0;
+  let flankKingsideMoves = 0;
+  let bishopMinusKnightSum = 0;
+  let minorPieceSampleGames = 0;
+
   for (let gIdx = 0; gIdx < rawGames.length; gIdx++) {
     const raw = rawGames[gIdx];
     const whiteName = (raw.headers.White ?? '').trim();
@@ -385,6 +424,19 @@ export function analyzePgnForPlayer(
           centerMoves += 0.5;
         }
 
+        // 심층 스타일(v2): 64칸 기물별 배치 히트맵, 기물 이동 빈도, 전개 방향(퀸사이드/중앙/킹사이드)
+        const movedPiece = moveResult.piece as PieceTypeKey;
+        const normSqIdx = toNormalizedSquareIndex(moveResult.to, targetColor);
+        if (normSqIdx >= 0 && normSqIdx < 64) {
+          pieceSquareCounts[movedPiece][normSqIdx]++;
+        }
+        pieceMoveCounts[movedPiece]++;
+
+        const destFile = moveResult.to.charCodeAt(0) - 97; // 0(a)~7(h)
+        if (destFile <= 2) flankQueensideMoves++;
+        else if (destFile <= 4) flankCenterMoves++;
+        else flankKingsideMoves++;
+
         // 캐슬링 기록
         if (isCastleK || isCastleQ) {
           targetCastledSide = isCastleK ? 'k' : 'q';
@@ -434,6 +486,22 @@ export function analyzePgnForPlayer(
       if (queenTradedEarly) {
         earlyQueenTradeGames++;
       }
+
+      // 중반 이후 보드에 남아있는 비숍 vs 나이트 개수로 기물 보존 취향 측정
+      let remainingBishops = 0;
+      let remainingKnights = 0;
+      const finalBoard = chess.board();
+      for (let r = 0; r < 8; r++) {
+        for (let f = 0; f < 8; f++) {
+          const sqPiece = finalBoard[r][f];
+          if (sqPiece && sqPiece.color === targetColor) {
+            if (sqPiece.type === 'b') remainingBishops++;
+            else if (sqPiece.type === 'n') remainingKnights++;
+          }
+        }
+      }
+      bishopMinusKnightSum += remainingBishops - remainingKnights;
+      minorPieceSampleGames++;
     }
 
     // 대표 오프닝 수순 집계 (최대 6플라이)
@@ -507,6 +575,60 @@ export function analyzePgnForPlayer(
 
   const summaryText = options.description?.trim() || buildAutoDescription(style);
 
+  // 심층 스타일(v2) 정규화
+  const pieceSquareHeat: Record<PieceTypeKey, number[]> = {
+    p: new Array<number>(64).fill(0),
+    n: new Array<number>(64).fill(0),
+    b: new Array<number>(64).fill(0),
+    r: new Array<number>(64).fill(0),
+    q: new Array<number>(64).fill(0),
+    k: new Array<number>(64).fill(0),
+  };
+  const pieceMoveShare: Record<PieceTypeKey, number> = {
+    p: 0,
+    n: 0,
+    b: 0,
+    r: 0,
+    q: 0,
+    k: 0,
+  };
+
+  for (let i = 0; i < PIECE_TYPES.length; i++) {
+    const pt = PIECE_TYPES[i];
+    const counts = pieceSquareCounts[pt];
+    let maxVal = 0;
+    for (let sq = 0; sq < 64; sq++) {
+      if (counts[sq] > maxVal) maxVal = counts[sq];
+    }
+    if (maxVal > 0) {
+      for (let sq = 0; sq < 64; sq++) {
+        pieceSquareHeat[pt][sq] = Math.round((counts[sq] / maxVal) * 100);
+      }
+    }
+    pieceMoveShare[pt] = Math.round((pieceMoveCounts[pt] / movesDenom) * 100);
+  }
+
+  const avgBishopDiff =
+    minorPieceSampleGames > 0 ? bishopMinusKnightSum / minorPieceSampleGames : 0;
+  // avgBishopDiff가 +0.5 이상이면 강한 비숍 선호, -0.5 이하면 강한 나이트 선호
+  const bishopOverKnight = smoothScore(50 + avgBishopDiff * 55, minorPieceSampleGames, 50);
+
+  const flankTotal = Math.max(1, flankQueensideMoves + flankCenterMoves + flankKingsideMoves);
+  const qPct = Math.round((flankQueensideMoves / flankTotal) * 100);
+  const cPct = Math.round((flankCenterMoves / flankTotal) * 100);
+  const kPct = Math.max(0, 100 - qPct - cPct);
+
+  const deepStyle: DeepStyleProfile = {
+    pieceSquareHeat,
+    pieceMoveShare,
+    bishopOverKnight,
+    flankPreference: {
+      queenside: qPct,
+      center: cPct,
+      kingside: kPct,
+    },
+  };
+
   return {
     id: `persona_${Date.now()}_${Math.random().toString(36).slice(2, 7)}`,
     name: options.displayName?.trim() || targetPlayer.trim(),
@@ -516,6 +638,7 @@ export function analyzePgnForPlayer(
     gamesAnalyzed,
     estimatedElo,
     style,
+    deepStyle,
     openingBook,
     stats: {
       whiteGames,

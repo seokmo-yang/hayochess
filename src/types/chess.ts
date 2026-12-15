@@ -90,12 +90,38 @@ export interface PersonaSummary {
   file?: string;
 }
 
+export type PieceTypeKey = 'p' | 'n' | 'b' | 'r' | 'q' | 'k';
+
+/**
+ * 심층 스타일 프로파일 (v2):
+ * 조용한 중반 턴에서도 기보 주인의 고유한 기물 배치·취향·전개 방향을 재현하기 위한 통계 데이터
+ */
+export interface DeepStyleProfile {
+  /**
+   * 64칸 기물별 선호 도착 칸 히트맵 (0~100 정규화, 길이 64 배열).
+   * 인덱스 = row * 8 + file (백 기준 rank 1->8, 흑은 상하 반전하여 내 시점으로 통일)
+   */
+  pieceSquareHeat: Record<PieceTypeKey, number[]>;
+  /** 전체 착수 중 각 기물을 움직인 비율 (합계 ~100%) */
+  pieceMoveShare: Record<PieceTypeKey, number>;
+  /** 비숍 vs 나이트 보존 선호도 (0: 나이트 극선호 ~ 50: 중립 ~ 100: 비숍 극선호) */
+  bishopOverKnight: number;
+  /** 전개 방향(측면) 선호 비율 (퀸사이드 a~c / 중앙 d~e / 킹사이드 f~h, 합계 100) */
+  flankPreference: {
+    queenside: number;
+    center: number;
+    kingside: number;
+  };
+}
+
 /**
  * 학습된 기보 주인 프로필 (JSON 리소스 내보내기/불러오기 및 IndexedDB 저장 단위)
  */
 export interface PersonaProfile extends PersonaSummary {
   /** 스타일 DNA 벡터 */
   style: StyleDNA;
+  /** 심층 스타일 데이터 (64칸 기물 히트맵, 기물 취향, 전개 방향) */
+  deepStyle?: DeepStyleProfile;
   /** 오프닝 레퍼토리 트리 */
   openingBook: OpeningBook;
   /** 요약 통계 */
