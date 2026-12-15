@@ -3,6 +3,37 @@ import type { PersonaProfile, PersonaSummary } from '../types/chess';
 const DB_NAME = 'ChessStyleTrainerDB';
 const DB_VERSION = 1;
 const STORE_NAME = 'personas';
+const RECENT_STORAGE_KEY = 'hayochess_recent_opponents_v1';
+const MAX_RECENT_COUNT = 30;
+
+/**
+ * 최근 상대한 페르소나 ID 목록을 최신순으로 불러온다.
+ */
+export function loadRecentOpponentIds(): string[] {
+  try {
+    const raw = window.localStorage.getItem(RECENT_STORAGE_KEY);
+    if (!raw) return [];
+    const parsed = JSON.parse(raw);
+    if (!Array.isArray(parsed)) return [];
+    return parsed.filter((id): id is string => typeof id === 'string');
+  } catch {
+    return [];
+  }
+}
+
+/**
+ * 선택한 상대를 최근 사용 목록 최상단에 기록한다.
+ */
+export function recordRecentOpponentId(id: string): string[] {
+  const prev = loadRecentOpponentIds();
+  const next = [id, ...prev.filter((item) => item !== id)].slice(0, MAX_RECENT_COUNT);
+  try {
+    window.localStorage.setItem(RECENT_STORAGE_KEY, JSON.stringify(next));
+  } catch {
+    // 스토리지 접근 제한 환경 무시
+  }
+  return next;
+}
 
 /** 이미 로드한 내장/로컬 페르소나 상세 데이터 메모리 캐시 */
 const detailCache = new Map<string, PersonaProfile>();

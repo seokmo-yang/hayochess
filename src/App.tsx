@@ -26,6 +26,8 @@ import {
   exportPersonaSummaryToJson,
   loadAllPersonaSummaries,
   loadPersonaDetail,
+  loadRecentOpponentIds,
+  recordRecentOpponentId,
   saveLocalPersona,
 } from './storage/personaStorage';
 import { playMoveSound } from './utils/sound';
@@ -43,6 +45,7 @@ import type {
 export function App() {
   // 페르소나 목록(경량 요약) & 현재 선택된 상대 상세 데이터
   const [personaList, setPersonaList] = useState<PersonaSummary[]>([]);
+  const [recentIds, setRecentIds] = useState<string[]>(() => loadRecentOpponentIds());
   const [selectedPersonaId, setSelectedPersonaId] = useState<string>('');
   const [selectedPersona, setSelectedPersona] = useState<PersonaProfile | null>(null);
   const [searchQuery, setSearchQuery] = useState<string>('');
@@ -75,12 +78,26 @@ export function App() {
   // 대국 세션 ID (새 대국/상대 전환 시 진행 중이던 비동기 AI 응답 무시용)
   const gameSessionRef = useRef<number>(0);
 
-  // 검색어로 필터링된 상대 목록 (한글/영문 및 공백 무시 검색 지원)
+  // 최근 사용한 상대를 최상단에 배치하고, 검색어로 필터링된 상대 목록
   const filteredPersonas = useMemo(() => {
+    const recentOrder = new Map<string, number>();
+    for (let i = 0; i < recentIds.length; i++) {
+      recentOrder.set(recentIds[i], i);
+    }
+
+    const sorted = [...personaList].sort((a, b) => {
+      const aRank = recentOrder.get(a.id);
+      const bRank = recentOrder.get(b.id);
+      if (aRank !== undefined && bRank !== undefined) return aRank - bRank;
+      if (aRank !== undefined) return -1;
+      if (bRank !== undefined) return 1;
+      return 0;
+    });
+
     const q = searchQuery.trim().toLowerCase();
-    if (!q) return personaList;
+    if (!q) return sorted;
     const qCompact = q.replace(/\s+/g, '');
-    return personaList.filter((p) => {
+    return sorted.filter((p) => {
       const nameLower = p.name.toLowerCase();
       const targetLower = p.targetPlayer.toLowerCase();
       const descLower = p.description.toLowerCase();
@@ -92,9 +109,9 @@ export function App() {
         descLower.includes(q)
       );
     });
-  }, [personaList, searchQuery]);
+  }, [personaList, recentIds, searchQuery]);
 
-  // 초기 페르소나 카탈로그 로드 및 Stockfish 백그라운드 예열
+  // 초기 페르소나 카탈로그 로드 (마지막으로 상대한 사람을 자동 복원) 및 Stockfish 백그라운드 예열
   useEffect(() => {
     let active = true;
     loadAllPersonaSummaries().then(async (list) => {
@@ -103,11 +120,14 @@ export function App() {
       setIsLoadingPersonas(false);
 
       if (list.length > 0) {
-        const defaultTarget = list[0];
-        setSelectedPersonaId(defaultTarget.id);
+        const savedRecent = loadRecentOpponentIds();
+        const lastTarget =
+          (savedRecent.length > 0 ? list.find((p) => p.id === savedRecent[0]) : undefined) ??
+          list[0];
+        setSelectedPersonaId(lastTarget.id);
         setIsLoadingDetail(true);
         try {
-          const detail = await loadPersonaDetail(defaultTarget);
+          const detail = await loadPersonaDetail(lastTarget);
           if (active) {
             setSelectedPersona(detail);
           }
@@ -354,9 +374,10 @@ export function App() {
     }
   };
 
-  // 페르소나 선택 변경 (지연 로딩)
+  // 페르소나 선택 변경 (지연 로딩 + 최근 상대 기록)
   const handleSelectPersona = async (summary: PersonaSummary) => {
     setSelectedPersonaId(summary.id);
+    setRecentIds(recordRecentOpponentId(summary.id));
     setIsLoadingDetail(true);
     try {
       const detail = await loadPersonaDetail(summary);
@@ -373,6 +394,7 @@ export function App() {
     const updated = await loadAllPersonaSummaries();
     setPersonaList(updated);
     setSelectedPersonaId(persona.id);
+    setRecentIds(recordRecentOpponentId(persona.id));
     setSelectedPersona(persona);
     startNewGame(userColor, persona);
   };
@@ -502,9 +524,14 @@ export function App() {
                           <span className="persona-subname">{p.targetPlayer}</span>
                         )}
                       </div>
-                      <span className={`source-tag ${p.source}`}>
-                        {p.source === 'builtin' ? '기본 내장' : '이 기기'}
-                      </span>
+                      <div className="persona-tag-group">
+                        {recentIds.includes(p.id) && (
+                          <span className="source-tag recent">최근</span>
+                        )}
+                        <span className={`source-tag ${p.source}`}>
+                          {p.source === 'builtin' ? '기본 내장' : '이 기기'}
+                        </span>
+                      </div>
                     </div>
                     <p className="persona-card-desc">{p.description}</p>
                     <div className="persona-card-meta">
