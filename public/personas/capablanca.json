@@ -1,0 +1,60 @@
+{
+  "id": "builtin_capablanca",
+  "name": "카파블랑카 (안정·단순화 샘플)",
+  "description": "차분한 포지션 운영 · 빠른 퀸 교환·엔드게임 지향 · 견고한 캐슬링 수비 스타일",
+  "targetPlayer": "Capablanca, Jose Raul",
+  "source": "builtin",
+  "gamesAnalyzed": 120,
+  "estimatedElo": 1450,
+  "style": {
+    "aggression": 36,
+    "tradeTendency": 78,
+    "queenTradeAversion": 26,
+    "kingSafetyFocus": 88,
+    "tacticalSharpness": 44,
+    "centerControl": 84
+  },
+  "openingBook": {
+    "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq -": [
+      { "uci": "d2d4", "san": "d4", "count": 74, "wins": 48, "draws": 22, "losses": 4 },
+      { "uci": "e2e4", "san": "e4", "count": 36, "wins": 22, "draws": 12, "losses": 2 },
+      { "uci": "c2c4", "san": "c4", "count": 10, "wins": 6, "draws": 3, "losses": 1 }
+    ],
+    "rnbqkbnr/pppppppp/8/8/4P3/8/PPPP1PPP/RNBQKBNR b KQkq -": [
+      { "uci": "e7e5", "san": "e5", "count": 76, "wins": 42, "draws": 28, "losses": 6 },
+      { "uci": "c7c6", "san": "c6", "count": 18, "wins": 10, "draws": 6, "losses": 2 }
+    ],
+    "rnbqkbnr/pppppppp/8/8/3P4/8/PPP1PPPP/RNBQKBNR b KQkq -": [
+      { "uci": "d7d5", "san": "d5", "count": 66, "wins": 35, "draws": 26, "losses": 5 },
+      { "uci": "g8f6", "san": "Nf6", "count": 30, "wins": 16, "draws": 12, "losses": 2 }
+    ],
+    "rnbqkbnr/ppp1pppp/8/3p4/3P4/8/PPP1PPPP/RNBQKBNR w KQkq -": [
+      { "uci": "c2c4", "san": "c4", "count": 68, "wins": 44, "draws": 20, "losses": 4 },
+      { "uci": "g1f3", "san": "Nf3", "count": 14, "wins": 8, "draws": 5, "losses": 1 }
+    ],
+    "rnbqkbnr/ppp1pppp/8/3p4/2PP4/8/PP2PPPP/RNBQKBNR b KQkq -": [
+      { "uci": "e7e6", "san": "e6", "count": 60, "wins": 32, "draws": 24, "losses": 4 },
+      { "uci": "c7c6", "san": "c6", "count": 18, "wins": 9, "draws": 7, "losses": 2 }
+    ]
+  },
+  "stats": {
+    "whiteGames": 60,
+    "blackGames": 60,
+    "wins": 74,
+    "draws": 38,
+    "losses": 8,
+    "avgMovesPerGame": 44,
+    "kingsideCastleRate": 84,
+    "queensideCastleRate": 6,
+    "topWhiteOpenings": [
+      { "moves": "1.d4 d5 2.c4 e6 3.Nc3 Nf6", "color": "w", "count": 42, "winRate": 76 },
+      { "moves": "1.e4 e5 2.Nf3 Nc6 3.Bb5 a6", "color": "w", "count": 20, "winRate": 71 }
+    ],
+    "topBlackOpenings": [
+      { "moves": "1.d4 d5 2.c4 e6 3.Nc3 Nf6", "color": "b", "count": 38, "winRate": 68 },
+      { "moves": "1.e4 e5 2.Nf3 Nc6 3.Bb5 a6", "color": "b", "count": 28, "winRate": 65 }
+    ],
+    "confidence": "high"
+  },
+  "createdAt": "2026-01-01T00:00:00.000Z"
+}

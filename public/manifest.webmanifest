@@ -1,0 +1,17 @@
+{
+  "name": "HayoChess — 체스 스타일 트레이너",
+  "short_name": "HayoChess",
+  "description": "특정 기보(PGN) 상대의 스타일을 학습해 대국하는 체스 AI 연습 프로그램",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#0f172a",
+  "theme_color": "#1e293b",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

@@ -1,0 +1,496 @@
+[Event "I-Chess"]
+[Site "?"]
+[Date "2023.??.??"]
+[Round "?"]
+[White "Lee Kang Gun"]
+[Black "Chung Ji Won"]
+[Result "0-1"]
+[ECO "C24"]
+[PlyCount "150"]
+[EventDate "2023.??.??"]
+
+1. e4 e5 2. Nf3 Nc6 3. Bc4 Nf6 4. d3 d5 5. exd5 Nxd5 6. Bxd5 Qxd5 7. c4 Qd8 8.
+Nc3 Bg4 9. h3 Bh5 10. Be3 Nd4 11. g4 Bg6 12. Nxe5 Bc5 13. h4 h5 14. Nxg6 fxg6
+15. g5 Qd6 16. Bxd4 Qxd4 17. Qe2+ Kd7 18. O-O-O Rae8 19. Qf3 Kc8 20. Qd5 Qxf2
+21. Rdf1 Qe3+ 22. Kd1 Rd8 23. Re1 Qg3 24. Qe6+ Kb8 25. Kc2 Qxd3+ 26. Kc1 a6 27.
+Qe4 Qd2+ 28. Kb1 Rd4 29. Qc2 Qxc2+ 30. Kxc2 Rhd8 31. Rd1 Rxd1 32. Rxd1 Rf8 33.
+Ne4 Be7 34. Rd7 Bb4 35. a3 Ba5 36. Nc3 Bb6 37. Nd5 Bf2 38. Rxc7 Bxh4 39. Rxg7
+Bxg5 40. Rxg6 Bd8 41. Rh6 Rf5 42. Kb3 h4 43. Ne3 Rf3 44. Kb4 Rxe3 45. Rh8 Kc8
+46. a4 a5+ 47. Kb5 Rb3+ 48. Kc5 Rxb2 49. Kd6 Rd2+ 50. Ke6 Kc7 51. Rh7+ Kc6 52.
+Rh5 Re2+ 53. Kf5 Rc2 54. Rh6+ Kc5 55. Rh7 b6 56. Kg4 Rxc4+ 57. Kh3 Rxa4 58. Rd7
+Bg5 59. Rc7+ Kd6 60. Rg7 Bf6 61. Rg6 Ke6 62. Rg1 Rd4 63. Kh2 a4 64. Kh1 b5 65.
+Re1+ Kf7 66. Rc1 a3 67. Kh2 Rd2+ 68. Kh1 a2 69. Rg1 a1=Q 70. Rxa1 Bxa1 71. Kg1
+b4 72. Kf1 b3 73. Ke1 Rc2 74. Kf1 b2 75. Ke1 b1=Q# 0-1
+
+[Event "I-Chess"]
+[Site "?"]
+[Date "2023.??.??"]
+[Round "?"]
+[White "Jang Do Bin"]
+[Black "Lee Kang Gun"]
+[Result "0-1"]
+[ECO "C45"]
+[PlyCount "70"]
+[EventDate "2023.??.??"]
+
+1. e4 e5 2. Nf3 Nc6 3. d4 exd4 4. Nxd4 Nf6 5. Nxc6 bxc6 6. e5 Nh5 7. Qxh5 d6 8.
+exd6 cxd6 9. Qf3 Bb7 10. Qe4+ Qe7 11. Qxe7+ Bxe7 12. Bd3 c5 13. O-O O-O 14. Nc3
+a5 15. Re1 Rfe8 16. Be4 Bxe4 17. Nxe4 Rab8 18. Bg5 f6 19. Bf4 Rxb2 20. Bxd6
+Bxd6 21. Nxd6 Rxe1+ 22. Rxe1 h6 23. Re8+ Kh7 24. h3 Rxc2 25. Ne4 c4 26. g4 Rc1+
+27. Kg2 Re1 28. Nd6 Rxe8 29. Nxe8 c3 30. Nxf6+ gxf6 31. h4 c2 32. g5 hxg5 33.
+hxg5 c1=Q 34. gxf6 Qc6+ 35. f3 Qxf6 0-1
+
+[Event "I-Chess"]
+[Site "?"]
+[Date "2023.??.??"]
+[Round "?"]
+[White "Lee Kang Gun"]
+[Black "Cha Yu An"]
+[Result "0-1"]
+[ECO "C24"]
+[PlyCount "120"]
+[EventDate "2023.??.??"]
+
+1. e4 e5 2. Nf3 Nc6 3. Bc4 Nf6 4. d3 d5 5. exd5 Nxd5 6. Bxd5 Qxd5 7. Nc3 Qd8 8.
+O-O Bd6 9. d4 O-O 10. d5 Ne7 11. Nb5 Bg4 12. c4 e4 13. h3 exf3 14. hxg4 fxg2
+15. Kxg2 a6 16. Nxd6 cxd6 17. Re1 Re8 18. g5 Ng6 19. Bd2 Rxe1 20. Qxe1 Qe8 21.
+Qxe8+ Rxe8 22. Re1 Nf4+ 23. Kf3 Rxe1 24. Bxe1 Nd3 25. Bc3 Nc5 26. Bb4 Kf8 27.
+Ke3 Ke7 28. Kd4 b6 29. Bxc5 bxc5+ 30. Kc3 f6 31. gxf6+ gxf6 32. b4 cxb4+ 33.
+Kxb4 h5 34. Ka5 h4 35. Kxa6 h3 36. a4 h2 37. a5 h1=Q 38. Kb6 Qb1+ 39. Kc7 Qa2
+40. Kb6 Qxc4 41. a6 Qc5+ 42. Kb7 Qxd5+ 43. Kc7 Qe4 44. a7 Qa8 45. Kb6 d5 46. f4
+d4 47. f5 Qxa7+ 48. Kxa7 d3 49. Kb8 d2 50. Kc7 d1=Q 51. Kc6 Qd6+ 52. Kb5 Kd7
+53. Kc4 Qf4+ 54. Kc5 Qxf5+ 55. Kd4 Qe6 56. Kc5 f5 57. Kd4 f4 58. Kc5 f3 59. Kd4
+f2 60. Kc5 f1=Q 0-1
+
+[Event "I-Chess"]
+[Site "?"]
+[Date "2023.??.??"]
+[Round "?"]
+[White "Lee Kang Gun"]
+[Black "Clifton"]
+[Result "0-1"]
+[ECO "C07"]
+[PlyCount "116"]
+[EventDate "2023.??.??"]
+
+1. e4 e6 2. d4 d5 3. Nd2 c5 4. c3 Nc6 5. Bb5 a6 6. Bxc6+ bxc6 7. Ngf3 cxd4 8.
+cxd4 c5 9. e5 cxd4 10. Nxd4 Qg5 11. O-O Qxe5 12. N4f3 Qc7 13. Nb3 Bd6 14. Re1
+Ne7 15. Qd4 Nf5 16. Qa4+ Bd7 17. Qa5 Qxa5 18. Nxa5 f6 19. Nb7 Bb4 20. Bd2 Bxd2
+21. Nxd2 Rb8 22. Nc5 Rxb2 23. Nxd7 Kxd7 24. Nb3 Rc8 25. g4 Nh4 26. Rec1 Rxc1+
+27. Nxc1 d4 28. Nd3 Rc2 29. Nb4 Rc4 30. Nd3 e5 31. Rb1 e4 32. Nf4 Nf3+ 33. Kg2
+Ne5 34. Rb7+ Rc7 35. Rb4 Nc6 36. Rc4 d3 37. Rc1 Ne5 38. Rxc7+ Kxc7 39. Kf1 Nxg4
+40. Ne6+ Kd6 41. Nf4 Nxh2+ 42. Ke1 Nf3+ 43. Kd1 g5 44. Ng2 h5 45. Ne1 h4 46.
+Nxf3 exf3 47. Kd2 h3 48. Kxd3 h2 49. Ke4 h1=Q 50. a4 Qh4+ 51. Kxf3 Qxa4 52. Kg2
+Qg4+ 53. Kf1 Ke5 54. f3 Qxf3+ 55. Ke1 Qg2 56. Kd1 Kd4 57. Kc1 Kc3 58. Kd1 Qd2#
+0-1
+
+[Event "I-Chess"]
+[Site "?"]
+[Date "2023.??.??"]
+[Round "?"]
+[White "Kim Hyun Woo"]
+[Black "Lee Kang Gun"]
+[Result "1-0"]
+[ECO "C50"]
+[PlyCount "79"]
+[EventDate "2023.??.??"]
+
+1. e4 e5 2. Nf3 Nc6 3. Bc4 Nf6 4. d3 Bc5 5. Bg5 h6 6. Bh4 d6 7. h3 g5 8. Bg3
+Nh5 9. Bh2 Be6 10. Bxe6 fxe6 11. O-O d5 12. Nxe5 Nxe5 13. Bxe5 Rf8 14. Qxh5+
+Rf7 15. Qxh6 Qe7 16. d4 Bb6 17. Qh8+ Rf8 18. Qg7 Qxg7 19. Bxg7 Rf7 20. Be5 dxe4
+21. Re1 O-O-O 22. Rxe4 c5 23. c3 Bc7 24. Bxc7 Kxc7 25. Na3 cxd4 26. Nb5+ Kb6
+27. Nxd4 g4 28. Rxg4 e5 29. Rg6+ Kc5 30. Ne6+ Kd5 31. Nxd8 Rd7 32. Rd1+ Kc5 33.
+Rxd7 Kc4 34. Rc7+ Kd3 35. Rd6+ Kc2 36. Kf1 Kxb2 37. h4 Kxa2 38. Rxb7 a5 39. Ra6
+e4 40. Rxa5# 1-0
+
+[Event "I-Chess"]
+[Site "?"]
+[Date "2023.??.??"]
+[Round "?"]
+[White "Kim Dong Hyun"]
+[Black "Lee Kang Gun"]
+[Result "0-1"]
+[ECO "C50"]
+[PlyCount "66"]
+[EventDate "2023.??.??"]
+
+1. e4 e5 2. Nf3 Nc6 3. Bc4 Bc5 4. Nc3 d6 5. O-O Nf6 6. Ng5 d5 7. exd5 Na5 8.
+Bb5+ c6 9. dxc6 bxc6 10. Ba4 h6 11. Nge4 Bb6 12. Nxf6+ Qxf6 13. b4 Nb7 14. Ne4
+Qg6 15. Re1 Bg4 16. Bxc6+ Kf8 17. Re2 Bf3 18. g3 Bxe2 19. Qxe2 Qxc6 20. Ba3 Qa4
+21. Bb2 Qxc2 22. Rc1 Qxb2 23. Qa6 Qxc1+ 24. Kg2 Qc6 25. f3 f5 26. Nf2 Rd8 27.
+b5 Qd5 28. d3 Nc5 29. g4 Nxa6 30. bxa6 Qxa2 31. gxf5 Qxf2+ 32. Kh3 Qxf3+ 33.
+Kh4 Bf2# 0-1
+
+[Event "I-Chess"]
+[Site "?"]
+[Date "2023.??.??"]
+[Round "?"]
+[White "Choi Jeong Hyun"]
+[Black "Lee Kang Gun"]
+[Result "1-0"]
+[ECO "C55"]
+[PlyCount "79"]
+[EventDate "2023.??.??"]
+
+1. e4 e5 2. Nf3 Nc6 3. Bc4 Nf6 4. d3 Be7 5. O-O d6 6. c3 Bg4 7. Nbd2 O-O 8. Bb3
+a5 9. a4 h6 10. Re1 Qd7 11. Nf1 Be6 12. Ng3 d5 13. exd5 Nxd5 14. Nxe5 Nxe5 15.
+Rxe5 Bf6 16. Re1 Ne7 17. d4 b6 18. Bd2 Nf5 19. Ne4 Be7 20. Bf4 Bxb3 21. Qxb3 g5
+22. Be5 Rac8 23. Rad1 Qe6 24. Qxe6 fxe6 25. d5 exd5 26. Rxd5 c6 27. Rd7 Rcd8
+28. Red1 Nh4 29. Bc7 Rde8 30. Nd6 Bxd6 31. Bxd6 Rf6 32. h3 Rfe6 33. Rd2 Re1+
+34. Kh2 R1e2 35. Bg3 Rxd2 36. Rxd2 Nf5 37. Bc7 b5 38. axb5 Rc8 39. b6 Rxc7 40.
+bxc7 1-0
+
+[Event "I-Chess"]
+[Site "?"]
+[Date "2023.??.??"]
+[Round "?"]
+[White "Lee Kang Gun"]
+[Black "Clifton"]
+[Result "0-1"]
+[ECO "C07"]
+[PlyCount "34"]
+[EventDate "2023.??.??"]
+
+1. e4 e6 2. d4 d5 3. Nd2 c5 4. c3 Nc6 5. Ngf3 Qb6 6. Bd3 cxd4 7. c4 dxe4 8.
+Nxe4 f5 9. Ng3 Nf6 10. O-O Bd6 11. Re1 O-O 12. a3 f4 13. Ne2 e5 14. Nd2 Re8 15.
+f3 a5 16. Ne4 Nxe4 17. Bxe4 d3+ 0-1
+
+[Event "I-Chess"]
+[Site "?"]
+[Date "2023.??.??"]
+[Round "?"]
+[White "Chung Ji In"]
+[Black "Lee Kang Gun"]
+[Result "0-1"]
+[ECO "C55"]
+[PlyCount "76"]
+[EventDate "2023.??.??"]
+
+1. e4 e5 2. Nc3 Nc6 3. Nf3 Nf6 4. Bc4 Nxe4 5. Nxe4 d5 6. Bd3 dxe4 7. Bxe4 Bd6
+8. d4 O-O 9. Bg5 f6 10. Bd5+ Kh8 11. Be3 Ne7 12. Bc4 Nf5 13. Qd2 e4 14. Ng1
+Nxe3 15. Qxe3 Re8 16. Bb5 c6 17. Ba4 b5 18. Bb3 Be6 19. O-O-O Bxb3 20. axb3 Qc7
+21. Qh3 Bf4+ 22. Kb1 a5 23. Qg4 a4 24. b4 a3 25. b3 a2+ 26. Ka1 Be5 27. c3 Bxh2
+28. g3 Bxg1 29. Rhxg1 e3 30. Rg2 Ra3 31. Re1 Rxb3 32. Qh5 g6 33. Qh6 Rb1+ 34.
+Rxb1 axb1=Q+ 35. Kxb1 e2 36. Qh4 e1=Q+ 37. Kb2 Re2+ 38. Kb3 Qb1+ 0-1
+
+[Event "I-Chess"]
+[Site "?"]
+[Date "2023.??.??"]
+[Round "?"]
+[White "Lee Kang Gun"]
+[Black "Choi June Ho"]
+[Result "0-1"]
+[ECO "C51"]
+[PlyCount "56"]
+[EventDate "2023.??.??"]
+
+1. e4 e5 2. Nf3 Nc6 3. Bc4 Bc5 4. b4 Bxb4 5. c3 Bc5 6. d4 exd4 7. cxd4 Bb4+ 8.
+Nbd2 Nf6 9. Qe2 Bc3 10. Rb1 Nxd4 11. Nxd4 Bxd4 12. e5 Ng8 13. O-O d5 14. exd6+
+Kf8 15. dxc7 Qxc7 16. Ba3+ Bc5 17. Rfe1 Nf6 18. Bb5 Bf5 19. Bxc5+ Qxc5 20. Rbc1
+Qb4 21. Rc7 Rb8 22. Re7 g6 23. Qe5 Kg7 24. Bc4 Rhf8 25. Re2 Rbd8 26. Ne4 Rd1+
+27. Re1 Qxe1+ 28. Bf1 Qxf1# 0-1
+
+[Event "I-Chess"]
+[Site "?"]
+[Date "2023.??.??"]
+[Round "?"]
+[White "Lee Kang Gun"]
+[Black "Choi Yoon"]
+[Result "1-0"]
+[ECO "B08"]
+[PlyCount "91"]
+[EventDate "2023.??.??"]
+
+1. e4 d6 2. d4 Nf6 3. Nc3 g6 4. Nf3 Bg7 5. Be3 O-O 6. Qd2 Bg4 7. Be2 Bxf3 8.
+Bxf3 Nc6 9. d5 Ne5 10. Bh6 Nxf3+ 11. gxf3 Qd7 12. Bxg7 Kxg7 13. O-O-O b5 14. h4
+b4 15. Ne2 Qa4 16. Kb1 Rab8 17. Nf4 Rb6 18. c3 Ra6 19. Qd4 b3 20. axb3 Qa1+ 21.
+Kc2 Qa2 22. Rdg1 Rb6 23. b4 Ra6 24. Nh5+ Kg8 25. Nxf6+ exf6 26. Ra1 Qxa1 27.
+Rxa1 Rxa1 28. Qxf6 Rf1 29. Kb3 Rxf2 30. h5 gxh5 31. Qg5+ Kh8 32. Qxh5 Rg8 33.
+Qh4 Rxf3 34. Qe7 Rc8 35. e5 dxe5 36. Qxe5+ f6 37. Qd4 Ra8 38. d6 c6 39. d7 Rd8
+40. Qxa7 Rd3 41. Qb6 R8xd7 42. Qxc6 R3d6 43. Qa4 f5 44. b5 f4 45. Qxf4 Rb6 46.
+Qf8# 1-0
+
+[Event "Korean League"]
+[Site "?"]
+[Date "2023.??.??"]
+[Round "?"]
+[White "Lee Kang Gun"]
+[Black "Lee Sung Jun"]
+[Result "0-1"]
+[ECO "C52"]
+[PlyCount "62"]
+[EventDate "2023.??.??"]
+
+1. e4 e5 2. Nf3 Nc6 3. Bc4 Bc5 4. b4 Bxb4 5. c3 Ba5 6. d4 exd4 7. O-O Nge7 8.
+Nxd4 O-O 9. Ba3 d6 10. Kh1 Ne5 11. Bb3 Bg4 12. f3 Bh5 13. Bb2 c5 14. Ne2 c4 15.
+Ba4 Nd3 16. Qc2 Qb6 17. Ba3 Nf2+ 18. Kg1 Ng4+ 19. Nd4 Ne3 20. Qd2 Nxf1 21. Kxf1
+Nc6 22. Nf5 Rfd8 23. Bxd6 Bg6 24. Na3 Bxf5 25. Rb1 Qc5 26. Bxc5 Rxd2 27. exf5
+Bxc3 28. Rxb7 Na5 29. Nb1 Nxb7 30. Bc6 Rd1+ 31. Ke2 Rxb1 0-1
+
+[Event "Korean League"]
+[Site "?"]
+[Date "2023.??.??"]
+[Round "?"]
+[White "Yim Jay"]
+[Black "Lee Kang Gun"]
+[Result "1-0"]
+[ECO "C44"]
+[PlyCount "23"]
+[EventDate "2023.??.??"]
+
+1. e4 e5 2. Nf3 Nc6 3. d4 exd4 4. Bc4 Bc5 5. c3 dxc3 6. Bxf7+ Kxf7 7. Qd5+ Kf8
+8. Qxc5+ d6 9. Qxc3 Bg4 10. O-O Nf6 11. Re1 b6 12. Qxc6 1-0
+
+[Event "I-Chess"]
+[Site "?"]
+[Date "2023.??.??"]
+[Round "?"]
+[White "Lee Kang Gun"]
+[Black "Jee Seung Ho"]
+[Result "1-0"]
+[ECO "C55"]
+[PlyCount "41"]
+[EventDate "2023.??.??"]
+
+1. e4 e5 2. Nf3 Nc6 3. Bc4 Nf6 4. d4 exd4 5. e5 Ng4 6. O-O Bc5 7. h3 Ngxe5 8.
+Nxe5 Nxe5 9. Re1 d6 10. f4 Qe7 11. fxe5 dxe5 12. Kh1 b6 13. Qf3 Rb8 14. c3 Bb7
+15. Qh5 Bd6 16. cxd4 e4 17. Bg5 Qd7 18. Nc3 a6 19. Nxe4 Kf8 20. Nxd6 cxd6 21.
+Be7+ 1-0
+
+[Event "I-Chess"]
+[Site "?"]
+[Date "2023.??.??"]
+[Round "?"]
+[White "Jung Jin Uk"]
+[Black "Lee Kang Gun"]
+[Result "1-0"]
+[ECO "C44"]
+[PlyCount "50"]
+[EventDate "2023.??.??"]
+
+1. e4 e5 2. Nf3 Nc6 3. d4 exd4 4. Bc4 Na5 5. Qxd4 Nxc4 6. Qxc4 d6 7. Nc3 Be7 8.
+Bf4 Nf6 9. O-O-O Nh5 10. Qb5+ c6 11. Qxh5 Be6 12. Nd4 Qd7 13. Nxe6 Qxe6 14. Bg5
+Bf6 15. Bxf6 Qxf6 16. Qf5 Qh6+ 17. f4 O-O 18. Qg5 Qxg5 19. fxg5 Rad8 20. Rhe1
+Rfe8 21. Rd3 Re5 22. Red1 Rxg5 23. Rxd6 Rf8 24. g3 Rxg3 25. h4 f5 1-0
+
+[Event "I-Chess"]
+[Site "?"]
+[Date "2023.??.??"]
+[Round "?"]
+[White "Lee Kang Gun"]
+[Black "Ahn Tae Hyun"]
+[Result "0-1"]
+[ECO "C55"]
+[PlyCount "58"]
+[EventDate "2023.??.??"]
+
+1. e4 e5 2. Nf3 Nc6 3. Bc4 Nf6 4. d4 exd4 5. e5 Ng4 6. O-O Bc5 7. c3 dxc3 8.
+Nxc3 O-O 9. Bg5 Qe8 10. Nd5 Bb6 11. Nxb6 axb6 12. Re1 Nb4 13. Nd4 d5 14. Be2
+Nh6 15. Bxh6 gxh6 16. Qb3 c5 17. Bb5 Bd7 18. Qg3+ Kh8 19. Nf5 Rg8 20. Qc3 Bxb5
+21. e6+ d4 22. exf7 dxc3 23. Rxe8 Rgxe8 24. fxe8=Q+ Bxe8 25. bxc3 Nxa2 26. Nd6
+Bc6 27. Nc4 Ra6 28. Rxa2 Rxa2 29. Nd6 Ra1# 0-1
+
+[Event "I-Chess"]
+[Site "?"]
+[Date "2023.??.??"]
+[Round "?"]
+[White "Jang Seung Woo"]
+[Black "Lee Kang Gun"]
+[Result "1-0"]
+[ECO "C55"]
+[PlyCount "97"]
+[EventDate "2023.??.??"]
+
+1. e4 e5 2. Nf3 Nc6 3. Bc4 Nf6 4. Nc3 Bc5 5. d3 O-O 6. O-O Nd4 7. Na4 Be7 8.
+Nxe5 c6 9. c3 Ne6 10. b4 b5 11. Bxe6 fxe6 12. Nb2 a5 13. Qf3 d5 14. Nxc6 Qc7
+15. Nxe7+ Qxe7 16. Re1 Nxe4 17. Qe3 Nxc3 18. Nd1 Qxb4 19. Bd2 Nxd1 20. Rexd1
+Qe7 21. Qg3 b4 22. Re1 Bd7 23. d4 Rac8 24. Re5 Kh8 25. Rae1 Rc2 26. Bg5 Qf7 27.
+f3 Rxa2 28. R5e2 Rxe2 29. Rxe2 b3 30. Bc1 a4 31. Ba3 Rc8 32. Qe1 Bb5 33. Rb2
+Qf6 34. Qb4 Be8 35. Re2 Bd7 36. Qb7 Qxd4+ 37. Kf1 Qa1+ 38. Kf2 Qxa3 39. Qxd7
+Rg8 40. Qxe6 b2 41. Qf5 Qc5+ 42. Kg3 Qc1 43. Qd7 h6 44. Rxb2 Qxb2 45. Qxd5 a3
+46. Kg4 a2 47. f4 a1=Q 48. h4 h5+ 49. Qxh5# 1-0
+
+[Event "I-Chess"]
+[Site "?"]
+[Date "2023.??.??"]
+[Round "?"]
+[White "Kim Dan Ha"]
+[Black "Lee Kang Gun"]
+[Result "1/2-1/2"]
+[ECO "C55"]
+[PlyCount "54"]
+[EventDate "2023.??.??"]
+
+1. e4 e5 2. Nf3 Nc6 3. Bc4 Nf6 4. Nc3 Nxe4 5. Nxe4 d5 6. Bd3 dxe4 7. Bxe4 Bd6
+8. Bxc6+ bxc6 9. d3 O-O 10. O-O Re8 11. Be3 Bf5 12. d4 Rb8 13. b3 exd4 14. Nxd4
+Bd7 15. Re1 Bb4 16. Bd2 c5 17. Nf3 Bg4 18. Rxe8+ Qxe8 19. c3 Ba5 20. h3 Bh5 21.
+g4 Bg6 22. Qe1 f6 23. Qxe8+ Rxe8 24. Kf1 c6 25. Re1 Kf8 26. Rxe8+ Kxe8 27. Ke2
+Kd7 1/2-1/2
+
+[Event "I-Chess"]
+[Site "?"]
+[Date "2023.??.??"]
+[Round "?"]
+[White "Lee Kang Gun"]
+[Black "Browning"]
+[Result "1-0"]
+[ECO "C55"]
+[PlyCount "55"]
+[EventDate "2023.??.??"]
+
+1. e4 e5 2. Nf3 Nc6 3. Bc4 Nf6 4. d4 exd4 5. e5 Ng8 6. O-O d6 7. Bb5 a6 8.
+Bxc6+ bxc6 9. Qxd4 Bb7 10. Re1 Be7 11. exd6 cxd6 12. Qxg7 Qa5 13. Qxh8 Kd7 14.
+Qxh7 c5 15. Qf5+ Kd8 16. Nc3 Bf6 17. Bd2 Bxc3 18. Bxc3 Ne7 19. Rxe7 Qa4 20. Bf6
+Bxf3 21. Re4+ Kc7 22. Rxa4 Bxg2 23. Kxg2 Kc6 24. Qe4+ Kb5 25. Qxa8 Kxa4 26. Qb8
+Ka5 27. Bc3+ Ka4 28. Qe8# 1-0
+
+[Event "I-Chess"]
+[Site "?"]
+[Date "2023.??.??"]
+[Round "?"]
+[White "Lee Jae Jun"]
+[Black "Lee Kang Gun"]
+[Result "1-0"]
+[ECO "C58"]
+[PlyCount "68"]
+[EventDate "2023.??.??"]
+
+1. e4 e5 2. Nf3 Nc6 3. Bc4 Nf6 4. Ng5 d5 5. exd5 Na5 6. Bb5+ c6 7. dxc6 bxc6 8.
+Qf3 Bd7 9. Ba4 h6 10. Ne4 Nxe4 11. Qxe4 Qc7 12. O-O Bd6 13. b3 O-O 14. Ba3 f5
+15. Qh4 Nb7 16. Bxd6 Qxd6 17. Re1 Nc5 18. Qc4+ Be6 19. Qc3 Nxa4 20. bxa4 e4 21.
+d3 exd3 22. cxd3 Rf6 23. Nd2 Rg6 24. d4 Bxa2 25. Rxa2 Qd5 26. Qc4 Qxc4 27. Nxc4
+Rb8 28. Rb2 Rxb2 29. Nxb2 Rg4 30. Rd1 Re4 31. Kf1 Kf7 32. f3 Rh4 33. h3 Ke6 34.
+Kf2 Kd5 1-0
+
+[Event "I-Chess"]
+[Site "?"]
+[Date "2023.??.??"]
+[Round "?"]
+[White "Lee Kang Gun"]
+[Black "Jang Seo Jun"]
+[Result "1/2-1/2"]
+[ECO "C55"]
+[PlyCount "117"]
+[EventDate "2023.??.??"]
+
+1. e4 e5 2. Nf3 Nc6 3. Bc4 Nf6 4. d4 exd4 5. e5 Ne4 6. Nxd4 Nxd4 7. Qxd4 Ng5 8.
+Qf4 Ne6 9. Qf5 d5 10. Bd3 Nc5 11. Qh5 g6 12. Qf3 Nxd3+ 13. cxd3 Bg7 14. d4 O-O
+15. O-O f6 16. Qg3 fxe5 17. dxe5 Re8 18. Re1 Qd6 19. f4 Qb6+ 20. Kh1 Bf5 21.
+Nc3 c6 22. Qe3 d4 23. Qf3 dxc3 24. Qxc3 Qa6 25. Be3 b5 26. Bd4 Qb7 27. h3 c5
+28. Bxc5 Bxh3 29. Qxh3 Qd5 30. Qb3 Qxb3 31. axb3 a6 32. e6 Bxb2 33. Rad1 Bf6
+34. Bd4 Bxd4 35. Rxd4 Rad8 36. Rde4 h5 37. e7 Rd7 38. Re6 Kf7 39. Rxa6 Rexe7
+40. Rxe7+ Rxe7 41. Rb6 Re4 42. Rxb5 Rxf4 43. Rc5 Rb4 44. Rc3 Ke6 45. Kh2 g5 46.
+Rc5 Kf6 47. Rc3 Ke5 48. Rc5+ Kf6 49. Rc3 Ke6 50. Rc5 Kf6 51. Rc3 Rb5 52. Kh3
+Kf5 53. Kg3 Rb8 54. Kf3 g4+ 55. Ke3 h4 56. Rc5+ Kg6 57. Rc3 h3 58. gxh3 gxh3
+59. Kf2 1/2-1/2
+
+[Event "I-Chess"]
+[Site "?"]
+[Date "2023.??.??"]
+[Round "?"]
+[White "Chung Ji Won"]
+[Black "Lee Kang Gun"]
+[Result "0-1"]
+[ECO "C58"]
+[PlyCount "78"]
+[EventDate "2023.??.??"]
+
+1. e4 e5 2. Nf3 Nc6 3. Bc4 Nf6 4. Ng5 d5 5. exd5 Na5 6. Bb5+ c6 7. dxc6 bxc6 8.
+Qf3 Bb7 9. Bd3 Qd5 10. Ne4 Nxe4 11. Bxe4 Qd6 12. O-O Be7 13. Qf5 Bc8 14. Qh5 g6
+15. Qh6 Bf8 16. Qg5 f5 17. Bf3 f4 18. Re1 Bg7 19. Qxf4 Rf8 20. Qa4 Rxf3 21.
+Qxa5 Rf5 22. Qc3 Be6 23. d3 Kf7 24. Qd2 Rh5 25. g3 Bh3 26. Nc3 Bg4 27. Ne4 Qd8
+28. d4 Bf3 29. Qd3 Bxe4 30. Qxe4 Qd7 31. Qf3+ Rf5 32. Qg2 exd4 33. b3 Re8 34.
+Rf1 d3 35. cxd3 Bxa1 36. Be3 Bd4 37. Bxd4 Qxd4 38. h4 Qxd3 39. Qxc6 Rfe5 0-1
+
+[Event "Korean League"]
+[Site "?"]
+[Date "2023.??.??"]
+[Round "?"]
+[White "Byun Jun Seok"]
+[Black "Lee Kang Gun"]
+[Result "0-1"]
+[ECO "C55"]
+[PlyCount "132"]
+[EventDate "2023.??.??"]
+
+1. e4 e5 2. Nf3 Nc6 3. Bc4 Nf6 4. d3 Be7 5. O-O O-O 6. Be3 d6 7. c3 Be6 8. Bb3
+Qd7 9. Nbd2 Ng4 10. d4 Nxe3 11. fxe3 exd4 12. exd4 d5 13. exd5 Bxd5 14. c4 Bxf3
+15. Nxf3 Nxd4 16. Qxd4 Qxd4+ 17. Nxd4 Bc5 18. Rad1 Rad8 19. Rf4 Rxd4 20. Rdxd4
+Rd8 21. Kf1 Rxd4 22. Rf3 Rd2 23. Rf5 b6 24. Re5 Kf8 25. Ba4 Be7 26. Rb5 Bc5 27.
+a3 Rd3 28. b4 a6 29. Rxc5 bxc5 30. bxc5 Rxa3 31. Bc6 Ra5 32. Bb7 Rxc5 33. Bxa6
+Ke7 34. Kf2 Kd6 35. g4 Ke5 36. Kg3 f5 37. gxf5 Kxf5 38. h4 h5 39. Kf3 g5 40.
+Bc8+ Kf6 41. hxg5+ Kxg5 42. Be6 Re5 43. Bd5 Rf5+ 44. Kg3 h4+ 45. Kh3 Rxd5 46.
+cxd5 Kf5 47. Kxh4 Ke5 48. Kg3 Kxd5 49. Kf2 Kd4 50. Ke2 Kc3 51. Kd1 c5 52. Kc1
+c4 53. Kd1 Kb2 54. Kd2 c3+ 55. Kd3 c2 56. Kd4 c1=Q 57. Ke5 Qc4 58. Kf6 Qd5 59.
+Ke7 Qc6 60. Kd8 Qe6 61. Kc7 Kb3 62. Kb8 Qd7 63. Ka8 Kb4 64. Kb8 Kb5 65. Ka8 Kb6
+66. Kb8 Qb7# 0-1
+
+[Event "Korean League"]
+[Site "?"]
+[Date "2023.??.??"]
+[Round "?"]
+[White "Lee Kang Gun"]
+[Black "Kim Joo Yeon"]
+[Result "0-1"]
+[ECO "C52"]
+[PlyCount "60"]
+[EventDate "2023.??.??"]
+
+1. e4 e5 2. Nf3 Nc6 3. Bc4 Bc5 4. b4 Bxb4 5. c3 Ba5 6. d4 exd4 7. O-O Nf6 8.
+cxd4 Nxe4 9. Qa4 Bb6 10. Re1 d5 11. Bb5 Bd7 12. Ba3 a6 13. Bxc6 Bxc6 14. Qc2
+Qf6 15. Nc3 O-O-O 16. Ne5 Qxf2+ 17. Qxf2 Nxf2 18. Bc5 Ba5 19. Rac1 Bxc3 20.
+Rxc3 Ne4 21. Rf3 Nxc5 22. dxc5 f6 23. Nxc6 bxc6 24. Rfe3 d4 25. Re6 d3 26. Rxc6
+Rhe8 27. Rxe8 Rxe8 28. Rxa6 d2 29. c6 d1=Q+ 30. Kf2 Qe1+ 0-1
+
+[Event "Korean League"]
+[Site "?"]
+[Date "2023.??.??"]
+[Round "?"]
+[White "Choi Gyung Sook"]
+[Black "Lee Kang Gun"]
+[Result "0-1"]
+[ECO "C55"]
+[PlyCount "70"]
+[EventDate "2023.??.??"]
+
+1. e4 e5 2. Nf3 Nc6 3. d4 exd4 4. Bc4 Nf6 5. e5 Qe7 6. Qe2 d3 7. cxd3 d5 8.
+exd6 Qxe2+ 9. Kxe2 Bxd6 10. Nc3 O-O 11. Re1 Bg4 12. h3 Nd4+ 13. Kd2 Bxf3 14.
+Nb5 Nxb5 15. gxf3 Bb4+ 16. Kd1 Bxe1 17. Bxb5 c6 18. Bc4 Bxf2 19. Ke2 Bg3 20.
+Be3 Rfe8 21. Rg1 Bf4 22. Re1 Rxe3+ 23. Kf2 Rxe1 24. Kxe1 Re8+ 25. Kd1 Re3 26.
+b4 Rxf3 27. a4 Rf2 28. d4 Rd2+ 29. Ke1 Ne4 30. Kf1 Rf2+ 31. Ke1 Rd2 32. b5 Ng5
+33. bxc6 Nf3+ 34. Kf1 bxc6 35. a5 Bg3 0-1
+
+[Event "Korean League"]
+[Site "?"]
+[Date "2023.??.??"]
+[Round "?"]
+[White "Lee Kang Gun"]
+[Black "Lee Da Jung"]
+[Result "1/2-1/2"]
+[ECO "B01"]
+[PlyCount "36"]
+[EventDate "2023.??.??"]
+
+1. e4 d5 2. exd5 Qxd5 3. Nc3 Qa5 4. d4 Nf6 5. Nf3 c6 6. Bd3 Bd7 7. O-O e6 8.
+Bf4 h6 9. Re1 Be7 10. Re5 Qc7 11. Qd2 Bd6 12. Rae1 Bxe5 13. Rxe5 Qb6 14. Na4
+Qd8 15. Nc5 Qb6 16. Na4 Qd8 17. Nc5 Qb6 18. Na4 Qd8 1/2-1/2
+
+[Event "Korean League"]
+[Site "?"]
+[Date "2023.??.??"]
+[Round "?"]
+[White "Oh Se Jun"]
+[Black "Lee Kang Gun"]
+[Result "0-1"]
+[ECO "D50"]
+[PlyCount "81"]
+[EventDate "2023.??.??"]
+
+1. d4 d5 2. c4 e6 3. Nc3 Nf6 4. cxd5 exd5 5. Bg5 Bb4 6. e3 h6 7. Bh4 O-O 8. Bd3
+Nbd7 9. Nge2 c6 10. O-O Qc7 11. Bg3 Bd6 12. Nf4 Re8 13. Rc1 Qb6 14. Qc2 Nf8 15.
+Nfe2 Bxg3 16. Nxg3 Bd7 17. Na4 Qb4 18. a3 Qe7 19. Nc5 b6 20. Nxd7 N8xd7 21. Nf5
+Qd8 22. Qxc6 g6 23. Ng3 Re6 24. Qa4 Qe7 25. Rc7 Rd8 26. Rfc1 Ng4 27. Be2 Qh4
+28. Bxg4 Qxg4 29. Rxd7 Re5 30. Rxd8+ Kg7 31. dxe5 Qxa4 32. Rxd5 Qb3 33. Rd2 Qb5
+34. Ne2 Qxe5 35. Nd4 Qa5 36. Rdc2 Qa6 37. h3 f5 38. Rc7+ Kf6 39. R1c6+ Kg5 40.
+Rg7 Kh4 41. Rgxg6 0-1
+

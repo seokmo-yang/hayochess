@@ -1,0 +1,66 @@
+{
+  "id": "builtin_mikhail_tal",
+  "name": "미하일 탈 (공격형 샘플)",
+  "description": "공격적인 압박 · 퀸을 살려두는 복잡한 싸움 선호 · 날카로운 전술 성향 스타일",
+  "targetPlayer": "Tal, Mikhail",
+  "source": "builtin",
+  "gamesAnalyzed": 120,
+  "estimatedElo": 1500,
+  "style": {
+    "aggression": 90,
+    "tradeTendency": 42,
+    "queenTradeAversion": 86,
+    "kingSafetyFocus": 52,
+    "tacticalSharpness": 92,
+    "centerControl": 72
+  },
+  "openingBook": {
+    "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq -": [
+      { "uci": "e2e4", "san": "e4", "count": 88, "wins": 56, "draws": 22, "losses": 10 },
+      { "uci": "c2c4", "san": "c4", "count": 18, "wins": 10, "draws": 6, "losses": 2 },
+      { "uci": "g1f3", "san": "Nf3", "count": 14, "wins": 8, "draws": 4, "losses": 2 }
+    ],
+    "rnbqkbnr/pppppppp/8/8/4P3/8/PPPP1PPP/RNBQKBNR b KQkq -": [
+      { "uci": "c7c5", "san": "c5", "count": 62, "wins": 34, "draws": 18, "losses": 10 },
+      { "uci": "e7e5", "san": "e5", "count": 24, "wins": 12, "draws": 8, "losses": 4 },
+      { "uci": "c7c6", "san": "c6", "count": 10, "wins": 5, "draws": 3, "losses": 2 }
+    ],
+    "rnbqkbnr/pppppppp/8/8/3P4/8/PPP1PPPP/RNBQKBNR b KQkq -": [
+      { "uci": "g8f6", "san": "Nf6", "count": 70, "wins": 38, "draws": 20, "losses": 12 },
+      { "uci": "d7d5", "san": "d5", "count": 16, "wins": 7, "draws": 6, "losses": 3 }
+    ],
+    "rnbqkbnr/pp1ppppp/8/2p5/4P3/8/PPPP1PPP/RNBQKBNR w KQkq -": [
+      { "uci": "g1f3", "san": "Nf3", "count": 72, "wins": 46, "draws": 18, "losses": 8 },
+      { "uci": "b1c3", "san": "Nc3", "count": 12, "wins": 7, "draws": 3, "losses": 2 }
+    ],
+    "rnbqkbnr/pppp1ppp/8/4p3/4P3/8/PPPP1PPP/RNBQKBNR w KQkq -": [
+      { "uci": "g1f3", "san": "Nf3", "count": 64, "wins": 40, "draws": 16, "losses": 8 },
+      { "uci": "f2f4", "san": "f4", "count": 14, "wins": 9, "draws": 3, "losses": 2 }
+    ],
+    "rnbqkbnr/pp1ppppp/8/2p5/4P3/5N2/PPPP1PPP/RNBQKB1R b KQkq -": [
+      { "uci": "d7d6", "san": "d6", "count": 40, "wins": 22, "draws": 11, "losses": 7 },
+      { "uci": "b8c6", "san": "Nc6", "count": 24, "wins": 13, "draws": 7, "losses": 4 },
+      { "uci": "e7e6", "san": "e6", "count": 14, "wins": 8, "draws": 4, "losses": 2 }
+    ]
+  },
+  "stats": {
+    "whiteGames": 60,
+    "blackGames": 60,
+    "wins": 72,
+    "draws": 32,
+    "losses": 16,
+    "avgMovesPerGame": 36,
+    "kingsideCastleRate": 54,
+    "queensideCastleRate": 32,
+    "topWhiteOpenings": [
+      { "moves": "1.e4 c5 2.Nf3 d6 3.d4 cxd4", "color": "w", "count": 32, "winRate": 74 },
+      { "moves": "1.e4 e5 2.Nf3 Nc6 3.Bb5 a6", "color": "w", "count": 18, "winRate": 69 }
+    ],
+    "topBlackOpenings": [
+      { "moves": "1.e4 c5 2.Nf3 d6 3.d4 cxd4", "color": "b", "count": 29, "winRate": 64 },
+      { "moves": "1.d4 Nf6 2.c4 c5 3.d5 e6", "color": "b", "count": 21, "winRate": 61 }
+    ],
+    "confidence": "high"
+  },
+  "createdAt": "2026-01-01T00:00:00.000Z"
+}

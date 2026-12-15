@@ -1,0 +1,726 @@
+[Event "I-Chess"]
+[Site "?"]
+[Date "2025.??.??"]
+[Round "?"]
+[White "Joo E Ram"]
+[Black "Choe Ha Joon"]
+[Result "1-0"]
+[ECO "C54"]
+[PlyCount "57"]
+[EventDate "2025.??.??"]
+
+1. e4 e5 2. Nf3 Nc6 3. Bc4 Nf6 4. d3 Bc5 5. c3 d6 6. O-O O-O 7. h3 h6 8. Re1
+Re8 9. Nbd2 d5 10. exd5 Nxd5 11. Ne4 Bb6 12. Bxh6 Nxc3 13. bxc3 gxh6 14. Qd2
+Kg7 15. g4 f6 16. Kh2 Kh7 17. Nh4 Na5 18. Bf7 Rf8 19. Bg6+ Kg7 20. Ng3 Rh8 21.
+Ngf5+ Bxf5 22. gxf5 Nc4 23. Qe2 Nd6 24. Rg1 Rg8 25. Qh5 Kf8 26. Qxh6+ Ke7 27.
+Qh7+ Kf8 28. Bh5 Rxg1 29. Rxg1 1-0
+
+[Event "I-Chess"]
+[Site "?"]
+[Date "2025.??.??"]
+[Round "?"]
+[White "Choe Ha Joon"]
+[Black "Lee Chan Joo"]
+[Result "1-0"]
+[ECO "C79"]
+[PlyCount "47"]
+[EventDate "2025.??.??"]
+
+1. e4 e5 2. Nf3 Nc6 3. Bb5 a6 4. Ba4 Nf6 5. O-O d6 6. d4 Bd7 7. dxe5 Nxe5 8.
+Bxd7+ Nfxd7 9. Nxe5 Nxe5 10. f4 Nd7 11. c4 Be7 12. Nc3 c6 13. b3 O-O 14. Bb2 b5
+15. cxb5 axb5 16. a3 Nc5 17. b4 Nb7 18. Rc1 Bf6 19. Qe2 Re8 20. Rfe1 Qc7 21.
+Nd5 Qd8 22. Nxf6+ gxf6 23. Qg4+ Kh8 24. Qh4 1-0
+
+[Event "I-Chess"]
+[Site "?"]
+[Date "2025.??.??"]
+[Round "?"]
+[White "Choe Ha Joon"]
+[Black "Ra Sang Hyuk"]
+[Result "0-1"]
+[ECO "B13"]
+[PlyCount "136"]
+[EventDate "2025.??.??"]
+
+1. e4 c6 2. d4 d5 3. exd5 cxd5 4. Bd3 Nc6 5. c3 Nf6 6. Bf4 e6 7. Nf3 Bd6 8.
+Bxd6 Qxd6 9. O-O O-O 10. Re1 Re8 11. Ne5 Nd7 12. f4 Ndxe5 13. fxe5 Qe7 14. Qh5
+h6 15. Rf1 Rf8 16. h4 Bd7 17. g4 f6 18. Qg6 f5 19. gxf5 exf5 20. Qg3 g5 21.
+hxg5 Qxg5 22. Qxg5+ hxg5 23. Nd2 f4 24. Nf3 g4 25. Nh2 f3 26. Kf2 Rf7 27. Rg1
+Rg7 28. Rg3 Kf7 29. Rag1 Rag8 30. Ke3 Ke7 31. Nxf3 Kf8 32. Nh2 Ne7 33. Rf1+ Ke8
+34. Rf6 Rh8 35. Rf2 Rh3 36. Rfg2 Kf8 37. Rxh3 gxh3 38. Rxg7 Kxg7 39. Kf3 Kh6
+40. Kg3 Nf5+ 41. Bxf5 Bxf5 42. Nf3 Be6 43. Ng1 h2 44. Kxh2 Kg5 45. Kg3 Kh5 46.
+Nh3 Kh6 47. Kf4 Bxh3 48. b3 Kg7 49. c4 dxc4 50. bxc4 Be6 51. d5 Bc8 52. c5 Kf7
+53. Ke4 Ke7 54. Kd4 a6 55. Kc4 Kf7 56. Kb4 Kg6 57. Ka5 Kf5 58. e6 Bxe6 59. dxe6
+Kxe6 60. Kb6 Kd5 61. a3 a5 62. Kb5 Kd4 63. c6 bxc6+ 64. Kxc6 Kc4 65. Kb6 a4 66.
+Ka5 Kb3 67. Kb5 Kxa3 68. Kc4 Kb2 0-1
+
+[Event "I-Chess"]
+[Site "?"]
+[Date "2025.??.??"]
+[Round "?"]
+[White "Yun Ye Joon"]
+[Black "Choe Ha Joon"]
+[Result "0-1"]
+[ECO "C44"]
+[PlyCount "54"]
+[EventDate "2025.??.??"]
+
+1. e4 e5 2. Nf3 Nc6 3. d4 exd4 4. Bc4 Bc5 5. c3 Qe7 6. O-O dxc3 7. Nxc3 Ne5 8.
+Nxe5 Qxe5 9. Qf3 Nf6 10. Qd1 O-O 11. Qe2 d6 12. g3 Bg4 13. Qc2 Qh5 14. a3 Qh3
+15. Be2 Bxe2 16. Qxe2 Ng4 17. Qxg4 Qxg4 18. b4 Bd4 19. Bb2 Qf3 20. Rad1 Bxc3
+21. Bxc3 Qxc3 22. Ra1 c5 23. bxc5 dxc5 24. f3 c4 25. Kh1 Rfd8 26. f4 Rd2 27.
+Rac1 Qb2 0-1
+
+[Event "I-Chess"]
+[Site "?"]
+[Date "2025.??.??"]
+[Round "?"]
+[White "Shin Seo Jun"]
+[Black "Choe Ha Joon"]
+[Result "0-1"]
+[ECO "C44"]
+[PlyCount "84"]
+[EventDate "2025.??.??"]
+
+1. e4 e5 2. Nf3 Nc6 3. d4 exd4 4. Bc4 Bc5 5. c3 Qe7 6. cxd4 Qxe4+ 7. Be3 Bb4+
+8. Nc3 Nf6 9. Bxf7+ Ke7 10. a3 Bxc3+ 11. bxc3 Qg4 12. d5 Nd8 13. Bc5+ d6 14.
+O-O Kxf7 15. h3 Qg6 16. Qb3 Re8 17. Rfe1 Ne4 18. Bb4 a5 19. Nh4 Qf6 20. f3 Qxh4
+21. fxe4 axb4 22. Rf1+ Kg8 23. cxb4 Nf7 24. Qf3 Ng5 25. Qe2 Qxe4 26. Qh5 Qe3+
+27. Kh1 Bxh3 28. Rae1 Bxg2+ 29. Kxg2 Qd2+ 30. Rf2 Qxe1 31. Qxg5 Re2 32. Qf4
+Qxf2+ 33. Qxf2 Rxf2+ 34. Kxf2 Rxa3 35. Ke2 h5 36. Kf2 h4 37. Kg2 h3+ 38. Kh2
+Kf7 39. b5 Kg6 40. b6 cxb6 41. Kg1 Kh5 42. Kh2 Kg4 0-1
+
+[Event "I-Chess"]
+[Site "?"]
+[Date "2025.??.??"]
+[Round "?"]
+[White "Choe Ha Joon"]
+[Black "Choi June Ho"]
+[Result "1-0"]
+[ECO "B01"]
+[PlyCount "111"]
+[EventDate "2025.??.??"]
+
+1. e4 d5 2. exd5 Qxd5 3. Nc3 Qa5 4. d4 Nf6 5. Bd2 c6 6. Nf3 Bf5 7. Bc4 e6 8.
+O-O Bb4 9. a3 Bxc3 10. Bxc3 Qc7 11. Bd2 O-O 12. Ne5 Nbd7 13. Bf4 Qd8 14. Re1
+Nd5 15. Bg3 Nxe5 16. Bxe5 Qg5 17. Bg3 Nf6 18. f3 Nh5 19. Be5 Nf4 20. g3 Nd5 21.
+Qe2 h6 22. Bb3 Rfd8 23. c4 Ne7 24. Rad1 Rd7 25. h4 Qg6 26. g4 f6 27. Bf4 e5 28.
+h5 Qf7 29. dxe5 Rxd1 30. Rxd1 fxe5 31. Qxe5 Be6 32. Re1 Bxc4 33. Bxc4 Qxc4 34.
+Bxh6 gxh6 35. Qxe7 Qd4+ 36. Kh1 Qf4 37. Qe6+ Kh7 38. Qe4+ Qxe4 39. Rxe4 Kg8 40.
+Kg2 Rd8 41. Re2 Kf7 42. Kg3 Rd3 43. Kf4 Rd5 44. Re4 a6 45. b4 a5 46. Ke3 axb4
+47. axb4 c5 48. bxc5 Rxc5 49. Rb4 b5 50. f4 Kf6 51. Kd4 Rc1 52. Rxb5 Rd1+ 53.
+Ke3 Rg1 54. Rf5+ Kg7 55. g5 hxg5 56. Rxg5+ 1-0
+
+[Event "Cheonan"]
+[Site "?"]
+[Date "2025.??.??"]
+[Round "?"]
+[White "Choe Ha Joon"]
+[Black "Park Gwan Yong"]
+[Result "1-0"]
+[ECO "B13"]
+[PlyCount "71"]
+[EventDate "2025.??.??"]
+
+1. e4 c6 2. d4 d5 3. exd5 cxd5 4. Bd3 Nc6 5. c3 Nf6 6. Bf4 Bg4 7. Qb3 Qd7 8.
+Nd2 e6 9. Ngf3 a6 10. Qb6 Be7 11. Bc7 O-O 12. Bc2 Rfc8 13. Bg3 Nh5 14. Ne5 Nxe5
+15. Bxe5 f6 16. h3 fxe5 17. hxg4 Nf6 18. g5 Ng4 19. Bxh7+ Kf8 20. Bf5 Rc6 21.
+Qb3 exf5 22. Rh8+ Kf7 23. Rxa8 exd4 24. cxd4 Bxg5 25. Nf3 Bh6 26. Kf1 Re6 27.
+Ra7 Kf6 28. Rxb7 Qe8 29. Rb8 Qh5 30. Kg1 Nxf2 31. Rf8+ Kg6 32. Qxd5 Qh1+ 33.
+Kxf2 Be3+ 34. Ke2 Qxg2+ 35. Kd3 Rf6 36. Nh4+ 1-0
+
+[Event "Cheonan"]
+[Site "?"]
+[Date "2025.??.??"]
+[Round "?"]
+[White "Choe Ha Joon"]
+[Black "Lee Yun Seo"]
+[Result "1-0"]
+[ECO "C10"]
+[PlyCount "91"]
+[EventDate "2025.??.??"]
+
+1. e4 e6 2. d4 d5 3. Nd2 dxe4 4. Nxe4 Be7 5. Nf3 Nf6 6. Nxf6+ Bxf6 7. c3 O-O 8.
+Bd3 Nc6 9. Bf4 Re8 10. O-O Bd7 11. Re1 Ne7 12. Be5 Bxe5 13. Nxe5 Nd5 14. Bxh7+
+Kf8 15. Qh5 Re7 16. Bg6 Re8 17. Bxf7 Nf6 18. Qh8+ Ke7 19. Qxg7 Kd6 20. Bxe8
+Bxe8 21. Nf7+ Bxf7 22. Qxf7 Qe7 23. Qxe7+ Kxe7 24. Re2 Re8 25. Rae1 Kd7 26. f4
+Nh5 27. f5 Nf4 28. Rxe6 Nxe6 29. Rxe6 Rxe6 30. fxe6+ Kxe6 31. g4 Kf6 32. h4 b6
+33. Kf2 a5 34. Ke3 b5 35. Kf4 b4 36. h5 bxc3 37. g5+ Kg7 38. bxc3 a4 39. Kf5 a3
+40. h6+ Kh7 41. Kf6 c5 42. dxc5 Kh8 43. g6 Kg8 44. c6 Kh8 45. c7 Kg8 46. c8=Q#
+1-0
+
+[Event "Cheonan"]
+[Site "?"]
+[Date "2025.??.??"]
+[Round "?"]
+[White "Kha Un Kho"]
+[Black "Choe Ha Joon"]
+[Result "1-0"]
+[ECO "D02"]
+[PlyCount "34"]
+[EventDate "2025.??.??"]
+
+1. d4 d5 2. Nf3 Nf6 3. Bf4 Bf5 4. e3 e6 5. Bd3 Bxd3 6. cxd3 Bb4+ 7. Nc3 Nc6 8.
+Qb3 O-O 9. a3 Bxc3+ 10. bxc3 b6 11. Bg5 h6 12. Bh4 g5 13. Bg3 Nh5 14. c4 Nxg3
+15. hxg3 Kg7 16. Rc1 Ne7 17. Ke2 Rc8 1-0
+
+[Event "Cheonan"]
+[Site "?"]
+[Date "2025.??.??"]
+[Round "?"]
+[White "Choe Ha Joon"]
+[Black "Jun Sang Hui"]
+[Result "1/2-1/2"]
+[ECO "C90"]
+[PlyCount "132"]
+[EventDate "2025.??.??"]
+
+1. e4 e5 2. Nf3 Nc6 3. Bb5 a6 4. Ba4 Nf6 5. O-O d6 6. Re1 b5 7. Bb3 Be7 8. c3
+Na5 9. Bc2 Bg4 10. d3 c5 11. Nbd2 O-O 12. h3 Be6 13. Nf1 Rc8 14. Ng3 Ne8 15.
+Nh2 f6 16. Nhf1 d5 17. Ne3 dxe4 18. dxe4 Qxd1 19. Rxd1 Rd8 20. Bd2 Nd6 21. b3
+Rd7 22. Ngf5 Bxf5 23. Nxf5 Nxf5 24. exf5 b4 25. cxb4 cxb4 26. a3 Rc8 27. Bxb4
+Rxd1+ 28. Bxd1 Bxb4 29. axb4 Nc6 30. Rc1 Ne7 31. Rxc8+ Nxc8 32. Be2 Nb6 33.
+Bxa6 Kf7 34. Kf1 Ke7 35. Ke2 Nd5 36. b5 Kd6 37. g3 Kc5 38. Kd3 Kb4 39. Kc2 Nb6
+40. h4 Kc5 41. Kd3 Kd5 42. Bb7+ Kc5 43. Bc6 Kb4 44. g4 Kxb3 45. g5 Kb4 46. h5
+h6 47. gxf6 gxf6 48. Ke4 Kc5 49. f3 Nc8 50. Bd7 Nd6+ 51. Ke3 Nxb5 52. Bxb5 Kxb5
+53. Ke4 Kc4 54. Ke3 Kc3 55. Ke4 Kd2 56. Kd5 Ke3 57. Ke6 Kxf3 58. Kxf6 e4 59.
+Kg7 e3 60. f6 e2 61. f7 e1=Q 62. f8=Q+ Kg4 63. Kxh6 Qe6+ 64. Kg7 Kxh5 65. Qf3+
+Qg4+ 66. Qxg4+ Kxg4 1/2-1/2
+
+[Event "Cheonan"]
+[Site "?"]
+[Date "2025.??.??"]
+[Round "?"]
+[White "Lee Do Yun"]
+[Black "Choe Ha Joon"]
+[Result "0-1"]
+[ECO "C76"]
+[PlyCount "32"]
+[EventDate "2025.??.??"]
+
+1. e4 e5 2. Nf3 Nc6 3. Bb5 a6 4. Ba4 d6 5. O-O Bd7 6. c3 g6 7. d4 Bg7 8. d5 Na7
+9. Bxd7+ Qxd7 10. c4 Nf6 11. Nc3 b5 12. cxb5 axb5 13. Be3 Nc8 14. Qc2 Rb8 15.
+Rac1 Nb6 16. Bxb6 Rxb6 0-1
+
+[Event "Cheonan"]
+[Site "?"]
+[Date "2025.??.??"]
+[Round "?"]
+[White "Choe Ha Joon"]
+[Black "Li Artem"]
+[Result "1/2-1/2"]
+[ECO "B90"]
+[PlyCount "57"]
+[EventDate "2025.??.??"]
+
+1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 a6 6. Be3 e5 7. Nb3 Be6 8. f3
+h5 9. Qd2 Nbd7 10. h4 Be7 11. Be2 Nf8 12. O-O-O Bxb3 13. cxb3 Rc8 14. Kb1 Ne6
+15. Nd5 Nc5 16. Nxe7 Kxe7 17. Rc1 Qd7 18. Rhd1 Ne6 19. Rc3 Nc5 20. b4 Ncxe4 21.
+fxe4 Nxe4 22. Qd3 Nxc3+ 23. bxc3 Qe6 24. Bg5+ f6 25. Bc1 b5 26. Qg6 Qg8 27. Kb2
+Qh7 28. Qg3 Qg8 29. Qg6 1/2-1/2
+
+[Event "Cheonan"]
+[Site "?"]
+[Date "2025.??.??"]
+[Round "?"]
+[White "Park Kun"]
+[Black "Choe Ha Joon"]
+[Result "1-0"]
+[ECO "D52"]
+[PlyCount "73"]
+[EventDate "2025.??.??"]
+
+1. d4 d5 2. c4 c6 3. Nc3 Nf6 4. Nf3 e6 5. Bg5 Nbd7 6. e3 Be7 7. c5 h6 8. Bh4 a5
+9. Qa4 g5 10. Bg3 Nh5 11. Bd3 f5 12. h4 Nxg3 13. fxg3 g4 14. Nh2 Qc7 15. Ne2
+Nf6 16. Nf4 Kf7 17. Nf1 e5 18. dxe5 Qxe5 19. Qd4 Qxd4 20. exd4 Ne4 21. Bxe4
+dxe4 22. Ne3 Rd8 23. O-O-O Be6 24. Rhf1 Bxa2 25. Nxf5 Bf6 26. Nxh6+ Kg7 27.
+Nf5+ Kh7 28. Nd6 Bb3 29. Nh5 Bg7 30. Nxg7 Bxd1 31. Ne6 Rxd6 32. cxd6 Bb3 33.
+Rf8 Bxe6 34. Rxa8 e3 35. Re8 e2 36. Rxe6 e1=R+ 37. Rxe1 1-0
+
+[Event "Grit Chess"]
+[Site "?"]
+[Date "2025.??.??"]
+[Round "?"]
+[White "Choe Ha Joon"]
+[Black "Kim Geon O"]
+[Result "0-1"]
+[ECO "C45"]
+[PlyCount "83"]
+[EventDate "2025.??.??"]
+
+1. e4 e5 2. Nf3 Nc6 3. d4 exd4 4. Nxd4 Bc5 5. Be3 Qe7 6. Nb5 Bb4+ 7. c3 Ba5 8.
+b4 Nxb4 9. cxb4 Bxb4+ 10. Nd2 d6 11. Qa4 Bxd2+ 12. Bxd2 c6 13. Nc3 Nf6 14. Be2
+O-O 15. O-O b5 16. Qd4 c5 17. Qe3 b4 18. Nd5 Nxd5 19. exd5 Qxe3 20. Bxe3 Bb7
+21. Bc4 a5 22. Bf4 Rfd8 23. Rfe1 Kf8 24. Re3 Ba6 25. Bxa6 Rxa6 26. Re4 h6 27.
+g4 g5 28. Bg3 a4 29. a3 b3 30. Rb1 Rc8 31. Rc4 Re8 32. Kf1 Kg7 33. Rb2 Kg6 34.
+Rc3 f5 35. gxf5+ Kxf5 36. Rf3+ Kg6 37. Re3 Rxe3 38. fxe3 c4 39. Be1 Kf5 40. Bc3
+Ke4 41. Ke2 Kxd5 42. Kf3 0-1
+
+[Event "Grit Chess"]
+[Site "?"]
+[Date "2025.??.??"]
+[Round "?"]
+[White "Song Hye On"]
+[Black "Choe Ha Joon"]
+[Result "0-1"]
+[ECO "C44"]
+[PlyCount "42"]
+[EventDate "2025.??.??"]
+
+1. e4 e5 2. Nf3 Nc6 3. d4 exd4 4. Bc4 Bc5 5. c3 Qe7 6. O-O dxc3 7. Nxc3 d6 8.
+Qb3 Qd7 9. Ng5 Nh6 10. Be3 Na5 11. Bb5 Nxb3 12. Bxd7+ Bxd7 13. axb3 Bxe3 14.
+fxe3 O-O 15. Nd5 c6 16. Ne7+ Kh8 17. Rf2 f6 18. Raf1 Rfe8 19. Nxc6 Bxc6 20. Nf3
+Ng4 21. Re2 Bb5 0-1
+
+[Event "Grit Chess"]
+[Site "?"]
+[Date "2025.??.??"]
+[Round "?"]
+[White "Choe Ha Joon"]
+[Black "Kim Geon Min"]
+[Result "1-0"]
+[ECO "C45"]
+[PlyCount "57"]
+[EventDate "2025.??.??"]
+
+1. e4 e5 2. Nf3 Nc6 3. d4 exd4 4. Nxd4 Bc5 5. Be3 Bb6 6. Nc3 Nf6 7. Nxc6 bxc6
+8. e5 Ng8 9. Bxb6 axb6 10. Bc4 Ne7 11. O-O O-O 12. f4 Nf5 13. Qf3 Nd4 14. Qe4
+Ne6 15. f5 Nc5 16. Qf3 Qg5 17. Rae1 d5 18. Bb3 d4 19. Ne4 Qe7 20. Qf4 Ba6 21.
+f6 Qd7 22. Nxc5 bxc5 23. Qg5 Qg4 24. Qxg4 g6 25. Qg5 Kh8 26. Qh6 Rg8 27. Rf3 c4
+28. Qxh7+ Kxh7 29. Rh3# 1-0
+
+[Event "Grit Chess"]
+[Site "?"]
+[Date "2025.??.??"]
+[Round "?"]
+[White "Yoo Han Joon"]
+[Black "Choe Ha Joon"]
+[Result "1-0"]
+[ECO "D02"]
+[PlyCount "78"]
+[EventDate "2025.??.??"]
+
+1. d4 d5 2. Bf4 Nf6 3. Nf3 e6 4. e3 Be7 5. Bd3 Nbd7 6. Nbd2 b6 7. c3 Bb7 8. O-O
+O-O 9. Ne5 c5 10. b3 Rc8 11. Rc1 Nxe5 12. Bxe5 Qd7 13. Qe2 a5 14. c4 Ba6 15. a4
+cxd4 16. exd4 dxc4 17. Bxc4 Bxc4 18. Nxc4 Rc6 19. Rfd1 Rfc8 20. Bf4 Qb7 21. Qf3
+Qa6 22. Ra1 Nd5 23. Bg3 f6 24. Re1 Nb4 25. Re2 Qb7 26. Rxe6 Qd7 27. Rxc6 Nxc6
+28. Nxb6 Qxd4 29. Qd5+ Qxd5 30. Nxd5 Bb4 31. Rc1 Re8 32. Nxb4 axb4 33. f3 Nd4
+34. Rc4 Nxb3 35. Rxb4 Nc5 36. Rc4 Na6 37. Rc6 Ra8 38. a5 Kf7 39. Kf2 Ke7 1-0
+
+[Event "Grit Chess"]
+[Site "?"]
+[Date "2025.??.??"]
+[Round "?"]
+[White "Sim Kyu Jin"]
+[Black "Choe Ha Joon"]
+[Result "0-1"]
+[ECO "C44"]
+[PlyCount "49"]
+[EventDate "2025.??.??"]
+
+1. e4 e5 2. Nf3 Nc6 3. d4 exd4 4. Bc4 Bc5 5. c3 Qe7 6. O-O dxc3 7. Nxc3 d6 8.
+Nd5 Qd8 9. Re1 Bg4 10. Qb3 Bxf3 11. Qxf3 Ne5 12. Qg3 Ng6 13. Qc3 Nf6 14. e5
+Nxe5 15. Rxe5+ dxe5 16. Qxe5+ Kf8 17. Nxf6 Bd4 18. Qg3 Qxf6 19. Bg5 Qe5 20. Qf3
+f6 21. Bd2 g5 22. Re1 Qc5 23. Bb3 Kg7 24. h4 h6 25. Rc1 0-1
+
+[Event "Grit Chess"]
+[Site "?"]
+[Date "2025.??.??"]
+[Round "?"]
+[White "Choe Ha Joon"]
+[Black "Kim Gyu Been"]
+[Result "1-0"]
+[ECO "C45"]
+[PlyCount "79"]
+[EventDate "2025.??.??"]
+
+1. e4 e5 2. Nf3 Nc6 3. d4 exd4 4. Nxd4 Nxd4 5. Qxd4 b6 6. Bc4 Bb7 7. Nc3 Bc5 8.
+Qxg7 Qf6 9. Qxf6 Nxf6 10. e5 Ng4 11. O-O O-O-O 12. Bf4 Rhg8 13. Bd5 c6 14. Bf3
+h5 15. h3 Rg7 16. hxg4 hxg4 17. Be4 g3 18. Be3 Bxe3 19. fxe3 Rh8 20. Rfd1 Rg5
+21. Kf1 Rxe5 22. Ke2 f5 23. Bf3 Rhe8 24. Kd2 Rxe3 25. Re1 f4 26. Rxe3 Rxe3 27.
+Re1 Rxe1 28. Kxe1 Kc7 29. Ne2 Kd6 30. Nxf4 Ke5 31. Ne2 d5 32. Nxg3 Bc8 33. Kd2
+a5 34. Ne2 c5 35. Nc3 Be6 36. Na4 Bd7 37. Nxb6 Bc6 38. Nxd5 Bxd5 39. Bxd5 Kxd5
+40. g4 1-0
+
+[Event "Cypress"]
+[Site "?"]
+[Date "2025.??.??"]
+[Round "?"]
+[White "Bao Albert"]
+[Black "Choe Ha Joon"]
+[Result "1-0"]
+[ECO "C45"]
+[WhiteElo "1700"]
+[BlackElo "1650"]
+[PlyCount "51"]
+[EventDate "2025.??.??"]
+
+1. e4 e5 2. Nf3 Nc6 3. d4 exd4 4. Nxd4 Bc5 5. Be3 Qf6 6. Nb5 Bxe3 7. fxe3 Qd8
+8. Qg4 g6 9. Qf4 d6 10. Bc4 Ne5 11. O-O Qe7 12. N1c3 c6 13. Nxd6+ Qxd6 14.
+Bxf7+ Ke7 15. Qg5+ Nf6 16. Bb3 Rf8 17. Rad1 Qc5 18. Nd5+ cxd5 19. Qxe5+ Kd7 20.
+Rxf6 Qxe3+ 21. Kh1 Rxf6 22. Rxd5+ Kc6 23. Qxf6+ Be6 24. Qxe6+ Kc7 25. Rd7+ Kc8
+26. Qe8# 1-0
+
+[Event "Cypress"]
+[Site "?"]
+[Date "2025.??.??"]
+[Round "?"]
+[White "Choe Ha Joon"]
+[Black "Gao Kayden"]
+[Result "1/2-1/2"]
+[ECO "B38"]
+[WhiteElo "1650"]
+[PlyCount "153"]
+[EventDate "2025.??.??"]
+
+1. e4 c5 2. Nf3 Nc6 3. d4 cxd4 4. Nxd4 g6 5. c4 Nf6 6. Nc3 Bg7 7. Be3 O-O 8.
+Be2 e6 9. O-O a6 10. Qc2 Qc7 11. Nxc6 bxc6 12. f4 d6 13. Na4 Rb8 14. c5 Nd7 15.
+cxd6 Qxd6 16. e5 Qc7 17. Rac1 Bb7 18. Bf3 Rbc8 19. Rfd1 Rfd8 20. Rd6 Bf8 21.
+Rd3 c5 22. Bxb7 Qxb7 23. Rc3 Rc6 24. a3 a5 25. Qf2 Qb5 26. Rc4 Rdc8 27. Qd2
+R8c7 28. Qe2 h5 29. Nc3 Qa6 30. Ne4 Nb6 31. Nf6+ Kh8 32. R4c2 Qxe2 33. Rxe2 Nd5
+34. Ne4 c4 35. Bd2 a4 36. g3 Rb7 37. Bc3 Be7 38. Kf2 Kg7 39. Rec2 Rbc7 40. Ba5
+Rc8 41. Bc3 Kf8 42. Bd4 R8c7 43. Nd2 c3 44. bxc3 Bxa3 45. Ra1 Bb4 46. Rxa4 Bxc3
+47. Bxc3 Nxc3 48. Ra8+ Ke7 49. Ke1 Nd5 50. Rxc6 Rxc6 51. Ra7+ Rc7 52. Rxc7+
+Nxc7 53. Kf2 Ne8 54. Ne4 f6 55. exf6+ Nxf6 56. Ng5 Ng4+ 57. Kg2 Kf6 58. h3 Ne3+
+59. Kf2 Nd5 60. Nf3 Ne7 61. g4 Nd5 62. Kg3 Kg7 63. g5 Ne3 64. Kf2 Nd5 65. Kg3
+Ne3 66. Ne5 Nf5+ 67. Kf3 Nh4+ 68. Ke4 Nf5 69. Nf3 Kf7 70. Ne5+ Kg7 71. Nc6 Kf7
+72. Ke5 Ng7 73. Kd6 Nf5+ 74. Kd7 Nh4 75. Ne5+ Kg7 76. Kxe6 Ng2 77. Nd3 1/2-1/2
+
+[Event "Cypress"]
+[Site "?"]
+[Date "2025.??.??"]
+[Round "?"]
+[White "Choe Ha Joon"]
+[Black "Nguyen Minh"]
+[Result "1-0"]
+[ECO "B90"]
+[BlackElo "1800"]
+[PlyCount "67"]
+[EventDate "2025.??.??"]
+
+1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 a6 6. Be3 e5 7. Nb3 Be6 8. f3
+h5 9. Qd2 Nbd7 10. Be2 Rc8 11. Rd1 Be7 12. Nc1 O-O 13. Nd3 Nb6 14. Nb4 a5 15.
+Nbd5 Nbxd5 16. Nxd5 Nxd5 17. exd5 Bf5 18. Bd3 Bxd3 19. Qxd3 Bg5 20. Bf2 f5 21.
+O-O Qf6 22. c3 Qe7 23. Qb5 e4 24. fxe4 fxe4 25. Qe2 h4 26. Be3 Rxf1+ 27. Rxf1
+Bxe3+ 28. Qxe3 Qe5 29. Qh3 Re8 30. Qf5 b5 31. Qf7+ Kh8 32. Rf5 Qxf5 33. Qxf5
+Kg8 34. Qd7 1-0
+
+[Event "Cypress"]
+[Site "?"]
+[Date "2025.??.??"]
+[Round "?"]
+[White "Sam Gabriel"]
+[Black "Choe Ha Joon"]
+[Result "1-0"]
+[ECO "C74"]
+[WhiteElo "2340"]
+[PlyCount "107"]
+[EventDate "2025.??.??"]
+
+1. e4 e5 2. Nf3 Nc6 3. Bb5 a6 4. Ba4 d6 5. c3 g6 6. d4 b5 7. Bb3 Bg7 8. O-O
+Nge7 9. a4 Bb7 10. Be3 Na5 11. Ba2 Bxe4 12. Bxf7+ Kxf7 13. Ng5+ Kg8 14. Nxe4 h6
+15. dxe5 Bxe5 16. Qg4 Kh7 17. axb5 axb5 18. Bg5 Qc8 19. Qxc8 Nxc8 20. f4 Bg7
+21. b4 hxg5 22. Nxg5+ Kg8 23. Rxa5 Rxa5 24. bxa5 Ne7 25. Re1 Nc6 26. Re8+ Bf8
+27. a6 Kg7 28. Na3 d5 29. Ne6+ Kf7 30. Rxf8+ Rxf8 31. Nxf8 Kxf8 32. Nxb5 Ke7
+33. a7 Nxa7 34. Nxa7 Kd6 35. Kf2 Kc5 36. Ke3 Kc4 37. g4 c5 38. f5 gxf5 39. gxf5
+d4+ 40. cxd4 cxd4+ 41. Kd2 Kd5 42. Nb5 Ke5 43. Nxd4 Kf6 44. Ke3 Ke5 45. Kf3 Kf6
+46. Kf4 Kf7 47. Ke5 Ke7 48. f6+ Kf7 49. Kf5 Kf8 50. Kg6 Kg8 51. Ne6 Kh8 52. h4
+Kg8 53. f7+ Kh8 54. f8=Q# 1-0
+
+[Event "Cypress"]
+[Site "?"]
+[Date "2025.??.??"]
+[Round "?"]
+[White "Choe Ha Joon"]
+[Black "Kim Logan"]
+[Result "0-1"]
+[ECO "B76"]
+[PlyCount "68"]
+[EventDate "2025.??.??"]
+
+1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 g6 6. Be3 Bg7 7. f3 Nc6 8. Qd2
+O-O 9. O-O-O d5 10. exd5 Nxd5 11. Nxc6 bxc6 12. Bc4 Bxc3 13. bxc3 Qa5 14. Bd4
+Qa3+ 15. Kb1 Rb8+ 16. Bb3 a5 17. Qh6 Nf6 18. Qc1 Qxc1+ 19. Kxc1 Ba6 20. Rhe1
+Rfe8 21. Be5 Rbc8 22. Re3 a4 23. Bxf6 axb3 24. Rxe7 Rxe7 25. Bxe7 bxa2 26. Kb2
+Re8 27. Bf6 Bc4 28. Rd4 Rb8+ 29. Kc1 a1=Q+ 30. Kd2 Be6 31. g4 Qf1 32. h4 Qf2+
+33. Kd3 Qxf3+ 34. Kd2 Qxf6 0-1
+
+[Event "California Open"]
+[Site "Glendale"]
+[Date "2025.??.??"]
+[Round "?"]
+[White "Choe Ha Joon"]
+[Black "Bao Albert"]
+[Result "1-0"]
+[ECO "B80"]
+[WhiteElo "1560"]
+[BlackElo "1407"]
+[PlyCount "47"]
+[EventDate "2025.??.??"]
+
+1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 a6 6. Be3 e6 7. f3 Be7 8. Qd2
+b5 9. g4 Bb7 10. h4 h6 11. Be2 Nbd7 12. g5 hxg5 13. Bxg5 Rc8 14. Rg1 Nc5 15.
+Nb3 b4 16. Nd1 Nxb3 17. axb3 Bxe4 18. fxe4 Nxe4 19. Qxb4 Nxg5 20. hxg5 Bxg5 21.
+Qa4+ Kf8 22. Qa5 Qf6 23. Qxg5 Qd4 24. c3 1-0
+
+[Event "California Open"]
+[Site "Glendale"]
+[Date "2025.??.??"]
+[Round "?"]
+[White "Jashnani"]
+[Black "Choe Ha Joon"]
+[Result "0-1"]
+[ECO "D13"]
+[WhiteElo "1337"]
+[BlackElo "1560"]
+[PlyCount "66"]
+[EventDate "2025.??.??"]
+
+1. d4 d5 2. c4 c6 3. cxd5 cxd5 4. Nc3 Nc6 5. Nf3 Nf6 6. Bf4 e6 7. e3 Bb4 8. Rc1
+O-O 9. Bd3 Bd7 10. O-O a6 11. a3 Be7 12. Qe2 Rc8 13. e4 dxe4 14. Nxe4 Nd5 15.
+Bd2 Qb6 16. Be3 Nxe3 17. fxe3 Na5 18. Rxc8 Bxc8 19. Nfg5 f5 20. b4 Nc6 21. Bc4
+Nd8 22. Nxh7 Kxh7 23. Qh5+ Kg8 24. Rxf5 Rxf5 25. Qxf5 Qc6 26. Nc5 b6 27. d5 Qd6
+28. Nxe6 Bxe6 29. dxe6 b5 30. Bb3 Qd2 31. Kf1 Qxe3 32. Bd5 Qxa3 33. Qh5 Qa1+
+0-1
+
+[Event "California Open"]
+[Site "Glendale"]
+[Date "2025.??.??"]
+[Round "?"]
+[White "Ting Sean"]
+[Black "Choe Ha Joon"]
+[Result "1-0"]
+[ECO "C45"]
+[WhiteElo "1675"]
+[BlackElo "1560"]
+[PlyCount "49"]
+[EventDate "2025.??.??"]
+
+1. e4 e5 2. Nf3 Nc6 3. d4 exd4 4. Nxd4 Bc5 5. Nxc6 bxc6 6. Bd3 Ne7 7. O-O O-O
+8. Qh5 Bb6 9. Bg5 Qe8 10. Re1 Ng6 11. Nc3 Qe5 12. Be2 Nf4 13. Qh4 Nxe2+ 14.
+Rxe2 Rb8 15. Bf4 Qa5 16. Qg3 Kh8 17. Rd1 d6 18. e5 d5 19. Qh4 Bc5 20. Bh6 Rg8
+21. Ne4 dxe4 22. Bxg7+ Rxg7 23. Rd8+ Bf8 24. Rxf8+ Rg8 25. Qf6# 1-0
+
+[Event "California Open"]
+[Site "Glendale"]
+[Date "2025.??.??"]
+[Round "?"]
+[White "Choe Ha Joon"]
+[Black "Xiao Eric"]
+[Result "1-0"]
+[ECO "B13"]
+[WhiteElo "1560"]
+[BlackElo "1573"]
+[PlyCount "109"]
+[EventDate "2025.??.??"]
+
+1. e4 c6 2. d4 d5 3. exd5 cxd5 4. Bd3 Nf6 5. c3 Bg4 6. Qb3 Qc7 7. h3 Bh5 8. g4
+Bg6 9. Bxg6 hxg6 10. g5 Nfd7 11. Qxd5 e6 12. Qe4 Bd6 13. Ne2 Na6 14. h4 O-O-O
+15. Bf4 Bxf4 16. Nxf4 Nb6 17. Na3 Nd5 18. Ne2 Qc6 19. c4 Ne7 20. Qxc6+ bxc6 21.
+O-O-O Nf5 22. Rh3 Rxh4 23. Rxh4 Nxh4 24. f4 Nf5 25. Nc2 Nc7 26. b4 Rh8 27. a4
+Rh2 28. Rd2 a6 29. Nc3 Rxd2 30. Kxd2 Kd7 31. Ne4 Nd6 32. Nxd6 Kxd6 33. Ne3 f5
+34. Nd1 Ke7 35. Nf2 Na8 36. a5 Nc7 37. Nd3 Kf7 38. Ne5+ Ke7 39. Nxc6+ Kd6 40.
+Ne5 Ne8 41. Nd3 Kc6 42. Nc5 Nc7 43. Kc3 Kd6 44. Kb3 Kc6 45. Ka4 Kd6 46. Nd3 Kc6
+47. Ne5+ Kb7 48. Nxg6 Ne8 49. b5 Nd6 50. Ne5 Ne4 51. b6 Nd6 52. c5 Nb5 53. c6+
+Ka8 54. b7+ Ka7 55. Nd7 1-0
+
+[Event "California Open"]
+[Site "Glendale"]
+[Date "2025.??.??"]
+[Round "?"]
+[White "Nelakurthy"]
+[Black "Choe Ha Joon"]
+[Result "0-1"]
+[ECO "C75"]
+[WhiteElo "1629"]
+[BlackElo "1560"]
+[PlyCount "170"]
+[EventDate "2025.??.??"]
+
+1. e4 e5 2. Nf3 Nc6 3. Bb5 a6 4. Ba4 d6 5. c3 Bd7 6. Bc2 g6 7. d3 Bg7 8. Nbd2
+Nf6 9. a3 O-O 10. O-O Nh5 11. Nb3 h6 12. h3 Qf6 13. Nh2 Kh7 14. Be3 Nf4 15.
+Bxf4 Qxf4 16. Qf3 Qxf3 17. Nxf3 f5 18. Nfd2 g5 19. Rae1 f4 20. f3 h5 21. Bd1
+Ne7 22. Kf2 Ng8 23. Rh1 Nf6 24. Reg1 Kg6 25. Ke2 Kf7 26. Kf2 Ke7 27. Ke2 Rh8
+28. Kf2 Rag8 29. Ke2 Bf8 30. Kf2 Rh7 31. Ke2 Rgg7 32. Kf2 g4 33. hxg4 hxg4 34.
+Kf1 Rf7 35. Kf2 Rh6 36. Rxh6 Bxh6 37. Rh1 Rh7 38. Kf1 Rh8 39. Kf2 Bg7 40. Rxh8
+Bxh8 41. Kf1 Kf7 42. Kf2 Kg6 43. Ke2 Kg5 44. Kf2 Kh4 45. Nf1 gxf3 46. gxf3 Bg7
+47. Nbd2 Kh3 48. Bc2 Nh5 49. Bd1 Bf6 50. Bc2 Bh4+ 51. Kg1 Be1 52. Nb3 Ng3 53.
+Nc1 Be6 54. Bd1 Kh4 55. d4 Bc4 56. Nh2 Kh3 57. Bb3 Bd2 58. Nd3 Bxb3 59. Nf2+
+Kh4 60. Nhg4 exd4 61. cxd4 Be3 62. e5 dxe5 63. dxe5 Bxf2+ 64. Kxf2 Be6 65. Nf6
+Nf5 66. Ne8 c6 67. Nc7 Nd4 68. a4 Kg5 69. Ne8 b5 70. axb5 axb5 71. Nd6 Kg6 72.
+Kg2 c5 73. Kf2 b4 74. Kg2 c4 75. Kf2 c3 76. bxc3 bxc3 77. Kg2 c2 78. Kf2 c1=Q
+79. Kg2 Qe1 80. Ne4 Qe2+ 81. Nf2 Qxf3+ 82. Kf1 Bc4+ 83. Kg1 Ne2+ 84. Kh2 Qxf2+
+85. Kh1 Bd5# 0-1
+
+[Event "California Open"]
+[Site "Glendale"]
+[Date "2025.??.??"]
+[Round "?"]
+[White "Choe Ha Joon"]
+[Black "Zhang Miller"]
+[Result "1-0"]
+[ECO "C45"]
+[WhiteElo "1560"]
+[BlackElo "1689"]
+[PlyCount "63"]
+[EventDate "2025.??.??"]
+
+1. e4 e5 2. Nf3 Nc6 3. d4 exd4 4. Nxd4 Bc5 5. Be3 Qf6 6. c3 Nge7 7. Bc4 O-O 8.
+O-O Ne5 9. Be2 d6 10. b4 Bb6 11. f3 a6 12. Na3 Be6 13. Qc1 Bd7 14. Bg5 Bxd4+
+15. cxd4 Nxf3+ 16. Bxf3 Qxd4+ 17. Qe3 Qxe3+ 18. Bxe3 Nc6 19. Rab1 a5 20. b5 Nb4
+21. Rb2 Be6 22. Ra1 f5 23. exf5 Rxf5 24. Bg4 Re5 25. Bxe6+ Rxe6 26. Bf2 Rae8
+27. Kf1 Rf6 28. Re2 Ref8 29. Rd1 Kf7 30. Rdd2 Kg6 31. Nc4 b6 32. a3 1-0
+
+[Event "Korea Youth(Ch)"]
+[Site "?"]
+[Date "2026.??.??"]
+[Round "?"]
+[White "Choe Ha Joon"]
+[Black "Choe Yu Jin"]
+[Result "1-0"]
+[ECO "C45"]
+[PlyCount "87"]
+[EventDate "2026.??.??"]
+
+1. e4 e5 2. Nf3 Nc6 3. d4 exd4 4. Nxd4 Qe7 5. f3 Nf6 6. Nc3 Nh5 7. Be3 Qh4+ 8.
+Bf2 Qe7 9. Ndb5 Qd8 10. Nd5 Bd6 11. Nxd6+ cxd6 12. Ne3 Qa5+ 13. c3 Qc7 14. Nf5
+d5 15. Bc5 d6 16. Nxd6+ Kd8 17. Qxd5 Nf6 18. Nxf7+ Ke8 19. Nd6+ Kd8 20. Nxb7+
+Ke8 21. Nd6+ Kd8 22. Qg5 Rb8 23. Rd1 h6 24. Nf7+ Ke8 25. Qxg7 Qxf7 26. Qxh8+
+Ng8 27. c4 Bf5 28. exf5 Nce7 29. Qe5 Rc8 30. Bxe7 Qxe7 31. Qxe7+ Nxe7 32. g4
+Rb8 33. Rd2 Nc6 34. f4 Na5 35. g5 hxg5 36. fxg5 Kf7 37. Rd7+ Kf8 38. g6 Rxb2
+39. g7+ Kg8 40. f6 Rb1+ 41. Kf2 Nxc4 42. Bxc4+ Kh7 43. g8=Q+ Kh6 44. Rh7# 1-0
+
+[Event "Korea Youth(Ch)"]
+[Site "?"]
+[Date "2026.??.??"]
+[Round "?"]
+[White "Lee Eun Hak"]
+[Black "Choe Ha Joon"]
+[Result "0-1"]
+[ECO "A28"]
+[PlyCount "179"]
+[EventDate "2026.??.??"]
+
+1. c4 e5 2. Nc3 Nf6 3. Nf3 Nc6 4. e4 Bb4 5. d3 h6 6. Be2 d6 7. O-O O-O 8. a3
+Bc5 9. b4 Bb6 10. Na4 Nd4 11. Nxb6 Nxe2+ 12. Qxe2 axb6 13. h3 Nh7 14. Be3 f5
+15. exf5 Bxf5 16. d4 exd4 17. Nxd4 Bd7 18. Rfd1 Ng5 19. c5 bxc5 20. bxc5 Ne4
+21. cxd6 Nxd6 22. Qd3 Kh8 23. Rac1 Rf6 24. Qc3 c6 25. Qb4 Qa5 26. Nb3 Qxb4 27.
+axb4 Bf5 28. Na5 Be4 29. Bc5 Rd8 30. Rd4 Bd5 31. Bxd6 Rdxd6 32. Nxb7 Rd7 33.
+Na5 Rdf7 34. Rc2 Rg6 35. f4 Rgf6 36. g3 g5 37. Rf2 Re6 38. Nc4 Re1+ 39. Rf1 Re2
+40. Rf2 Re1+ 41. Rf1 Re2 42. Ne5 Rb7 43. Nf3 Re3 44. Ne1 Rxg3+ 45. Kh2 Rb3 46.
+Nd3 gxf4 47. Rfxf4 Ra7 48. Nf2 Rb2 49. Rf8+ Kg7 50. Rdf4 Ra1 51. Kg3 Rg1+ 52.
+Kh4 Rgb1 53. Rb8 c5 54. Nd3 Rd2 55. Nxc5 Rh1 56. Rd8 Rhh2 57. Rd7+ Kg8 58. Ne4
+Bxe4 59. Rxd2 Rxd2 60. Rxe4 Rb2 61. Kh5 Kg7 62. Rf4 Rb3 63. h4 Rb1 64. Rc4 Rb2
+65. Rc7+ Kf6 66. Rb7 Rb3 67. Kxh6 Rh3 68. h5 Rb3 69. b5 Rc3 70. Rb6+ Kf7 71.
+Rg6 Rb3 72. b6 Kf8 73. Kh7 Rb4 74. Rg8+ Ke7 75. Rg7+ Kd6 76. b7 Ke6 77. h6 Kf6
+78. Kg8 Rd4 79. b8=Q Kf5 80. Qf8+ Ke6 81. Qe7+ Kd5 82. Rg5+ Kc4 83. Qc5+ Kd3
+84. Qxd4+ Kxd4 85. h7 Ke4 86. h8=Q Kf4 87. Qh4+ Kf3 88. Rg3+ Kf2 89. Qh2+ Kf1
+90. Rg1# 0-1
+
+[Event "Korea Youth(Ch)"]
+[Site "?"]
+[Date "2026.??.??"]
+[Round "?"]
+[White "Choe Ha Joon"]
+[Black "Park Jun Hoo"]
+[Result "1-0"]
+[ECO "C45"]
+[PlyCount "105"]
+[EventDate "2026.??.??"]
+
+1. e4 e5 2. Nf3 Nc6 3. d4 exd4 4. Nxd4 Nf6 5. Nxc6 bxc6 6. Nd2 Bc5 7. Bc4 O-O
+8. O-O Re8 9. Qf3 d5 10. exd5 cxd5 11. Bb5 Bd7 12. Bxd7 Qxd7 13. h3 Ne4 14.
+Nxe4 Rxe4 15. Bd2 Rae8 16. Rfe1 g6 17. Rad1 Qf5 18. Rxe4 Rxe4 19. Qxf5 gxf5 20.
+Kf1 c6 21. f3 Re8 22. Re1 Rxe1+ 23. Bxe1 Kf8 24. g3 Ke7 25. Ke2 Ke6 26. Kd3 d4
+27. Kc4 Bb6 28. f4 Kd6 29. b4 c5 30. bxc5+ Bxc5 31. Bf2 a6 32. Bxd4 Ba3 33. Kb3
+Bc1 34. c4 Bd2 35. Bf2 h5 36. Kc2 Bb4 37. Kd3 Kc6 38. Ke2 Bc5 39. Bxc5 Kxc5 40.
+Kd3 a5 41. a3 f6 42. Kc3 Kb6 43. Kd4 Kc6 44. a4 Kd6 45. c5+ Kc6 46. Kc4 Kc7 47.
+Kd5 Kd7 48. c6+ Kc7 49. Kc5 Kc8 50. Kd6 Kd8 51. c7+ Kc8 52. h4 Kb7 53. Kd7 1-0
+
+[Event "Korea Youth(Ch)"]
+[Site "?"]
+[Date "2026.??.??"]
+[Round "?"]
+[White "Park Si Woo"]
+[Black "Choe Ha Joon"]
+[Result "0-1"]
+[ECO "C59"]
+[PlyCount "150"]
+[EventDate "2026.??.??"]
+
+1. e4 e5 2. Nf3 Nc6 3. Bc4 Nf6 4. Ng5 d5 5. exd5 Na5 6. Bb5+ c6 7. dxc6 bxc6 8.
+Be2 h6 9. Nf3 e4 10. Ne5 Bd6 11. d4 exd3 12. Nxd3 O-O 13. Nc3 Re8 14. O-O Qc7
+15. h3 Rb8 16. b3 Bf5 17. Bb2 c5 18. Na4 Re6 19. Qd2 c4 20. Ne1 Bf4 21. Qd1 Rd8
+22. Bd4 Rxd4 23. Qxd4 Rxe2 24. Nf3 Rxc2 25. Rfb1 Be4 26. Rd1 cxb3 27. Qd8+ Qxd8
+28. Rxd8+ Kh7 29. axb3 Nxb3 30. Rad1 Bc6 31. Nd4 Nxd4 32. R8xd4 Be5 33. Rb4 a5
+34. Rb6 Bxa4 35. f4 Bxf4 36. Ra6 Rxg2+ 37. Kxg2 Bxd1 38. Rxa5 Bb3 39. Kf3 Bc7
+40. Ra7 Bb6 41. Ra3 Bd5+ 42. Kg3 Bc7+ 43. Kf2 g5 44. Ke3 Kg6 45. Kd4 Be6 46.
+Rc3 Ba5 47. Rf3 Bb6+ 48. Ke5 Bc7+ 49. Kd4 h5 50. Ke3 Nd5+ 51. Kf2 Nf4 52. Kf1
+Bxh3+ 53. Kg1 g4 54. Ra3 Bb6+ 55. Kh2 Bf2 56. Rxh3 Nxh3 57. Kg2 f5 58. Kh2 f4
+59. Kh1 f3 60. Kh2 Bg1+ 61. Kh1 f2 62. Kg2 Ng5 63. Kh1 f1=R 64. Kg2 Re1 65. Kh1
+Nf3 66. Kg2 Nh4+ 67. Kg3 Nf5+ 68. Kg2 h4 69. Kh1 Bc5+ 70. Kh2 g3+ 71. Kg2 Nd4
+72. Kh3 Kg5 73. Kg2 Kf4 74. Kh3 Rg1 75. Kxh4 Rh1# 0-1
+
+[Event "Korea Youth(Ch)"]
+[Site "?"]
+[Date "2026.??.??"]
+[Round "?"]
+[White "Oh Jeong Min"]
+[Black "Choe Ha Joon"]
+[Result "1-0"]
+[ECO "D36"]
+[PlyCount "69"]
+[EventDate "2026.??.??"]
+
+1. c4 e6 2. Nc3 Nf6 3. d4 d5 4. cxd5 exd5 5. Bg5 c6 6. e3 Be7 7. Bd3 O-O 8. Qc2
+h6 9. Bh4 a5 10. Nf3 Na6 11. a3 Nc7 12. O-O Ne6 13. Rab1 Re8 14. b4 axb4 15.
+axb4 b5 16. Ne5 Bb7 17. Rfc1 Qb6 18. Qb3 Ne4 19. Nxe4 Bxh4 20. Nd6 Nxd4 21.
+exd4 Qxd4 22. Nf3 Qxf2+ 23. Kh1 Re7 24. Nxb7 Rxb7 25. Rf1 Qe3 26. Bh7+ Kxh7 27.
+Qxe3 Bf6 28. Qc5 Ra6 29. Nd4 Be7 30. Qc2+ Kh8 31. Rxf7 Rba7 32. Nxc6 Ra1 33.
+Nxa7 Rxa7 34. Qg6 Bxb4 35. Qxg7# 1-0
+
+[Event "Korea Youth(Ch)"]
+[Site "?"]
+[Date "2026.??.??"]
+[Round "?"]
+[White "Choe Ha Joon"]
+[Black "Choi June Ho"]
+[Result "1-0"]
+[ECO "B01"]
+[PlyCount "97"]
+[EventDate "2026.??.??"]
+
+1. e4 d5 2. exd5 Qxd5 3. Nc3 Qa5 4. d4 Nf6 5. Bd2 c6 6. Nf3 Bf5 7. Bc4 e6 8.
+O-O Bb4 9. a3 Bxc3 10. Bxc3 Qc7 11. Ne5 Nbd7 12. f3 Nxe5 13. dxe5 Nd5 14. Bxd5
+cxd5 15. Rf2 Rc8 16. Rc1 O-O 17. Qd4 b6 18. h4 h6 19. g4 Bg6 20. h5 Bh7 21. Qe3
+Qc5 22. Qd2 a5 23. g5 hxg5 24. Qxg5 Rfe8 25. h6 g6 26. Qf6 Qf8 27. Bd2 Rc4 28.
+c3 Rec8 29. b3 R4c5 30. f4 d4 31. Rh2 dxc3 32. Be1 b5 33. b4 axb4 34. axb4 Rc4
+35. Rh3 c2 36. Rh2 R8c7 37. Rd2 Rc8 38. Rh2 R8c7 39. Kf1 R7c6 40. Rd2 Rc8 41.
+Rh2 R8c7 42. Bd2 Rc8 43. Be3 Rxb4 44. Rhxc2 Rbc4 45. Rxc4 bxc4 46. f5 gxf5 47.
+Rc2 Bg6 48. h7+ Bxh7 49. Bh6 1-0
+
+[Event "Korea Youth(Ch)"]
+[Site "?"]
+[Date "2026.??.??"]
+[Round "?"]
+[White "Lee Ruk"]
+[Black "Choe Ha Joon"]
+[Result "1-0"]
+[ECO "D35"]
+[PlyCount "161"]
+[EventDate "2026.??.??"]
+
+1. d4 d5 2. c4 e6 3. Nc3 Nf6 4. cxd5 exd5 5. Bg5 c6 6. e3 h6 7. Bf4 Bf5 8. Bd3
+Bxd3 9. Qxd3 Bd6 10. Bg3 O-O 11. Nf3 Re8 12. O-O Ne4 13. Bxd6 Qxd6 14. Ne5 Nd7
+15. Nxd7 Qxd7 16. Ne2 Qd6 17. Ng3 Qg6 18. Qe2 f5 19. Qh5 Qxh5 20. Nxh5 Kf7 21.
+Nf4 Ke7 22. Rac1 Kd7 23. Nd3 Re7 24. Rc2 g5 25. b4 a5 26. Ne5+ Kd8 27. bxa5 Rc7
+28. f3 Nf6 29. Rc5 Nd7 30. Nxd7 Kxd7 31. e4 fxe4 32. fxe4 dxe4 33. Rf7+ Kd6 34.
+Rf6+ Kd7 35. Rxh6 Re8 36. Rh7+ Kc8 37. Rxc7+ Kxc7 38. Rxg5 Rd8 39. Kf2 Rxd4 40.
+Ke3 Rd5 41. Rg7+ Kc8 42. Rg8+ Kc7 43. Ra8 c5 44. Kxe4 Rd2 45. Rg8 Rxa2 46. Kd5
+Rxa5 47. h4 b6 48. Rg7+ Kd8 49. Kc6 Ra4 50. g4 c4 51. Rg8+ Ke7 52. Kb5 Kf7 53.
+Rc8 Ra5+ 54. Kxb6 Ra4 55. Kb5 Ra1 56. Rxc4 Kf6 57. Kc5 Rd1 58. Rd4 Rh1 59. h5
+Kg5 60. Kd6 Ra1 61. Re4 Ra6+ 62. Ke7 Ra7+ 63. Ke6 Ra6+ 64. Kf7 Ra7+ 65. Re7 Ra6
+66. Kg7 Kxg4 67. h6 Kf5 68. h7 Rg6+ 69. Kf8 Rf6+ 70. Kg8 Rg6+ 71. Rg7 Ra6 72.
+Rf7+ Kg6 73. h8=Q Ra8+ 74. Rf8 Ra7 75. Qf6+ Kh5 76. Qf5+ Kh4 77. Qf2+ Kg5 78.
+Qxa7 Kg6 79. Rf1 Kh6 80. Rg1 Kh5 81. Qh7# 1-0
+

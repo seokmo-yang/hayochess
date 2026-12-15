@@ -1,0 +1,2885 @@
+[Event "Korean League"]
+[Site "?"]
+[Date "2010.??.??"]
+[Round "?"]
+[White "Gu Ja Yun"]
+[Black "Kim Young Gun"]
+[Result "0-1"]
+[ECO "C47"]
+[PlyCount "76"]
+[EventDate "2010.??.??"]
+
+1. e4 e5 2. Nf3 Nc6 3. d4 exd4 4. Nxd4 Bb4+ 5. Nc3 Nf6 6. Nxc6 bxc6 7. Bd3 O-O
+8. O-O d6 9. Bg5 h6 10. Bh4 Re8 11. Re1 Be6 12. Qf3 g5 13. Bg3 Bg4 14. Qe3 Nh5
+15. a3 Bc5 16. Qd2 Nxg3 17. hxg3 Rb8 18. b4 Bd4 19. Rab1 Qf6 20. Ne2 Bxf2+ 21.
+Kf1 Be3+ 22. Nf4 Bxd2 23. Re2 Bxe2+ 24. Kxe2 Bxf4 25. gxf4 Qxf4 26. Rf1 Rxe4+
+27. Kd1 Qg4+ 28. Kc1 Qxg2 29. Rd1 Re3 30. Rd2 Re1+ 31. Rd1 Rxd1+ 32. Kxd1 Re8
+33. Kc1 Re1+ 34. Kb2 Qd5 35. a4 Qd4+ 36. Ka2 Ra1+ 37. Kb3 Rb1+ 38. Ka3 Qb2# 0-1
+
+[Event "Korean League"]
+[Site "?"]
+[Date "2010.??.??"]
+[Round "?"]
+[White "Lee Young Mi"]
+[Black "Gu Ja Yun"]
+[Result "1/2-1/2"]
+[ECO "A22"]
+[PlyCount "90"]
+[EventDate "2010.??.??"]
+
+1. c4 e5 2. Nc3 Nf6 3. g3 d5 4. cxd5 Nxd5 5. e4 Nxc3 6. bxc3 Nc6 7. Bg2 Bc5 8.
+Ne2 O-O 9. O-O Bg4 10. h3 Bh5 11. g4 Bg6 12. Kh2 Bd6 13. Rb1 Rb8 14. d3 h6 15.
+Kh1 Bc5 16. f4 Bb6 17. Bb2 exf4 18. Nxf4 Bh7 19. Nd5 Ne5 20. c4 Qd6 21. Qd2 c6
+22. Nxb6 axb6 23. Bxe5 Qxe5 24. Rxb6 Rfd8 25. Rfb1 Bxe4 26. Bxe4 Qxe4+ 27. dxe4
+Rxd2 28. a4 Rd4 29. a5 Rxc4 30. a6 Ra4 31. Rxb7 Ra8 32. Rb8+ Rxb8 33. Rxb8+ Kh7
+34. Rb6 Kg6 35. h4 f6 36. Rxc6 Kf7 37. Rc7+ Ke6 38. a7 g6 39. Kg2 Ke5 40. Kf3
+Ra3+ 41. Kg2 Kxe4 42. Rh7 Kf4 43. Rxh6 Kxg4 44. Rxg6+ Kxh4 45. Rxf6 Rxa7
+1/2-1/2
+
+[Event "Korean League"]
+[Site "?"]
+[Date "2010.??.??"]
+[Round "?"]
+[White "Gu Ja Yun"]
+[Black "Byun Sung Won"]
+[Result "0-1"]
+[ECO "C45"]
+[PlyCount "114"]
+[EventDate "2010.??.??"]
+
+1. e4 e5 2. Nf3 Nc6 3. d4 exd4 4. Nxd4 Qe7 5. Nc3 Nf6 6. Nxc6 dxc6 7. Bd3 Qd8
+8. O-O Bc5 9. e5 Nd5 10. Bc4 Be6 11. Nxd5 Bxd5 12. Bxd5 cxd5 13. Bf4 c6 14. Re1
+Qh4 15. g3 Qe7 16. Qg4 g6 17. e6 O-O 18. Bg5 Qc7 19. e7 Rfe8 20. Qe2 Qb6 21. b3
+Rac8 22. Qf3 Qc7 23. Qf6 Qd6 24. Qxd6 Bxd6 25. Re3 Rc7 26. Rae1 Kg7 27. Bf4
+Bxf4 28. gxf4 f6 29. Kg2 Kf7 30. Rh3 h5 31. Rf3 Rcxe7 32. Rxe7+ Rxe7 33. f5
+gxf5 34. Rxf5 Kg6 35. Rf3 Kg5 36. Kg3 Re4 37. Re3 Rxe3+ 38. fxe3 h4+ 39. Kf3 f5
+40. h3 Kg6 41. Kf4 Kf6 42. c3 b5 43. b4 a6 44. a3 Ke6 45. Kg5 Ke5 46. Kxh4 Ke4
+47. Kg5 Kxe3 48. Kxf5 Kd3 49. h4 Kxc3 50. h5 d4 51. h6 d3 52. h7 d2 53. h8=Q+
+Kc2 54. Qh2 Kc1 55. Qg1+ d1=Q 56. Qc5+ Qc2+ 57. Qxc2+ Kxc2 0-1
+
+[Event "Korean League"]
+[Site "?"]
+[Date "2010.??.??"]
+[Round "?"]
+[White "Bae Jung Gi"]
+[Black "Gu Ja Yun"]
+[Result "1-0"]
+[ECO "D37"]
+[PlyCount "129"]
+[EventDate "2010.??.??"]
+
+1. d4 d5 2. c4 e6 3. Nf3 Nf6 4. Nc3 Nc6 5. e3 Be7 6. Bd3 g6 7. cxd5 exd5 8. O-O
+O-O 9. h3 Be6 10. Re1 Qd7 11. a3 Rfe8 12. b4 a6 13. Bb2 b5 14. Rc1 Bf8 15. Ne2
+Qd6 16. Qc2 Bd7 17. Ne5 Nd8 18. Nxd7 Qxd7 19. Qxc7 Qxc7 20. Rxc7 Bd6 21. Rc2
+Nb7 22. Rec1 a5 23. Bxb5 Re7 24. Rc8+ Rxc8 25. Rxc8+ Kg7 26. bxa5 Nxa5 27. a4
+Rc7 28. Rxc7 Bxc7 29. Bc3 Ne4 30. Bxa5 Bxa5 31. Nf4 Nc3 32. Bc6 Kf6 33. Nxd5+
+Nxd5 34. Bxd5 Ke7 35. Kf1 h6 36. Ke2 f6 37. Kd3 Kd6 38. Bc4 Kc6 39. e4 Be1 40.
+f3 Ba5 41. Bb5+ Kd6 42. Kc4 Ke6 43. Be8 g5 44. Kb5 Bd8 45. a5 Bxa5 46. Kxa5 f5
+47. Kb5 fxe4 48. fxe4 Kf6 49. Kc6 Ke6 50. d5+ Ke5 51. d6 Kxe4 52. d7 Kf4 53.
+d8=Q Kg3 54. Qf6 Kxg2 55. Qxh6 Kf3 56. Qxg5 Ke4 57. h4 Kd4 58. h5 Ke4 59. h6
+Kd4 60. h7 Ke4 61. h8=Q Kd3 62. Qhh4 Kc3 63. Qgg3+ Kd2 64. Qhh2+ Kd1 65. Qgg1#
+1-0
+
+[Event "Korean League"]
+[Site "?"]
+[Date "2011.??.??"]
+[Round "?"]
+[White "Gu Ja Yun"]
+[Black "Yoo Young Jun"]
+[Result "1/2-1/2"]
+[ECO "C45"]
+[PlyCount "77"]
+[EventDate "2011.??.??"]
+
+1. e4 e5 2. Nf3 Nc6 3. d4 exd4 4. Nxd4 Bc5 5. Be3 Qf6 6. c3 d6 7. Bc4 Nge7 8.
+O-O O-O 9. Nxc6 Nxc6 10. Bxc5 dxc5 11. Nd2 Ne5 12. Bb3 Qg6 13. Re1 Bh3 14. g3
+Rad8 15. Re3 Bg4 16. Qe1 Rxd2 17. Qxd2 Nf3+ 18. Rxf3 Bxf3 19. Qf4 Bxe4 20. Qxc7
+Qf5 21. Qf4 Qxf4 22. gxf4 Re8 23. Re1 Kf8 24. Bd1 b5 25. f3 Bd5 26. Rxe8+ Kxe8
+27. a3 Ke7 28. Kf2 Kf6 29. Bc2 a5 30. Be4 Bxe4 31. fxe4 Ke6 32. Ke3 h6 33. h4
+h5 34. b4 axb4 35. axb4 Kd6 36. Kd3 g6 37. Ke3 Kc6 38. Kd3 Kd6 39. Ke3 1/2-1/2
+
+[Event "Korean League"]
+[Site "?"]
+[Date "2011.??.??"]
+[Round "?"]
+[White "Hwang Mi Yeon"]
+[Black "Gu Ja Yun"]
+[Result "0-1"]
+[ECO "C55"]
+[PlyCount "66"]
+[EventDate "2011.??.??"]
+
+1. e4 e5 2. Nf3 Nf6 3. Bc4 Nc6 4. Nc3 Bb4 5. Ng5 O-O 6. Nxf7 Rxf7 7. Bxf7+ Kxf7
+8. Qf3 Nd4 9. Qd3 d6 10. O-O Bd7 11. a3 Bxc3 12. dxc3 Bb5 13. c4 Bc6 14. f3 b5
+15. Rf2 bxc4 16. Qxc4+ Kf8 17. c3 Bb5 18. Qb4 a5 19. Qxd4 exd4 20. cxd4 Qe7 21.
+Bg5 h6 22. Bh4 g5 23. Bg3 Nh5 24. Bxd6 Qxd6 25. Rd1 Nf4 26. Kh1 Rc8 27. b3 Be2
+28. Ra1 Qc6 29. h3 Qc2 30. Kh2 Nd3 31. Rxe2 Qxe2 32. Kg3 h5 33. h4 Qf2+ 0-1
+
+[Event "BCC"]
+[Site "?"]
+[Date "2011.??.??"]
+[Round "?"]
+[White "Gu Ja Yun"]
+[Black "You Ha Neul"]
+[Result "0-1"]
+[ECO "C47"]
+[PlyCount "86"]
+[EventDate "2011.??.??"]
+
+1. e4 e5 2. Nf3 Nc6 3. Nc3 Nf6 4. d4 exd4 5. Nxd4 Bb4 6. Nxc6 bxc6 7. Bd3 d5 8.
+exd5 cxd5 9. a3 Bd6 10. Bg5 c6 11. O-O O-O 12. Qf3 Re8 13. Rfe1 Be6 14. Bxf6
+Qxf6 15. Qxf6 gxf6 16. Ba6 Rab8 17. b3 Be5 18. Re3 d4 19. Rxe5 fxe5 20. Ne4 Bf5
+21. Nf6+ Kf8 22. Nxe8 Kxe8 23. Rc1 Ke7 24. Kf1 Kd6 25. Bc4 f6 26. f3 Bg6 27. b4
+f5 28. c3 c5 29. cxd4 cxd4 30. Rd1 Rc8 31. Bb5 Rc3 32. Rd3 Rxd3 33. Bxd3 Kd5
+34. Ke2 e4 35. fxe4+ fxe4 36. Bb5 Bh5+ 37. Kf2 e3+ 38. Ke1 Ke4 39. Be2 Bxe2 40.
+Kxe2 d3+ 41. Kd1 Kd4 42. g4 Kc3 43. h4 e2+ 0-1
+
+[Event "BCC"]
+[Site "?"]
+[Date "2011.??.??"]
+[Round "?"]
+[White "Ryan"]
+[Black "Gu Ja Yun"]
+[Result "1-0"]
+[ECO "D30"]
+[PlyCount "83"]
+[EventDate "2011.??.??"]
+
+1. d4 d5 2. c4 e6 3. Nf3 Nf6 4. Bg5 c6 5. e3 Nbd7 6. Bd3 dxc4 7. Bxc4 b5 8. Bd3
+Bb7 9. O-O a6 10. Nc3 c5 11. dxc5 Bxc5 12. Ne4 O-O 13. Rc1 Rc8 14. Bxf6 gxf6
+15. Nxc5 Nxc5 16. Bb1 Qxd1 17. Rfxd1 Rfe8 18. b4 Na4 19. Nd4 Nc3 20. Rd2 Red8
+21. Rdc2 Nxb1 22. Rxc8 Rxc8 23. Rxb1 Be4 24. Ra1 Bd5 25. f3 Rc3 26. e4 Bc4 27.
+Nc6 Ra3 28. Kf2 Kf8 29. Kg3 Ke8 30. Rd1 Kf8 31. Kh4 Rxa2 32. Rd8+ Kg7 33. Kh3
+Bf1 34. Ra8 Bxg2+ 35. Kg3 Bf1 36. Ne7 Rg2+ 37. Kf4 e5+ 38. Kf5 Rf2 39. Rg8+ Kh6
+40. Kxf6 Rxf3+ 41. Nf5+ Kh5 42. Rg5# 1-0
+
+[Event "BCC"]
+[Site "?"]
+[Date "2011.??.??"]
+[Round "?"]
+[White "Song Ho Seong"]
+[Black "Gu Ja Yun"]
+[Result "0-1"]
+[ECO "C45"]
+[PlyCount "66"]
+[EventDate "2011.??.??"]
+
+1. e4 e5 2. Nf3 Nc6 3. d4 exd4 4. Nxd4 Bc5 5. Nxc6 Qf6 6. Qf3 dxc6 7. Nc3 Be6
+8. Be3 Bb4 9. Bd2 O-O-O 10. O-O-O Qg6 11. Bd3 Bg4 12. e5 Bxf3 13. Bxg6 Bxd1 14.
+Bf5+ Kb8 15. Rxd1 Ne7 16. Bd3 Ng6 17. Bg5 Rde8 18. Be3 Nxe5 19. Be2 Rd8 20. Re1
+Rhe8 21. Bd2 Rd7 22. f4 Ng6 23. Rf1 Bxc3 24. Bg4 Bxd2+ 25. Kd1 Rd6 26. c3 Bxc3+
+27. Kc2 Rd2+ 28. Kb3 Rxb2+ 29. Kc4 Bf6 30. Bd7 Re4+ 31. Kd3 Reb4 32. Re1 Rd4+
+33. Ke3 Rxd7 0-1
+
+[Event "BCC"]
+[Site "?"]
+[Date "2011.??.??"]
+[Round "?"]
+[White "Gu Ja Yun"]
+[Black "Jung In Je"]
+[Result "1/2-1/2"]
+[ECO "B23"]
+[PlyCount "85"]
+[EventDate "2011.??.??"]
+
+1. e4 c5 2. Nc3 d6 3. f4 Nc6 4. Nf3 g6 5. Bc4 Bg7 6. d3 Nf6 7. O-O O-O 8. Qe1
+Bg4 9. h3 Bxf3 10. Rxf3 Nd4 11. Rf2 a6 12. Be3 b5 13. Bb3 Nd7 14. Rd2 Kh8 15.
+Qh4 e6 16. Qg3 Nb6 17. Rf1 Qd7 18. Qh4 a5 19. a3 b4 20. Nb1 Nxb3 21. cxb3 f5
+22. Rf3 Qd8 23. Qf2 Rc8 24. Rc2 Qe7 25. e5 dxe5 26. Bxc5 Qc7 27. Bxf8 Qxc2 28.
+Bxg7+ Kxg7 29. Qxb6 Qxb1+ 30. Rf1 Rc1 31. Qb7+ Kh6 32. Rxc1 Qxc1+ 33. Kh2 Qxf4+
+34. Kh1 Qc1+ 35. Kh2 Qxb2 36. axb4 Qxb3 37. b5 a4 38. b6 a3 39. Qa7 a2 40. b7
+a1=Q 41. Qxa1 Qxb7 42. Qe1 Qd5 43. Qh4+ 1/2-1/2
+
+[Event "Seoul"]
+[Site "?"]
+[Date "2011.??.??"]
+[Round "?"]
+[White "Seo Eun Bin"]
+[Black "Gu Ja Yun"]
+[Result "0-1"]
+[ECO "C68"]
+[PlyCount "62"]
+[EventDate "2011.??.??"]
+
+1. e4 e5 2. Nf3 Nc6 3. Bb5 a6 4. Bxc6 dxc6 5. O-O Bg4 6. h3 Bh5 7. Nc3 Nf6 8.
+d3 Bd6 9. Bg5 O-O 10. Qe2 Bc5 11. Rad1 Qd6 12. Be3 Bb4 13. Ra1 Rad8 14. a3 Ba5
+15. Rfd1 Qe7 16. Bg5 h6 17. Bh4 Qe6 18. Qe3 Bb6 19. Qe2 Rfe8 20. Re1 Rd7 21.
+Bxf6 Qxf6 22. Rad1 Bxf3 23. Qxf3 Qxf3 24. gxf3 Bd4 25. Kf1 Re6 26. Re2 Rf6 27.
+Kg2 Rg6+ 28. Kf1 Rdd6 29. Rb1 Rdf6 30. Ree1 Rxf3 31. h4 Rxf2# 0-1
+
+[Event "Seoul"]
+[Site "?"]
+[Date "2011.??.??"]
+[Round "?"]
+[White "Gu Ja Yun"]
+[Black "Jang Kyung Sik"]
+[Result "0-1"]
+[ECO "B23"]
+[PlyCount "154"]
+[EventDate "2011.??.??"]
+
+1. e4 c5 2. Nc3 Nc6 3. f4 g6 4. Nf3 Bg7 5. Bc4 Nf6 6. O-O O-O 7. d3 d6 8. Qe1
+a6 9. Qh4 b5 10. Bb3 Qb6 11. Kh1 e6 12. f5 exf5 13. Bh6 Qd8 14. Ng5 Ne5 15. Nd5
+Neg4 16. Bxg7 Kxg7 17. h3 h6 18. hxg4 hxg5 19. Qxg5 Rh8+ 20. Kg1 Nxg4 21. Qxd8
+Rxd8 22. Ne7 Kf6 23. Bd5 Kxe7 24. Bxa8 Ne3 25. Rf2 Be6 26. Bb7 Rb8 27. Bxa6 Rb6
+28. exf5 Nxf5 29. Bxb5 Rxb5 30. b3 d5 31. a4 Ra5 32. c3 Bd7 33. Re1+ Kf8 34.
+Re5 Bc6 35. g4 Nh6 36. Re6 Bd7 37. Rd6 Ke7 38. Rxd5 Be6 39. Re2 Kf8 40. Rd8+
+Ke7 41. Rb8 Nxg4 42. Rb5 Ra7 43. Rxc5 Kd6 44. Rb5 Nf6 45. a5 Nd7 46. c4 Nc5 47.
+d4 Nb7 48. Rc2 f5 49. Re2 Bf7 50. Rb6+ Kd7 51. Re5 Nxa5 52. Reb5 Kc7 53. Rf6
+Be8 54. Re5 Kd7 55. Rd5+ Ke7 56. Rb6 Nc6 57. Rc5 Nxd4 58. Re5+ Kf7 59. Rd5 Ne6
+60. Rdd6 Nf8 61. Rf6+ Ke7 62. Kf2 Bf7 63. Rfc6 Ra2+ 64. Ke3 Be6 65. Kd4 Rd2+
+66. Kc3 Rd7 67. b4 f4 68. Ra6 f3 69. Ra1 g5 70. Rg1 g4 71. Rc5 f2 72. Rf1 g3
+73. Rg5 Bh3 74. Rg7+ Ke8 75. Rxg3 Bxf1 76. Rf3 Rd3+ 77. Rxd3 Bxd3 0-1
+
+[Event "Seoul"]
+[Site "?"]
+[Date "2011.??.??"]
+[Round "?"]
+[White "Shin Ji Heon"]
+[Black "Gu Ja Yun"]
+[Result "1-0"]
+[ECO "C50"]
+[PlyCount "129"]
+[EventDate "2011.??.??"]
+
+1. e4 e5 2. Nf3 Nc6 3. Bc4 Nf6 4. d3 Bc5 5. Nc3 d6 6. Bg5 Bb4 7. O-O Bxc3 8.
+bxc3 O-O 9. h3 h6 10. Bh4 Be6 11. Bb3 Na5 12. d4 g5 13. Bg3 Nxb3 14. cxb3 Nxe4
+15. c4 Nf6 16. dxe5 dxe5 17. Qxd8 Raxd8 18. Bxe5 Ne8 19. Nh2 c6 20. f4 f6 21.
+Bc3 Rd3 22. Rac1 Rg3 23. Rf3 Rxf3 24. Nxf3 Nd6 25. fxg5 hxg5 26. Re1 Kf7 27.
+Bb4 Rd8 28. Rd1 Ke7 29. h4 g4 30. Nh2 b6 31. Re1 Kf7 32. h5 c5 33. Bd2 Nxc4 34.
+bxc4 Rxd2 35. a3 Bxc4 36. Nxg4 Bd5 37. Ne3 Bb7 38. g4 b5 39. Rb1 a6 40. a4 Bc6
+41. axb5 axb5 42. Rf1 Be4 43. Rf4 Rd4 44. g5 Kg7 45. gxf6+ Kf7 46. Nf5 Rd1+ 47.
+Kf2 Bd3 48. Nh6+ Kf8 49. Ke3 c4 50. Rd4 Re1+ 51. Kd2 Re6 52. Ng4 Bf5 53. h6 Bg6
+54. Rd8+ Kf7 55. Rd7+ Kf8 56. h7 Bxh7 57. Rxh7 b4 58. Rb7 c3+ 59. Kc2 Re2+ 60.
+Kd3 Rd2+ 61. Ke3 Rb2 62. Nh6 Ke8 63. f7+ Kf8 64. Rb8+ Ke7 65. f8=Q+ 1-0
+
+[Event "Seoul"]
+[Site "?"]
+[Date "2011.??.??"]
+[Round "?"]
+[White "Gu Ja Yun"]
+[Black "Park Jae Yoon"]
+[Result "0-1"]
+[ECO "C47"]
+[PlyCount "52"]
+[EventDate "2011.??.??"]
+
+1. e4 e5 2. Nf3 Nc6 3. Nc3 Nf6 4. d4 Bb4 5. Nxe5 Nxe4 6. Qg4 Nxc3 7. Qxg7 Ne4+
+8. c3 Qf6 9. Qxf6 Nxf6 10. Nxc6 Bxc3+ 11. bxc3 dxc6 12. Bf4 Nd5 13. Bd2 Bf5 14.
+c4 Ne7 15. Bf4 O-O-O 16. Be5 Rhg8 17. Rd1 Rg4 18. h3 Re4+ 19. Be2 c5 20. f3 Re3
+21. Bf4 Re6 22. d5 Ra6 23. Rd2 Ng6 24. O-O Nxf4 25. g4 Nxe2+ 26. Rxe2 Bd3 0-1
+
+[Event "Seoul"]
+[Site "?"]
+[Date "2011.??.??"]
+[Round "?"]
+[White "Bae Ji Soo"]
+[Black "Gu Ja Yun"]
+[Result "0-1"]
+[ECO "A25"]
+[PlyCount "80"]
+[EventDate "2011.??.??"]
+
+1. c4 e5 2. Nc3 Nc6 3. g3 f5 4. Bg2 Nf6 5. e3 d5 6. cxd5 Nb4 7. d3 c6 8. a3
+Nbxd5 9. Nf3 Bd6 10. O-O O-O 11. Re1 Kh8 12. e4 Nxc3 13. bxc3 fxe4 14. dxe4 Bg4
+15. Qb3 Qe7 16. Nd2 Be6 17. Qc2 Rad8 18. Bb2 Bc5 19. Rf1 Ng4 20. Bf3 Ne3 21.
+fxe3 Bxe3+ 22. Kh1 Rxd2 23. Qb1 Bh3 24. Bc1 Bxf1 25. Bxd2 Bxd2 26. Qxf1 Bxc3
+27. Ra2 Qf7 28. Rf2 Bd4 29. Kg2 Bxf2 30. Qxf2 Qb3 31. Qf1 Qb2+ 32. Kh3 Qxa3 33.
+Kg2 Qb2+ 34. Kh3 Qc3 35. Kg2 Qd2+ 36. Kh3 Qe3 37. Kg2 Rf7 38. Qd1 Rf8 39. Qf1
+c5 40. g4 c4 0-1
+
+[Event "Seoul"]
+[Site "?"]
+[Date "2011.??.??"]
+[Round "?"]
+[White "Gu Ja Yun"]
+[Black "You Ga Ram"]
+[Result "0-1"]
+[ECO "C47"]
+[PlyCount "36"]
+[EventDate "2011.??.??"]
+
+1. e4 e5 2. Nf3 Nc6 3. Nc3 Nf6 4. d4 exd4 5. Nxd4 Bc5 6. Be3 Ne5 7. Bg5 c6 8.
+f4 Neg4 9. e5 Qe7 10. Be2 Ne3 11. Qd2 Bxd4 12. exf6 gxf6 13. Bh6 Rg8 14. Rc1
+Nxg2+ 15. Kd1 Be3 16. Qd3 Rg6 17. Rb1 Rxh6 18. Bf3 Nxf4 0-1
+
+[Event "Seoul"]
+[Site "?"]
+[Date "2011.??.??"]
+[Round "?"]
+[White "Kim Kwan Je"]
+[Black "Gu Ja Yun"]
+[Result "0-1"]
+[ECO "C68"]
+[PlyCount "80"]
+[EventDate "2011.??.??"]
+
+1. e4 e5 2. Nf3 Nc6 3. Bb5 a6 4. Bxc6 dxc6 5. d3 Bd6 6. d4 exd4 7. Qxd4 f6 8.
+O-O Bg4 9. Nbd2 Ne7 10. h3 Bxf3 11. Nxf3 Ng6 12. Re1 Nh4 13. Nxh4 Bh2+ 14. Kxh2
+Qxd4 15. Kg1 O-O-O 16. Nf5 Qd7 17. Bf4 g6 18. Rad1 Qxd1 19. Rxd1 Rxd1+ 20. Kh2
+gxf5 21. exf5 Re8 22. g4 Re2 23. Kg2 Rxc2 24. g5 fxg5 25. Bxg5 Rc5 26. f4 Rxf5
+27. Kg3 Rg1+ 28. Kh4 Rh1 29. Kg4 Rf8 30. h4 b5 31. f5 Rf1 32. f6 Rf7 33. Kh5 c5
+34. b3 c4 35. Kh6 c3 36. h5 c2 37. a4 R1xf6+ 38. Bxf6 c1=Q+ 39. Bg5 Qc6+ 40.
+Bf6 Qxf6# 0-1
+
+[Event "Seoul"]
+[Site "?"]
+[Date "2011.??.??"]
+[Round "?"]
+[White "Gu Ja Yun"]
+[Black "Song Ho Seong"]
+[Result "1-0"]
+[ECO "C30"]
+[PlyCount "97"]
+[EventDate "2011.??.??"]
+
+1. e4 e5 2. Bc4 Nc6 3. Nc3 Nf6 4. d3 Bc5 5. f4 d6 6. Nf3 O-O 7. a3 a5 8. f5 h6
+9. h3 Nd4 10. Bd2 c6 11. Ba2 d5 12. Rf1 b6 13. Na4 dxe4 14. dxe4 Nxe4 15. Nxc5
+Nxc5 16. g4 Nxf3+ 17. Qxf3 Qh4+ 18. Rf2 Bd7 19. O-O-O Rfe8 20. Be1 e4 21. Qe3
+Qf6 22. Bc3 Qe7 23. Qd4 Qg5+ 24. Kb1 e3 25. Re2 Rad8 26. h4 Bxf5 27. hxg5 Rxd4
+28. Rxd4 Bg6 29. Rd1 Ne4 30. Bd4 Nd2+ 31. Kc1 Ne4 32. Rxe3 Rb8 33. gxh6 gxh6
+34. Rde1 c5 35. Be5 Re8 36. Rxe4 Bxe4 37. Rxe4 Kh7 38. Bxf7 Rf8 39. Bc4 Re8 40.
+Bd3 Kg8 41. Bf4 Rc8 42. Bxh6 Rc6 43. Bf4 Rc8 44. Re7 Rd8 45. Kd2 c4 46. Bg5 Rd6
+47. Be3 cxd3 48. cxd3 Kf8 49. Rb7 1-0
+
+[Event "Seoul"]
+[Site "?"]
+[Date "2011.??.??"]
+[Round "?"]
+[White "Choi Jun Il"]
+[Black "Gu Ja Yun"]
+[Result "1-0"]
+[ECO "C68"]
+[PlyCount "33"]
+[EventDate "2011.??.??"]
+
+1. e4 e5 2. Nf3 Nc6 3. Bb5 a6 4. Bxc6 dxc6 5. O-O Bg4 6. h3 h5 7. d3 Qf6 8. Be3
+Bd6 9. Nbd2 Ne7 10. Nc4 Ng6 11. d4 exd4 12. Qxd4 Qxd4 13. Nxd4 Bd7 14. f4 O-O-O
+15. e5 Bc5 16. c3 Bf5 17. Nxf5 1-0
+
+[Event "Taipei"]
+[Site "?"]
+[Date "2011.??.??"]
+[Round "?"]
+[White "Wong Enoch"]
+[Black "Gu Ja Yun"]
+[Result "1-0"]
+[ECO "C56"]
+[PlyCount "57"]
+[EventDate "2011.??.??"]
+
+1. e4 e5 2. Nf3 Nc6 3. d4 exd4 4. Bc4 Nf6 5. e5 d5 6. Bb5 Nd7 7. O-O Be7 8. c3
+dxc3 9. Nxc3 a6 10. Ba4 Nb6 11. Bc2 Nb4 12. Bb3 Be6 13. Nd4 Nc6 14. Nxe6 fxe6
+15. Qh5+ g6 16. Qg4 Qd7 17. Bf4 O-O-O 18. Rfd1 Bc5 19. Ne4 Bd4 20. Nf6 Qf7 21.
+Qe2 Kb8 22. Rac1 Rhf8 23. Rxc6 bxc6 24. Rxd4 c5 25. Rd1 Kb7 26. a4 c4 27. Bc2
+Ka7 28. a5 Nd7 29. Qe3+ 1-0
+
+[Event "Taipei"]
+[Site "?"]
+[Date "2011.??.??"]
+[Round "?"]
+[White "Gu Ja Yun"]
+[Black "Nagase, M."]
+[Result "1/2-1/2"]
+[ECO "B23"]
+[PlyCount "59"]
+[EventDate "2011.??.??"]
+
+1. e4 c5 2. Nc3 e6 3. f4 a6 4. Nf3 d6 5. Be2 b5 6. a3 Bb7 7. d3 Nc6 8. Be3 d5
+9. exd5 exd5 10. Bf2 Nf6 11. Bh4 Be7 12. d4 c4 13. Ne5 O-O 14. Bf3 Ne8 15. Bxe7
+Nxe7 16. Bg4 Bc8 17. Bxc8 Qxc8 18. Qf3 Nc7 19. O-O-O a5 20. Ne2 f6 21. Ng4 Qd7
+22. Qh3 Qe8 23. Rhe1 Qf7 24. Ng3 Ng6 25. Nf5 Kh8 26. g3 Rad8 27. Re2 Rfe8 28.
+Rxe8+ Nxe8 29. Re1 Nd6 30. Nxd6 1/2-1/2
+
+[Event "Taipei"]
+[Site "?"]
+[Date "2011.??.??"]
+[Round "?"]
+[White "Can"]
+[Black "Gu Ja Yun"]
+[Result "1/2-1/2"]
+[ECO "C50"]
+[PlyCount "94"]
+[EventDate "2011.??.??"]
+
+1. e4 e5 2. Nf3 Nc6 3. Bc4 Nf6 4. d3 Bc5 5. Bg5 d6 6. h3 O-O 7. Nc3 Be6 8. Bb3
+Na5 9. Nd5 Nxb3 10. axb3 Bxd5 11. exd5 h6 12. Bh4 Re8 13. O-O c6 14. dxc6 bxc6
+15. Nd2 d5 16. Qf3 Be7 17. Rfe1 Nd7 18. Bxe7 Qxe7 19. Qe3 Qc5 20. c3 Qxe3 21.
+Rxe3 c5 22. Rae1 d4 23. Re4 f6 24. f4 Re7 25. cxd4 cxd4 26. Rxd4 exd4 27. Rxe7
+Nc5 28. g3 Nxd3 29. Rd7 Nc1 30. Kf1 Rb8 31. Rxd4 Nxb3 32. Rd5 Nxd2+ 33. Rxd2
+Rb3 34. Kg2 a5 35. h4 Kh7 36. h5 Rb5 37. g4 f5 38. Kg3 Rb3+ 39. Kh4 Rf3 40. Rd4
+fxg4 41. Kxg4 Rf2 42. Rd5 Rxb2 43. Rxa5 Rb6 44. Ra7 Rb5 45. f5 Rb4+ 46. Kg3 Rb6
+47. Kg4 Rf6 1/2-1/2
+
+[Event "Taipei"]
+[Site "?"]
+[Date "2011.??.??"]
+[Round "?"]
+[White "Jona"]
+[Black "Gu Ja Yun"]
+[Result "1-0"]
+[ECO "D53"]
+[PlyCount "81"]
+[EventDate "2011.??.??"]
+
+1. d4 d5 2. c4 e6 3. Nc3 Nf6 4. Bg5 Be7 5. Nf3 Nbd7 6. e3 c6 7. Bd3 dxc4 8.
+Bxc4 b5 9. Bd3 Bb7 10. Rc1 a6 11. O-O c5 12. dxc5 Nxc5 13. Bc2 O-O 14. b4 Ncd7
+15. a3 Rc8 16. Bb1 h6 17. Bf4 Qb6 18. Qe2 Rfd8 19. Ne5 Nxe5 20. Bxe5 Qc6 21. f3
+Qb6 22. Bd4 Qc6 23. Qb2 Qe8 24. Rfd1 Qf8 25. Qc2 g6 26. Qb2 Kh7 27. Nxb5 axb5
+28. Bxf6 Bxf6 29. Qxf6 Qg7 30. Qxg7+ Kxg7 31. Kf2 Rxc1 32. Rxc1 Rd2+ 33. Kg3
+Kf6 34. e4 Rb2 35. Rc7 Ba8 36. Bd3 Rb3 37. Bxb5 Rxa3 38. Be8 Bxe4 39. Rxf7+ Kg5
+40. h4+ Kh5 41. Kh3 1-0
+
+[Event "Taipei"]
+[Site "?"]
+[Date "2011.??.??"]
+[Round "?"]
+[White "Gu Ja Yun"]
+[Black "Song Ho Seong"]
+[Result "1-0"]
+[ECO "C30"]
+[PlyCount "65"]
+[EventDate "2011.??.??"]
+
+1. e4 e5 2. Bc4 Nc6 3. Nc3 Bc5 4. d3 Nf6 5. f4 d6 6. Nf3 Bg4 7. Nd5 Nxd5 8.
+Bxd5 O-O 9. c3 Rb8 10. f5 Qf6 11. Qc2 h6 12. Qe2 Ne7 13. h3 Bxf3 14. Qxf3 Nxd5
+15. exd5 Rfe8 16. Bd2 b5 17. b3 a5 18. g4 Qh4+ 19. Kf1 e4 20. dxe4 Rxe4 21. g5
+h5 22. Rh2 Rbe8 23. f6 g6 24. Rg2 Be3 25. Be1 Qf4 26. Qxf4 Rxf4+ 27. Bf2 Re5
+28. Re1 Bxf2 29. Rxf2 Rxf2+ 30. Kxf2 Kf8 31. Rxe5 dxe5 32. Ke3 Ke8 33. Ke4 1-0
+
+[Event "Taipei"]
+[Site "?"]
+[Date "2011.??.??"]
+[Round "?"]
+[White "Lee Hsiun Ting"]
+[Black "Gu Ja Yun"]
+[Result "1/2-1/2"]
+[ECO "C87"]
+[PlyCount "124"]
+[EventDate "2011.??.??"]
+
+1. e4 e5 2. Nf3 Nc6 3. Bb5 a6 4. Ba4 Nf6 5. O-O Be7 6. Re1 O-O 7. c3 d6 8. h3
+b5 9. Bc2 d5 10. d3 dxe4 11. dxe4 Qxd1 12. Rxd1 Be6 13. Be3 Rad8 14. Nbd2 h6
+15. a3 Rd7 16. Nf1 Rxd1 17. Rxd1 Rd8 18. Rxd8+ Nxd8 19. Nxe5 Nd7 20. Nxd7 Bxd7
+21. Bf4 Ne6 22. Bg3 c5 23. Ne3 Bg5 24. Kf1 Bxe3 25. fxe3 h5 26. Kf2 Kh7 27. e5+
+Kh6 28. Be4 c4 29. Kf3 Ng5+ 30. Kf4 Nxe4 31. Kxe4 Bc6+ 32. Kf5 Bxg2 33. Bf4+
+Kh7 34. h4 Bh3+ 35. Ke4 Kg6 36. Kd5 Bg4 37. Kc5 Bd1 38. Kb6 Ba4 39. Kxa6 Kf5
+40. Kb6 f6 41. exf6 gxf6 42. Kc5 Kg4 43. Kd5 Kxh4 44. Ke6 Kg4 45. Kxf6 Kf3 46.
+Kg5 Bc2 47. Kxh5 Ke2 48. Kg5 Kd1 49. Bd6 Kd2 50. Kf4 Bg6 51. e4 Kd3 52. e5 Be8
+53. e6 Kc2 54. e7 Kxb2 55. Bb4 Kc2 56. Ke5 Kd3 57. Kd5 Ke3 58. Kd6 Kf4 59. Kd5
+Kf5 60. a4 bxa4 61. Kxc4 Ke6 62. Kd4 Kd7 1/2-1/2
+
+[Event "Taipei"]
+[Site "?"]
+[Date "2011.??.??"]
+[Round "?"]
+[White "Gu Ja Yun"]
+[Black "Taufan"]
+[Result "0-1"]
+[ECO "B23"]
+[PlyCount "118"]
+[EventDate "2011.??.??"]
+
+1. e4 c5 2. Nc3 g6 3. f4 Bg7 4. Nf3 Nc6 5. Bc4 e6 6. O-O Nge7 7. d3 O-O 8. Bb3
+d5 9. Qe1 a6 10. Qh4 b6 11. f5 exf5 12. Bh6 dxe4 13. Ng5 Qd4+ 14. Kh1 exd3 15.
+Qxd4 Nxd4 16. Bxg7 Kxg7 17. cxd3 Nxb3 18. axb3 b5 19. Nxb5 h6 20. Nf3 Rd8 21.
+Rfe1 Nd5 22. Rec1 Bb7 23. Nc3 Nf4 24. Rc2 Nxd3 25. Na4 Rac8 26. Nb6 Rc6 27. Nc4
+Re6 28. Na5 Ba8 29. Nc4 Rde8 30. h3 Rb8 31. Rc3 Rd8 32. Kh2 Bxf3 33. gxf3 Re2+
+34. Kg1 Nxb2 35. Nxb2 Rxb2 36. Rxc5 Rxb3 37. Kg2 Rd2+ 38. Kg3 Rdd3 39. Rf1 Ra3
+40. Rc7 Rd8 41. Ra7 g5 42. Kg2 Ra2+ 43. Rf2 Rxf2+ 44. Kxf2 Rd2+ 45. Kg1 Ra2 46.
+Kf1 a5 47. Kg1 a4 48. Kf1 Rh2 49. Rxa4 Rxh3 50. Kg2 Rh5 51. Kg3 f4+ 52. Kg2 Rh4
+53. Rb4 Kg6 54. Rb6+ f6 55. Rb4 h5 56. Re4 g4 57. fxg4 hxg4 58. Rxf4 Kg5 59.
+Kg3 Rh3+ 0-1
+
+[Event "Taipei"]
+[Site "?"]
+[Date "2011.??.??"]
+[Round "?"]
+[White "Gu Ja Yun"]
+[Black "Wang Mi"]
+[Result "0-1"]
+[ECO "C27"]
+[PlyCount "68"]
+[EventDate "2011.??.??"]
+
+1. e4 e5 2. Bc4 Nf6 3. d3 h6 4. Nc3 Bc5 5. h3 O-O 6. f4 exf4 7. Bxf4 c6 8. Bb3
+Re8 9. Nf3 d5 10. e5 Nh5 11. Bh2 Nf6 12. d4 Bb6 13. Qd3 Nh7 14. O-O-O Be6 15.
+Rhf1 Nd7 16. Kb1 Bc7 17. a3 b5 18. Ne2 Bb6 19. Nf4 a5 20. a4 bxa4 21. Bxa4 Qc7
+22. Nxe6 Rxe6 23. Qf5 Ndf8 24. g4 Rb8 25. c3 Qb7 26. Rd2 Bd8 27. Ne1 Ng5 28.
+Nd3 Ne4 29. Rc2 Bg5 30. Re1 Qa6 31. Rd1 Qc4 32. b4 Nxc3+ 33. Ka1 axb4 34. Nb2
+Qa2# 0-1
+
+[Event "Taipei"]
+[Site "?"]
+[Date "2011.??.??"]
+[Round "?"]
+[White "Lee Qing Aun"]
+[Black "Gu Ja Yun"]
+[Result "1-0"]
+[ECO "C54"]
+[PlyCount "87"]
+[EventDate "2011.??.??"]
+
+1. e4 e5 2. Nf3 Nc6 3. Bc4 Nf6 4. d3 Bc5 5. c3 Bb6 6. Bb3 O-O 7. Nbd2 d6 8. h3
+Be6 9. Nf1 Na5 10. Bc2 Nc6 11. Ng3 h6 12. O-O d5 13. Qe2 Qd7 14. exd5 Qxd5 15.
+Re1 Qc5 16. Be3 Qb5 17. b4 Qd5 18. a3 Rad8 19. c4 Qd6 20. c5 Qd7 21. cxb6 axb6
+22. Bd2 Bd5 23. Nxe5 Qd6 24. b5 Nd4 25. Qd1 Nxb5 26. Nf5 Qe6 27. Ng6 Qxf5 28.
+Ne7+ Kh8 29. Nxf5 Be6 30. Nh4 Nd6 31. Rxe6 fxe6 32. Ng6+ Kg8 33. Nxf8 Rxf8 34.
+Rc1 c6 35. Bc3 Nd7 36. Qg4 Nf5 37. Bb3 Re8 38. Bxe6+ Rxe6 39. Qxf5 Re7 40. Re1
+Rf7 41. Re8+ Nf8 42. Bb4 b5 43. Bxf8 Rxf8 44. Qe6+ 1-0
+
+[Event "Seoul"]
+[Site "?"]
+[Date "2011.??.??"]
+[Round "?"]
+[White "Gu Ja Yun"]
+[Black "Shim Won Joon"]
+[Result "1/2-1/2"]
+[ECO "B23"]
+[PlyCount "132"]
+[EventDate "2011.??.??"]
+
+1. e4 c5 2. Nc3 d6 3. Bc4 Nf6 4. d3 a6 5. Bb3 e6 6. f4 Be7 7. Nf3 O-O 8. O-O b5
+9. a3 Qb6 10. Kh1 Nc6 11. Be3 Ng4 12. Qd2 Re8 13. h3 Nxe3 14. Qxe3 Nd4 15. Rf2
+Bb7 16. Ba2 Nxc2 17. Rxc2 Rac8 18. Rf1 Qc7 19. Rfc1 Qd7 20. Ne2 Rc7 21. b4 Rec8
+22. bxc5 Rxc5 23. Rxc5 dxc5 24. Ne5 Qd8 25. Qg3 c4 26. Rc3 Qa5 27. dxc4 Qd8 28.
+Rd3 Qa5 29. Rd4 Bc5 30. Rd7 Rc7 31. Rd8+ Bf8 32. Nd7 Rc8 33. Rxf8+ Rxf8 34.
+Nxf8 Kxf8 35. Qc3 Qd8 36. Qd4 Qa5 37. Kh2 f6 38. Qd8+ Kf7 39. Qd7+ Kg6 40. Qxb7
+Qd2 41. Bb1 Qxe2 42. e5+ f5 43. cxb5 axb5 44. Qd7 Qc4 45. Kg3 Qc3+ 46. Kh2 Qc4
+47. Kg3 h5 48. Bd3 h4+ 49. Kf3 Qb3 50. Qxb5 Qxa3 51. Qa6 Qb3 52. Qc4 Qb7+ 53.
+Kf2 Qb6+ 54. Kf1 Kf7 55. Bxf5 Ke7 56. Qxe6+ Qxe6 57. Bxe6 Kxe6 58. Kf2 Kf5 59.
+Kf3 g6 60. g4+ hxg3 61. Kxg3 g5 62. h4 gxf4+ 63. Kf3 Kxe5 64. h5 Kf5 65. h6 Kg6
+66. Kxf4 Kxh6 1/2-1/2
+
+[Event "Seoul"]
+[Site "?"]
+[Date "2011.??.??"]
+[Round "?"]
+[White "Song Ho Seong"]
+[Black "Gu Ja Yun"]
+[Result "1/2-1/2"]
+[ECO "C47"]
+[PlyCount "106"]
+[EventDate "2011.??.??"]
+
+1. e4 e5 2. Nf3 Nc6 3. Nc3 Nf6 4. d4 exd4 5. Nxd4 Bb4 6. Nxc6 bxc6 7. Bd3 d5 8.
+exd5 cxd5 9. O-O c6 10. a3 Bd6 11. Re1+ Be6 12. Bf5 Qe7 13. Bxe6 fxe6 14. Qe2
+e5 15. Bg5 O-O 16. Rad1 Qf7 17. h3 Rab8 18. b4 h6 19. Bxf6 Qxf6 20. Rd2 e4 21.
+Na2 Bf4 22. Rdd1 Qb2 23. c4 Qe5 24. cxd5 cxd5 25. Nc1 Bh2+ 26. Kh1 Rf5 27. g3
+Bxg3 28. fxg3 Qxg3 29. Qg2 Qxa3 30. Na2 Rbf8 31. Rf1 Rxf1+ 32. Rxf1 Rxf1+ 33.
+Qxf1 Qxa2 34. Qf5 Qb1+ 35. Kh2 Qb2+ 36. Kh1 Qc1+ 37. Kh2 Qd2+ 38. Kh1 Qe1+ 39.
+Kg2 Qe2+ 40. Kg1 Qe3+ 41. Kh2 Qf3 42. Qxd5+ Qf7 43. Qxe4 Qa2+ 44. Kh1 Qa1+ 45.
+Kh2 Qb2+ 46. Kh1 Qc1+ 47. Kh2 Qc7+ 48. Kh1 Qg3 49. Qe8+ Kh7 50. Qe4+ Qg6 51.
+Qf4 Qc6+ 52. Kh2 Qc2+ 53. Kh1 Qd1+ 1/2-1/2
+
+[Event "Seoul"]
+[Site "?"]
+[Date "2011.??.??"]
+[Round "?"]
+[White "Gu Ja Yun"]
+[Black "Park Jong Won"]
+[Result "1-0"]
+[ECO "C30"]
+[PlyCount "103"]
+[EventDate "2011.??.??"]
+
+1. e4 e5 2. Bc4 Nf6 3. d3 Nc6 4. Nc3 Bc5 5. f4 d6 6. Nf3 Bg4 7. h3 Bh5 8. g4
+Nxg4 9. hxg4 Bxg4 10. f5 Nd4 11. Rf1 Nxf3+ 12. Rxf3 Qh4+ 13. Kd2 h5 14. Nd5
+Qh2+ 15. Qe2 Qxe2+ 16. Kxe2 O-O-O 17. Be3 h4 18. Bxc5 dxc5 19. Kf2 Bxf3 20.
+Kxf3 c6 21. Ne3 Rd7 22. Ng4 f6 23. Be6 Kd8 24. Bxd7 Kxd7 25. Rh1 Ke7 26. Nf2
+Kf7 27. Kg4 g5 28. fxg6+ Kxg6 29. Rxh4 Rd8 30. b3 b5 31. Rh3 c4 32. Nd1 Rd4 33.
+Nb2 cxb3 34. axb3 f5+ 35. Kf3 fxe4+ 36. dxe4 Rd2 37. Rg3+ Kf6 38. Rg2 Rxg2 39.
+Kxg2 Ke6 40. Nd3 a5 41. Nb2 Kd6 42. Kf3 Kc5 43. c3 b4 44. cxb4+ axb4 45. Nd3+
+Kd4 46. Nxb4 c5 47. Nc6+ Kc3 48. Nxe5 Kxb3 49. Nd3 c4 50. Nc1+ Ka3 51. e5 c3
+52. Ne2 1-0
+
+[Event "Seoul"]
+[Site "?"]
+[Date "2011.??.??"]
+[Round "?"]
+[White "Ahn Hong Jin"]
+[Black "Gu Ja Yun"]
+[Result "1-0"]
+[ECO "C24"]
+[PlyCount "45"]
+[EventDate "2011.??.??"]
+
+1. e4 e5 2. Bc4 Nf6 3. d3 c6 4. Nf3 d5 5. Bb3 Bd6 6. Bg5 dxe4 7. dxe4 Bb4+ 8.
+Nbd2 Bg4 9. Bxf7+ Kf8 10. Bb3 Bxf3 11. gxf3 h6 12. Be3 Na6 13. c3 Bc5 14. Qe2
+Bb6 15. O-O-O Nc5 16. Kb1 Qd3+ 17. Qxd3 Nxd3 18. Rhf1 Nd7 19. Nc4 N7c5 20.
+Bxc5+ Nxc5 21. Nxe5 Ke8 22. Ng6 Rh7 23. Bg8 1-0
+
+[Event "Seoul"]
+[Site "?"]
+[Date "2011.??.??"]
+[Round "?"]
+[White "Gu Ja Yun"]
+[Black "Ahn Jae Min"]
+[Result "1-0"]
+[ECO "B00"]
+[PlyCount "85"]
+[EventDate "2011.??.??"]
+
+1. e4 Nc6 2. d4 e5 3. d5 Na5 4. a3 c5 5. Bd2 Nf6 6. b4 cxb4 7. axb4 Nxe4 8.
+bxa5 Bc5 9. Be3 Bxe3 10. fxe3 d6 11. Nf3 Bg4 12. Bd3 Nf6 13. c4 e4 14. h3 Bh5
+15. Bxe4 Nxe4 16. g4 Bg6 17. h4 h5 18. g5 f6 19. Qd4 Rf8 20. Rf1 Qe7 21. gxf6
+Rxf6 22. Nbd2 a6 23. Nxe4 Bxe4 24. Ng5 Rxf1+ 25. Kxf1 Qf8+ 26. Ke2 Bf5 27. Rf1
+g6 28. Ne6 Qf7 29. Qh8+ Ke7 30. Qxa8 Qe8 31. Qxe8+ Kxe8 32. Ng7+ Ke7 33. Nxf5+
+gxf5 34. Rxf5 Kd7 35. Rxh5 Ke7 36. Rg5 Kf6 37. Rg1 b5 38. cxb5 axb5 39. a6 b4
+40. a7 b3 41. a8=Q Ke5 42. Rg5+ Kf6 43. Qf8# 1-0
+
+[Event "Seoul"]
+[Site "?"]
+[Date "2011.??.??"]
+[Round "?"]
+[White "Gu Ja Yun"]
+[Black "Jang Jae Won"]
+[Result "0-1"]
+[ECO "B23"]
+[PlyCount "48"]
+[EventDate "2011.??.??"]
+
+1. e4 c5 2. Nc3 d6 3. Bc4 Nc6 4. d3 g6 5. f4 Bg7 6. Nf3 Bg4 7. h3 Bxf3 8. Qxf3
+e5 9. f5 Nd4 10. Qf2 gxf5 11. Be3 f4 12. Bxd4 cxd4 13. Ne2 Ne7 14. g3 d5 15.
+Bxd5 Nxd5 16. exd5 Qxd5 17. Rf1 fxg3 18. Qxg3 Rg8 19. Rf5 f6 20. Qg1 Rc8 21. c3
+dxc3 22. Nxc3 Bh6 23. Qxa7 Qxd3 24. Qa4+ Kf7 0-1
+
+[Event "BCC"]
+[Site "?"]
+[Date "2011.??.??"]
+[Round "?"]
+[White "Gu Ja Yun"]
+[Black "Ahn Hong Jin"]
+[Result "0-1"]
+[ECO "C01"]
+[PlyCount "36"]
+[EventDate "2011.??.??"]
+
+1. e4 d5 2. exd5 Nf6 3. d4 e6 4. Bg5 exd5 5. Nf3 Bb4+ 6. c3 Be7 7. Nbd2 Bf5 8.
+Be2 O-O 9. O-O h6 10. Bf4 Bd6 11. Bg3 c6 12. Nb3 Bxg3 13. hxg3 Nbd7 14. Bd3 Ne4
+15. Re1 Ndf6 16. Nc5 b6 17. Nb3 Bg4 18. Bxe4 dxe4 0-1
+
+[Event "BCC"]
+[Site "?"]
+[Date "2011.??.??"]
+[Round "?"]
+[White "Gu Ja Yun"]
+[Black "Oh Haeng Il"]
+[Result "0-1"]
+[ECO "B19"]
+[PlyCount "48"]
+[EventDate "2011.??.??"]
+
+1. e4 c6 2. d4 d5 3. Nc3 dxe4 4. Nxe4 Bf5 5. Ng3 Bg6 6. h4 h6 7. Nf3 Nf6 8. Bc4
+e6 9. O-O Bd6 10. Ne5 Bh7 11. Qe1 O-O 12. Nxf7 Rxf7 13. Bxe6 Bxc2 14. Qc3 Bg6
+15. Qb3 Qc7 16. Bxf7+ Bxf7 17. Qd3 Nd5 18. Nf5 Bf8 19. Bd2 Nd7 20. Qg3 Qxg3 21.
+Nxg3 Bg6 22. Rac1 Bd6 23. Ne2 N7f6 24. Nc3 Kf7 0-1
+
+[Event "BCC"]
+[Site "?"]
+[Date "2011.??.??"]
+[Round "?"]
+[White "Gu Ja Yun"]
+[Black "Park Won Sik"]
+[Result "0-1"]
+[ECO "C01"]
+[PlyCount "40"]
+[EventDate "2011.??.??"]
+
+1. e4 e6 2. d4 d5 3. exd5 exd5 4. Nf3 Nf6 5. Nc3 c6 6. a3 Bd6 7. Bg5 Be6 8. Be2
+Nbd7 9. O-O h6 10. Be3 Qc7 11. h3 g5 12. Nd2 Rg8 13. Bg4 Nxg4 14. hxg4 O-O-O
+15. Nb3 f5 16. gxf5 Bxf5 17. Ne2 Nf6 18. f3 Rde8 19. Qd2 Qe7 20. Kf2 g4 0-1
+
+[Event "BCC"]
+[Site "?"]
+[Date "2011.??.??"]
+[Round "?"]
+[White "Gu Ja Yun"]
+[Black "You Ha Neul"]
+[Result "0-1"]
+[ECO "C30"]
+[PlyCount "62"]
+[EventDate "2011.??.??"]
+
+1. e4 e5 2. Bc4 Nf6 3. d3 Nc6 4. Nc3 Bc5 5. f4 d6 6. Nf3 Bg4 7. Na4 Nd4 8. Nxc5
+dxc5 9. fxe5 Bxf3 10. gxf3 Nh5 11. Be3 Qh4+ 12. Bf2 Qh3 13. Bxd4 cxd4 14. Rf1
+Qxh2 15. Qd2 Qxe5 16. O-O-O O-O 17. f4 Qd6 18. e5 Qc5 19. Rg1 b5 20. Bb3 a5 21.
+a3 Rfb8 22. Qh2 a4 23. Ba2 b4 24. Qxh5 g6 25. Qf5 b3 26. Bb1 bxc2 27. Bxc2 Qb6
+28. b4 axb3 29. Bb1 Qa5 30. Rd2 Qc3+ 31. Kd1 Rxa3 0-1
+
+[Event "Korean League"]
+[Site "?"]
+[Date "2011.??.??"]
+[Round "?"]
+[White "Oh Min Ah"]
+[Black "Gu Ja Yun"]
+[Result "0-1"]
+[ECO "C71"]
+[PlyCount "88"]
+[EventDate "2011.??.??"]
+
+1. e4 e5 2. Nf3 Nc6 3. Bb5 a6 4. Ba4 d6 5. d4 Bd7 6. d5 Nce7 7. Bb3 Nf6 8. Qd3
+Ng6 9. c4 b6 10. Nc3 Be7 11. O-O O-O 12. Re1 Bg4 13. h3 Bxf3 14. Qxf3 Rc8 15.
+Bg5 Nd7 16. Bxe7 Qxe7 17. a4 Nc5 18. Bc2 a5 19. Rab1 Qg5 20. Bd1 Nh4 21. Qg4
+Qxg4 22. Bxg4 Rce8 23. Re3 f5 24. exf5 Nxf5 25. Ree1 Nd4 26. Nb5 Nxb5 27. axb5
+Kh8 28. Re3 Re7 29. b4 axb4 30. Rxb4 Ref7 31. f3 g6 32. h4 h5 33. Bh3 Rf4 34.
+Ra3 Rxh4 35. Ra7 Rf7 36. Be6 Nxe6 37. dxe6 Re7 38. Rba4 Kg7 39. R4a6 Kf6 40.
+Ra8 Kxe6 41. Rg8 Kf7 42. Raa8 Kf6 43. Raf8+ Kg5 44. Kf2 Rxc4 0-1
+
+[Event "Korean League"]
+[Site "?"]
+[Date "2011.??.??"]
+[Round "?"]
+[White "Gu Ja Yun"]
+[Black "Oh Min Jee"]
+[Result "0-1"]
+[ECO "C28"]
+[PlyCount "90"]
+[EventDate "2011.??.??"]
+
+1. e4 e5 2. Bc4 Nf6 3. d3 Nc6 4. Nc3 Bc5 5. f4 O-O 6. f5 Bb4 7. Bg5 b6 8. a3
+Bc5 9. Nd5 Be7 10. Nxe7+ Qxe7 11. Nf3 h6 12. Bh4 d6 13. Bd5 Bb7 14. O-O Rab8
+15. b4 a6 16. c4 b5 17. Qd2 Rfe8 18. Rfd1 Nd8 19. Bxb7 Rxb7 20. a4 Nc6 21. axb5
+axb5 22. Ra6 Nb8 23. Ra5 bxc4 24. dxc4 Nc6 25. Rb5 Ra7 26. Ne1 Nd4 27. Rd5 c6
+28. Rxd4 exd4 29. Qxd4 Rd7 30. Bxf6 gxf6 31. Kh1 Rdd8 32. Nf3 Kg7 33. Nd2 c5
+34. Qc3 cxb4 35. Qxb4 Qe5 36. Re1 Rb8 37. Qa3 Qf4 38. Qg3+ Qxg3 39. hxg3 Rb2
+40. Nf3 Rc2 41. Rd1 Rxe4 42. Rxd6 Rcxc4 43. Nd2 Rc1+ 44. Kh2 Rg4 45. Nf3 Rc5
+0-1
+
+[Event "BCC"]
+[Site "?"]
+[Date "2011.??.??"]
+[Round "?"]
+[White "Gu Ja Yun"]
+[Black "Oh Haeng Il"]
+[Result "0-1"]
+[ECO "B19"]
+[PlyCount "61"]
+[EventDate "2011.??.??"]
+
+1. e4 c6 2. d4 d5 3. Nc3 dxe4 4. Nxe4 Bf5 5. Ng3 Bg6 6. h4 h6 7. Nf3 Nd7 8. Bc4
+e6 9. O-O Ngf6 10. Re1 Be7 11. Qe2 Nd5 12. h5 Bh7 13. c3 O-O 14. Bxd5 cxd5 15.
+Bf4 Nf6 16. Rac1 Ne4 17. c4 Nxg3 18. Bxg3 Rc8 19. b3 Ba3 20. Rcd1 Bb4 21. Rf1
+Bf5 22. Nh4 Be4 23. Qg4 Qg5 24. Qe2 Rfd8 25. cxd5 exd5 26. Nf3 Qxh5 27. Rfe1
+Bxe1 28. Rxe1 Bxf3 29. gxf3 Re8 30. Qxe8+ Rxe8 31. Rxe8+ 0-1
+
+[Event "BCC"]
+[Site "?"]
+[Date "2011.??.??"]
+[Round "?"]
+[White "Gu Ja Yun"]
+[Black "Park Won Sik"]
+[Result "0-1"]
+[ECO "C28"]
+[PlyCount "58"]
+[EventDate "2011.??.??"]
+
+1. e4 e5 2. Bc4 d6 3. Nc3 Nf6 4. d3 Be7 5. f4 Bg4 6. Nf3 Nc6 7. h3 Bxf3 8. Qxf3
+Nd4 9. Qf2 c6 10. Be3 c5 11. Bxd4 cxd4 12. Nd5 Nxd5 13. Bxd5 O-O 14. O-O-O exf4
+15. Qxd4 Bf6 16. Qf2 Rb8 17. Kb1 a5 18. Qxf4 Qb6 19. Qc1 h6 20. h4 a4 21. c3
+Rfc8 22. Bc4 Qa5 23. Ka1 b5 24. Bd5 Rxc3 25. Qb1 a3 26. Rd2 axb2+ 27. Rxb2 Qa3
+28. Rd1 Bd4 29. Rdd2 Rbc8 0-1
+
+[Event "BCC"]
+[Site "?"]
+[Date "2011.??.??"]
+[Round "?"]
+[White "Kim Dong Wook"]
+[Black "Gu Ja Yun"]
+[Result "0-1"]
+[ECO "C55"]
+[PlyCount "68"]
+[EventDate "2011.??.??"]
+
+1. e4 e5 2. Nf3 Nc6 3. Nc3 Nf6 4. Bc4 Nxe4 5. Nxe5 Nxe5 6. Nxe4 Nxc4 7. Qf3 d5
+8. d3 dxe4 9. Qxe4+ Qe7 10. O-O Qxe4 11. dxe4 Be7 12. b3 Nd6 13. Re1 Nb5 14.
+Bb2 O-O 15. Re3 Bc5 16. Rg3 g6 17. Rd1 Nd6 18. Rg5 Bb6 19. e5 Ne4 20. Rg4 Nxf2
+21. Bd4 Nxg4 22. Bxb6 axb6 23. a4 Bf5 24. e6 fxe6 25. h3 Ne3 26. Rd7 Rac8 27.
+Rd2 Bxc2 28. Re2 Rf1+ 29. Kh2 h5 30. b4 Rcf8 31. a5 h4 32. Rxe3 Rd1 33. Rxe6
+Rff1 34. g3 Rf2# 0-1
+
+[Event "BCC"]
+[Site "?"]
+[Date "2011.??.??"]
+[Round "?"]
+[White "Ahn Hong Jin"]
+[Black "Gu Ja Yun"]
+[Result "1-0"]
+[ECO "C30"]
+[PlyCount "47"]
+[EventDate "2011.??.??"]
+
+1. e4 e5 2. Nc3 Nc6 3. Bc4 Nf6 4. d3 Bc5 5. f4 d6 6. Nf3 Bg4 7. Na4 Bb6 8. c3
+Bh5 9. Nxb6 axb6 10. f5 d5 11. exd5 Nxd5 12. h3 Bxf3 13. Qxf3 Nf6 14. Bg5 Qd6
+15. O-O e4 16. Qe3 O-O 17. Bxf6 Qxf6 18. dxe4 Ne5 19. Bb3 Rad8 20. Rad1 Rxd1
+21. Rxd1 Rd8 22. Rxd8+ Qxd8 23. Qf4 Nd3 24. Qd2 1-0
+
+[Event "BCC"]
+[Site "?"]
+[Date "2011.??.??"]
+[Round "?"]
+[White "Gu Ja Yun"]
+[Black "Song Ho Seong"]
+[Result "0-1"]
+[ECO "C30"]
+[PlyCount "26"]
+[EventDate "2011.??.??"]
+
+1. e4 e5 2. Nc3 Nf6 3. Bc4 Nc6 4. d3 Bc5 5. f4 d6 6. Nf3 Bg4 7. Na4 Nd4 8. Nxc5
+dxc5 9. fxe5 Bxf3 10. gxf3 Nd7 11. Be3 Nxe5 12. Bxd4 cxd4 13. Qd2 Nxf3+ 0-1
+
+[Event "Korean League"]
+[Site "?"]
+[Date "2011.??.??"]
+[Round "?"]
+[White "Gu Ja Yun"]
+[Black "Hwang Jae Yoon"]
+[Result "1-0"]
+[ECO "C23"]
+[PlyCount "55"]
+[EventDate "2011.??.??"]
+
+1. e4 e5 2. Bc4 Qf6 3. d3 Bc5 4. Nf3 d6 5. Nc3 Bg4 6. Nd5 Qd8 7. Be3 Bxe3 8.
+fxe3 c6 9. Nc3 Nf6 10. h3 Bxf3 11. Qxf3 O-O 12. O-O-O b5 13. Bb3 Na6 14. d4
+exd4 15. exd4 Re8 16. e5 Nd7 17. Bxf7+ Kh8 18. Bxe8 Qg5+ 19. Kb1 Rxe8 20. Qxc6
+Nab8 21. Qxd6 Qxg2 22. Nxb5 Rc8 23. Rc1 Qb7 24. Na3 Na6 25. e6 Rb8 26. b3 Nf6
+27. e7 Ne4 28. Qd8+ 1-0
+
+[Event "BCC"]
+[Site "?"]
+[Date "2011.??.??"]
+[Round "?"]
+[White "Gu Ja Yun"]
+[Black "Park Won Sik"]
+[Result "0-1"]
+[ECO "C26"]
+[PlyCount "48"]
+[EventDate "2011.??.??"]
+
+1. e4 e5 2. Bc4 Nf6 3. d3 Bc5 4. Nc3 c6 5. f4 exf4 6. Bxf4 Bxg1 7. Rxg1 d6 8.
+Qd2 Bg4 9. h3 Be6 10. Bxe6 fxe6 11. O-O-O e5 12. Bg5 Nbd7 13. d4 h6 14. Bxf6
+Nxf6 15. dxe5 dxe5 16. Qxd8+ Rxd8 17. Rxd8+ Kxd8 18. Re1 Kc7 19. b3 Rd8 20. Rd1
+Rf8 21. Rf1 Kd6 22. Kd2 Ke6 23. Rf3 b5 24. Rg3 b4 0-1
+
+[Event "BCC"]
+[Site "?"]
+[Date "2011.??.??"]
+[Round "?"]
+[White "Gu Ja Yun"]
+[Black "Clinton"]
+[Result "1-0"]
+[ECO "C01"]
+[PlyCount "73"]
+[EventDate "2011.??.??"]
+
+1. e4 e6 2. d4 d5 3. exd5 exd5 4. Bd3 Be6 5. Bf4 Nf6 6. Nf3 h6 7. O-O Be7 8.
+Re1 O-O 9. Qe2 Nbd7 10. Bg6 c5 11. Bxf7+ Bxf7 12. Qxe7 Ne4 13. Qxd8 Raxd8 14.
+Nc3 Ndf6 15. dxc5 Nxc5 16. Rad1 Nfe4 17. Bd2 Bh5 18. Re3 Nxd2 19. Rxd2 Bxf3 20.
+Rxf3 Rxf3 21. gxf3 d4 22. Nb5 a6 23. Rxd4 Rxd4 24. Nxd4 Kf7 25. Kg2 Kf6 26. f4
+Na4 27. b3 Nc3 28. a3 Nb1 29. a4 Nd2 30. c3 Ne4 31. c4 Nd2 32. c5 g5 33. fxg5+
+hxg5 34. b4 Nc4 35. b5 g4 36. b6 Ke5 37. c6 1-0
+
+[Event "BCC"]
+[Site "?"]
+[Date "2011.??.??"]
+[Round "?"]
+[White "Renidor"]
+[Black "Gu Ja Yun"]
+[Result "1-0"]
+[ECO "D31"]
+[PlyCount "29"]
+[EventDate "2011.??.??"]
+
+1. d4 d5 2. c4 e6 3. Nc3 c6 4. Nf3 dxc4 5. e3 b5 6. Be2 Bb4 7. O-O a5 8. a4 Nf6
+9. Qc2 Bxc3 10. bxc3 O-O 11. Ba3 Re8 12. Rfd1 Bd7 13. Ne5 Nd5 14. Bf3 Nb6 15.
+axb5 1-0
+
+[Event "BCC"]
+[Site "?"]
+[Date "2011.??.??"]
+[Round "?"]
+[White "You Ha Neul"]
+[Black "Gu Ja Yun"]
+[Result "1-0"]
+[ECO "C24"]
+[PlyCount "51"]
+[EventDate "2011.??.??"]
+
+1. e4 e5 2. Bc4 Nf6 3. d3 c6 4. Nf3 d5 5. Bb3 Bd6 6. Bg5 dxe4 7. dxe4 h6 8. Bh4
+g5 9. Bg3 Qc7 10. Nc3 Nh5 11. Qd3 Nxg3 12. fxg3 Bd7 13. O-O Na6 14. Bxf7+ Kxf7
+15. Nxe5+ Ke8 16. Nf7 Bc5+ 17. Kh1 Rf8 18. Nxh6 Rxf1+ 19. Rxf1 Be6 20. Na4 Bd6
+21. Nf5 Bxf5 22. Rxf5 Ke7 23. Rxg5 Rf8 24. h4 Nb4 25. Qb3 Nxa2 26. Rg7+ 1-0
+
+[Event "Korean League"]
+[Site "?"]
+[Date "2011.??.??"]
+[Round "?"]
+[White "Byun Sung Won"]
+[Black "Gu Ja Yun"]
+[Result "1-0"]
+[ECO "C79"]
+[PlyCount "61"]
+[EventDate "2011.??.??"]
+
+1. e4 e5 2. Nf3 Nc6 3. Bb5 a6 4. Ba4 Nf6 5. O-O d6 6. Re1 Bg4 7. h3 Bh5 8. d3
+b5 9. Bb3 Nd4 10. Nbd2 Nxb3 11. Nxb3 c5 12. Nbd2 Be7 13. Nf1 Qa5 14. Bd2 Qb6
+15. Ng3 Bxf3 16. Qxf3 O-O 17. Nf5 Bd8 18. Qg3 g6 19. h4 Nh5 20. Qg4 Nf6 21. Qg3
+Nh5 22. Nh6+ Kh8 23. Qg4 Nf6 24. Qg3 Nh5 25. Qh3 Be7 26. g4 Nf6 27. h5 gxh5 28.
+gxh5 Ng8 29. Nf5 Bf6 30. Qg4 Qc7 31. Bg5 1-0
+
+[Event "Korean League"]
+[Site "?"]
+[Date "2011.??.??"]
+[Round "?"]
+[White "Gu Ja Yun"]
+[Black "Park Jae Yun"]
+[Result "1-0"]
+[ECO "C24"]
+[PlyCount "133"]
+[EventDate "2011.??.??"]
+
+1. e4 e5 2. Bc4 Nf6 3. d3 d5 4. exd5 Nxd5 5. Nf3 Bg4 6. h3 Bxf3 7. Qxf3 c6 8.
+Nc3 Bb4 9. a3 Bxc3+ 10. bxc3 O-O 11. Bd2 b5 12. Bb3 h6 13. O-O a5 14. Qg3 Qf6
+15. Rfe1 Nd7 16. Rab1 Rab8 17. c4 bxc4 18. Bxc4 a4 19. Rxb8 Rxb8 20. Bxd5 cxd5
+21. Bc3 Rc8 22. Bxe5 Nxe5 23. Qxe5 Rxc2 24. Qxf6 gxf6 25. Re8+ Kg7 26. Rd8 Rc3
+27. Rxd5 Rxa3 28. Ra5 f5 29. d4 Kf6 30. Ra6+ Kg7 31. d5 f6 32. d6 Kf7 33. d7
+Ke7 34. Rxf6 Kxd7 35. Rxh6 Rb3 36. Ra6 a3 37. Kh2 Ke7 38. f3 f4 39. h4 Kf7 40.
+Ra4 Kg6 41. Ra5 Kh6 42. Kh3 Rc3 43. Kg4 Rb3 44. Kxf4 Rb4+ 45. Kg3 Rb3 46. Ra4
+Kh5 47. Ra5+ Kg6 48. Kg4 Rb4+ 49. f4 Rb3 50. g3 Re3 51. Ra6+ Kf7 52. h5 Kg7 53.
+Kh4 Rf3 54. g4 Rxf4 55. Rxa3 Kh6 56. Ra6+ Kg7 57. Kg5 Rf2 58. Ra7+ Kh8 59. h6
+Rf8 60. Kh5 Rg8 61. Rg7 Rxg7 62. hxg7+ Kh7 63. g8=Q+ Kxg8 64. Kg6 Kh8 65. Kh6
+Kg8 66. g5 Kf7 67. Kh7 1-0
+
+[Event "BCC"]
+[Site "?"]
+[Date "2011.??.??"]
+[Round "?"]
+[White "Oh Haeng Il"]
+[Black "Gu Ja Yun"]
+[Result "1-0"]
+[ECO "C78"]
+[PlyCount "69"]
+[EventDate "2011.??.??"]
+
+1. e4 e5 2. Nf3 Nc6 3. Bb5 a6 4. Ba4 Nf6 5. O-O b5 6. Bb3 d6 7. Ng5 Be6 8. Bxe6
+fxe6 9. Nxe6 Qe7 10. Nxf8 Qxf8 11. d3 Qf7 12. a4 O-O 13. Nc3 b4 14. Nb1 Ng4 15.
+Qxg4 Nd4 16. Qd1 b3 17. cxb3 Qxb3 18. Qxb3+ Nxb3 19. Ra3 Rab8 20. Be3 Na5 21.
+Bd2 Nc6 22. Bc3 Nb4 23. Rd1 Nc2 24. Ra2 Nd4 25. Bxd4 exd4 26. Nd2 Rf6 27. Rc1
+c5 28. Nc4 Rb3 29. Ra3 Rb8 30. Re1 Rd8 31. Rb3 d5 32. exd5 Rxd5 33. h3 Kf7 34.
+Rb7+ Kg6 35. Ree7 1-0
+
+[Event "BCC"]
+[Site "?"]
+[Date "2011.??.??"]
+[Round "?"]
+[White "Gu Ja Yun"]
+[Black "Lee Jun Hyeok"]
+[Result "0-1"]
+[ECO "B23"]
+[PlyCount "36"]
+[EventDate "2011.??.??"]
+
+1. e4 c5 2. Nc3 d6 3. Bc4 Nf6 4. d3 e6 5. Bg5 Be7 6. f4 h6 7. Bh4 O-O 8. Nf3
+Nxe4 9. Bxe7 Nxc3 10. Bxd8 Nxd1 11. Be7 Ne3 12. Bb3 Nxg2+ 13. Kf1 Nxf4 14. Bxd6
+Ng6 15. Bxf8 Kxf8 16. Rg1 b6 17. Ke2 Bb7 18. Bxe6 Nf4+ 0-1
+
+[Event "BCC"]
+[Site "?"]
+[Date "2011.??.??"]
+[Round "?"]
+[White "Ahn Hong Jin"]
+[Black "Gu Ja Yun"]
+[Result "1-0"]
+[ECO "C50"]
+[PlyCount "94"]
+[EventDate "2011.??.??"]
+
+1. e4 e5 2. Nf3 Nc6 3. Bc4 Bc5 4. Nc3 Nf6 5. d3 d6 6. Bg5 Be6 7. Bxe6 fxe6 8.
+Qd2 O-O 9. O-O-O Bb4 10. a3 Ba5 11. Be3 d5 12. exd5 exd5 13. d4 Ne4 14. Qe1
+Nxd4 15. Nxd4 exd4 16. Bxd4 c5 17. Be3 d4 18. Bxd4 Nxc3 19. Qe6+ Rf7 20. Bxc3
+Qg5+ 21. Qe3 Qxe3+ 22. fxe3 Bxc3 23. bxc3 Rf2 24. Rhg1 Re2 25. Rde1 Rf2 26. e4
+Rd8 27. Rd1 Rxd1+ 28. Kxd1 Kf7 29. Kc1 Ke6 30. Kb2 Re2 31. Kb3 b5 32. h3 Rxe4
+33. g4 Re3 34. h4 Re4 35. h5 Kf6 36. Rf1+ Ke6 37. Rf5 Re5 38. c4 Rxf5 39. gxf5+
+Kxf5 40. cxb5 Ke5 41. c4 g5 42. hxg6 hxg6 43. a4 g5 44. a5 Kd6 45. Kc3 Kc7 46.
+Kd3 Kd6 47. Ke4 Ke6 1-0
+
+[Event "Korean League"]
+[Site "?"]
+[Date "2011.??.??"]
+[Round "?"]
+[White "Gu Ja Yun"]
+[Black "Park Jae Hyuck"]
+[Result "0-1"]
+[ECO "C28"]
+[PlyCount "58"]
+[EventDate "2011.??.??"]
+
+1. e4 e5 2. Bc4 Nc6 3. Nc3 Nf6 4. d3 d6 5. Bg5 Be7 6. Be3 O-O 7. Nf3 Bg4 8. Qd2
+a6 9. O-O-O Na5 10. Bb3 Nxb3+ 11. axb3 c5 12. h3 Bh5 13. Rhg1 Nd7 14. g4 Bg6
+15. Nd5 f6 16. h4 Nb6 17. Nxe7+ Qxe7 18. h5 Bf7 19. g5 Bxh5 20. gxf6 Qxf6 21.
+Bh6 g6 22. Bxf8 Rxf8 23. Nxe5 dxe5 24. Rdf1 Qf4 25. Qxf4 Rxf4 26. Rg5 Nd7 27.
+Kd2 Kf8 28. Ke3 h6 29. Rxe5 Rf3+ 0-1
+
+[Event "Korean League"]
+[Site "?"]
+[Date "2011.??.??"]
+[Round "?"]
+[White "Mun Ji Hwan"]
+[Black "Gu Ja Yun"]
+[Result "1-0"]
+[ECO "C50"]
+[PlyCount "87"]
+[EventDate "2011.??.??"]
+
+1. e4 e5 2. Nf3 Nc6 3. Bc4 Bc5 4. d3 Nf6 5. Bg5 d6 6. h3 Be6 7. Bb3 O-O 8. Nc3
+Bb4 9. O-O Bxc3 10. bxc3 Na5 11. Re1 Nxb3 12. axb3 h6 13. Bh4 a6 14. d4 exd4
+15. cxd4 c6 16. c4 g5 17. Bg3 Nh5 18. Bh2 d5 19. Nd2 Ng7 20. exd5 cxd5 21. c5
+Qf6 22. Be5 Qg6 23. Qb1 Qxb1 24. Nxb1 Nf5 25. g4 Nh4 26. Re3 Ng6 27. Nc3 Nxe5
+28. Rxe5 Rfe8 29. Nxd5 Bxd5 30. Rxd5 Rad8 31. Rxd8 Rxd8 32. Rd1 Rd5 33. Kg2 Kg7
+34. Kf3 Kf6 35. Ke4 Ke6 36. Re1 f5+ 37. Kd3+ Kf6 38. Kc4 Rd7 39. Re5 fxg4 40.
+hxg4 Re7 41. Rxe7 Kxe7 42. Kd5 Kf6 43. Kd6 Kf7 44. Kc7 1-0
+
+[Event "BCC"]
+[Site "?"]
+[Date "2011.??.??"]
+[Round "?"]
+[White "Gu Ja Yun"]
+[Black "Kim Chang Hoon"]
+[Result "1/2-1/2"]
+[ECO "B13"]
+[PlyCount "113"]
+[EventDate "2011.??.??"]
+
+1. e4 c6 2. d4 d5 3. exd5 cxd5 4. Bf4 Nc6 5. c3 Bf5 6. Bd3 Bxd3 7. Qxd3 Nf6 8.
+Nd2 e6 9. Ngf3 Bd6 10. Ne5 Qc7 11. Ndf3 Nd7 12. Qe3 O-O 13. O-O Rae8 14. Bg3 f6
+15. Nxd7 Qxd7 16. Bxd6 Qxd6 17. Rfe1 Re7 18. Re2 Rfe8 19. Rae1 e5 20. dxe5 fxe5
+21. Rd1 d4 22. Qe4 Rf8 23. Ng5 Qh6 24. Nf3 Rf4 25. Qd5+ Qe6 26. Qxe6+ Rxe6 27.
+cxd4 Rd6 28. d5 e4 29. Ng5 Rf5 30. Nxe4 Rdxd5 31. Rxd5 Rxd5 32. g3 Nd4 33. Re3
+Re5 34. Kg2 Nf5 35. Rf3 Nh4+ 36. gxh4 Rxe4 37. Kg3 Rb4 38. b3 Rd4 39. Rc3 Rd7
+40. a4 Kf7 41. f4 Kf6 42. Kg4 a6 43. h3 Rd6 44. Rc4 Rb6 45. b4 Kg6 46. a5 Rb5
+47. Rd4 Kf6 48. Rd6+ Ke7 49. Rd4 Ke6 50. h5 Kf6 51. Rd6+ Ke7 52. Rd4 Ke6 53.
+Kh4 Kf5 54. Kg3 Ke6 55. Kg4 Kf6 56. Rd6+ Ke7 57. Rd4 1/2-1/2
+
+[Event "BCC"]
+[Site "?"]
+[Date "2011.??.??"]
+[Round "?"]
+[White "You Ha Neul"]
+[Black "Gu Ja Yun"]
+[Result "1-0"]
+[ECO "C24"]
+[PlyCount "37"]
+[EventDate "2011.??.??"]
+
+1. e4 e5 2. Bc4 Nf6 3. d3 c6 4. Nf3 d5 5. Bb3 Bd6 6. Bg5 Be6 7. O-O d4 8. c3
+dxc3 9. Nxc3 h6 10. Bh4 Bg4 11. h3 Bh5 12. g4 Bg6 13. Kg2 Qd7 14. Bxf6 gxf6 15.
+d4 h5 16. Nh2 Qc7 17. d5 cxd5 18. Bxd5 Nd7 19. Nb5 1-0
+
+[Event "BCC"]
+[Site "?"]
+[Date "2011.??.??"]
+[Round "?"]
+[White "Gu Ja Yun"]
+[Black "Song Ho Seong"]
+[Result "1-0"]
+[ECO "C24"]
+[PlyCount "71"]
+[EventDate "2011.??.??"]
+
+1. e4 e5 2. Bc4 Nf6 3. d3 c6 4. Nf3 d5 5. Bb3 Nbd7 6. Bg5 Bd6 7. exd5 h6 8.
+Bxf6 Nxf6 9. dxc6 bxc6 10. Nc3 Bg4 11. h3 Bh5 12. Qd2 Bxf3 13. gxf3 Bb4 14.
+O-O-O Nd5 15. Rde1 Bxc3 16. bxc3 f6 17. d4 O-O 18. dxe5 fxe5 19. Rxe5 Rxf3 20.
+Bxd5+ cxd5 21. Rxd5 Qb6 22. Rd6 Qxf2 23. Qd5+ Kh7 24. Qxa8 Qe3+ 25. Rd2 Rf2 26.
+Rhd1 Rf4 27. Qd5 Qxc3 28. Qd3+ Qxd3 29. Rxd3 Ra4 30. Kb2 Rb4+ 31. Rb3 Ra4 32.
+Rd7 Ra5 33. Rg3 Rb5+ 34. Kc1 Rg5 35. Rxg5 hxg5 36. Rxa7 1-0
+
+[Event "BCC"]
+[Site "?"]
+[Date "2011.??.??"]
+[Round "?"]
+[White "Ahn Hong Jin"]
+[Black "Gu Ja Yun"]
+[Result "1-0"]
+[ECO "C30"]
+[PlyCount "35"]
+[EventDate "2011.??.??"]
+
+1. e4 e5 2. Bc4 Bc5 3. Nc3 Nf6 4. d3 Nc6 5. f4 d6 6. Nf3 O-O 7. f5 b6 8. Bg5 h6
+9. Bh4 Bb7 10. Nd5 Nd4 11. Nxf6+ gxf6 12. Nxd4 Bxd4 13. Qh5 Qe7 14. Qg6+ Kh8
+15. Qxh6+ Kg8 16. Rf1 c6 17. Rf3 d5 18. Rg3# 1-0
+
+[Event "BCC"]
+[Site "?"]
+[Date "2011.??.??"]
+[Round "?"]
+[White "Gu Ja Yun"]
+[Black "Oh Haeng Il"]
+[Result "1/2-1/2"]
+[ECO "B13"]
+[PlyCount "28"]
+[EventDate "2011.??.??"]
+
+1. e4 c6 2. d4 d5 3. exd5 cxd5 4. Bd3 Nf6 5. Bf4 Nc6 6. c3 Bg4 7. Nf3 e6 8.
+Nbd2 Be7 9. O-O O-O 10. Qc2 Rc8 11. Bg5 Nb4 12. Qb1 Nxd3 13. Qxd3 Bf5 14. Qe2
+Nd7 1/2-1/2
+
+[Event "BCC"]
+[Site "?"]
+[Date "2011.??.??"]
+[Round "?"]
+[White "Michael"]
+[Black "Gu Ja Yun"]
+[Result "1-0"]
+[ECO "D30"]
+[PlyCount "53"]
+[EventDate "2011.??.??"]
+
+1. d4 d5 2. c4 e6 3. Nf3 c6 4. a3 dxc4 5. e4 b5 6. Nc3 a5 7. Be2 Bb7 8. O-O Nf6
+9. Bg5 Be7 10. Bxf6 Bxf6 11. e5 Be7 12. b3 cxb3 13. Qxb3 a4 14. Qc2 O-O 15. Ne4
+Nd7 16. Rfd1 Qb6 17. Neg5 g6 18. Qe4 h6 19. Nxe6 c5 20. d5 Rfe8 21. Qg4 Kh7 22.
+Nf4 Bc8 23. e6 Nf6 24. Qh3 Ne4 25. Bd3 Nf6 26. Ng5+ Kg7 27. Nxf7 1-0
+
+[Event "BCC"]
+[Site "?"]
+[Date "2011.??.??"]
+[Round "?"]
+[White "Kim Young Jin"]
+[Black "Gu Ja Yun"]
+[Result "1-0"]
+[ECO "C45"]
+[PlyCount "21"]
+[EventDate "2011.??.??"]
+
+1. e4 e5 2. Nf3 Nc6 3. d4 exd4 4. Nxd4 Bc5 5. Be3 Qf6 6. c3 Nge7 7. Bc4 Qg6 8.
+O-O Qxe4 9. Re1 Qg6 10. Nxc6 Bxe3 11. Nxe7 1-0
+
+[Event "BCC"]
+[Site "?"]
+[Date "2011.??.??"]
+[Round "?"]
+[White "Gu Ja Yun"]
+[Black "Ahn Hong Jin"]
+[Result "0-1"]
+[ECO "C47"]
+[PlyCount "68"]
+[EventDate "2011.??.??"]
+
+1. e4 e5 2. Nf3 Nc6 3. d4 exd4 4. Nxd4 Nf6 5. Nc3 Bb4 6. Nxc6 bxc6 7. Bd3 d5 8.
+exd5 cxd5 9. Bd2 O-O 10. a3 Bd6 11. O-O c6 12. Re1 Qc7 13. g3 Bg4 14. Be2 Bxe2
+15. Qxe2 Rae8 16. Qd1 Rxe1+ 17. Qxe1 Re8 18. Qd1 Qb6 19. Rb1 d4 20. Ne2 Ne4 21.
+Be1 c5 22. Qd3 Qb7 23. f3 Nf6 24. Bd2 Nd5 25. b3 Ne3 26. Kf2 Qe7 27. Re1 c4 28.
+bxc4 Qd7 29. Nxd4 Qh3 30. Bxe3 Qxh2+ 31. Kf1 Bxg3 32. Qd2 Qh1+ 33. Ke2 Bxe1 34.
+Qxe1 Rxe3+ 0-1
+
+[Event "BCC"]
+[Site "?"]
+[Date "2011.??.??"]
+[Round "?"]
+[White "Song Ho Seong"]
+[Black "Gu Ja Yun"]
+[Result "1/2-1/2"]
+[ECO "C24"]
+[PlyCount "59"]
+[EventDate "2011.??.??"]
+
+1. e4 e5 2. Bc4 Nf6 3. d3 c6 4. Nf3 d5 5. Bb3 Bd6 6. O-O h6 7. Nc3 d4 8. Ne2
+Bg4 9. Ng3 O-O 10. h3 Be6 11. Nf5 Bxf5 12. exf5 Nbd7 13. c3 dxc3 14. bxc3 Nc5
+15. Bc2 Qc7 16. d4 exd4 17. cxd4 Ncd7 18. Bd2 Nb6 19. Rb1 Nc4 20. Bb4 Bxb4 21.
+Rxb4 Nd6 22. Re1 Rfe8 23. Rb3 Rxe1+ 24. Qxe1 Re8 25. Re3 Rxe3 26. Qxe3 Nd5 27.
+Qe1 Qd7 28. Ne5 Qe7 29. Qb1 Nb5 30. Nf3 1/2-1/2
+
+[Event "BCC"]
+[Site "?"]
+[Date "2011.??.??"]
+[Round "?"]
+[White "Gu Ja Yun"]
+[Black "Oh Haeng Il"]
+[Result "0-1"]
+[ECO "B19"]
+[PlyCount "44"]
+[EventDate "2011.??.??"]
+
+1. e4 c6 2. d4 d5 3. Nc3 dxe4 4. Nxe4 Bf5 5. Ng3 Bg6 6. Nf3 Nd7 7. h4 h6 8. h5
+Bh7 9. Bc4 e6 10. O-O Ngf6 11. Qe2 Be7 12. Re1 O-O 13. Bd2 Nd5 14. Ne5 Rc8 15.
+Qg4 Bg5 16. Qe2 Be7 17. Qg4 Bg5 18. Qe2 Be7 19. Qg4 Kh8 20. c3 a6 21. Ne4 Qb6
+22. Rab1 N7f6 0-1
+
+[Event "BCC"]
+[Site "?"]
+[Date "2011.??.??"]
+[Round "?"]
+[White "Gu Ja Yun"]
+[Black "Jerry"]
+[Result "0-1"]
+[ECO "C26"]
+[PlyCount "124"]
+[EventDate "2011.??.??"]
+
+1. e4 e5 2. Bc4 Nf6 3. d3 Bc5 4. Nc3 d6 5. f4 Be6 6. Bb3 Nc6 7. Nf3 a6 8. Qe2
+Nd4 9. Nxd4 Bxd4 10. Be3 Bxe3 11. Qxe3 Ng4 12. Qg3 exf4 13. Qxf4 Qh4+ 14. g3
+Qh5 15. O-O-O Bxb3 16. axb3 O-O-O 17. h3 Ne5 18. Qf5+ Qxf5 19. exf5 Rhe8 20. g4
+Nf3 21. Rhf1 Nd4 22. Rf4 Ne2+ 23. Nxe2 Rxe2 24. Re4 Re8 25. Rxe8+ Rxe8 26. Kd2
+Kd7 27. Re1 Rxe1 28. Kxe1 d5 29. d4 Kd6 30. Ke2 b6 31. Ke3 c5 32. c4 b5 33.
+cxb5 axb5 34. Kd3 g6 35. h4 h5 36. fxg6 fxg6 37. g5 b4 38. dxc5+ Kxc5 39. Ke3
+d4+ 40. Ke4 d3 41. Kxd3 Kd5 42. Ke3 Ke5 43. Kd3 Kf4 44. Kc4 Kg4 45. Kxb4 Kxh4
+46. Ka4 Kxg5 47. b4 h4 48. b5 h3 49. b6 h2 50. b7 h1=Q 51. b8=Q Qa1+ 52. Kb3
+Qd1+ 53. Ka2 Qd2 54. Qe5+ Kh4 55. Qe4+ Kh5 56. Qf3+ Kh4 57. Qf6+ g5 58. Qh6+
+Kg3 59. Qb6 g4 60. Qb3+ Kh2 61. Qb8+ g3 62. Qh8+ Kg1 0-1
+
+[Event "BCC"]
+[Site "?"]
+[Date "2011.??.??"]
+[Round "?"]
+[White "Song Ho Seong"]
+[Black "Gu Ja Yun"]
+[Result "1-0"]
+[ECO "C24"]
+[PlyCount "101"]
+[EventDate "2011.??.??"]
+
+1. e4 e5 2. Bc4 Nf6 3. d3 c6 4. Nf3 d5 5. Bb3 Bd6 6. Nc3 dxe4 7. Ng5 O-O 8.
+Ngxe4 Bb4 9. Nxf6+ Qxf6 10. O-O Na6 11. Bd2 Qg6 12. Qf3 Bg4 13. Qg3 Bd6 14. h3
+Bf5 15. Qxg6 Bxg6 16. f4 exf4 17. Bxf4 Bc5+ 18. Kh1 Rad8 19. Rae1 Rfe8 20. Ne4
+Bd4 21. Nc3 Bc5 22. Re2 Bb4 23. Rfe1 Rxe2 24. Rxe2 Nc5 25. Bd6 h6 26. Bxc5 Bxc5
+27. Ne4 Bd4 28. Nc3 Rd7 29. Re8+ Kh7 30. Nd1 f6 31. Bg8+ Kh8 32. Bf7+ Kh7 33.
+Bxg6+ Kxg6 34. c3 Be5 35. d4 Kf7 36. Ra8 a6 37. Ra7 Bb8 38. Ra8 Bc7 39. Kg1 Bb6
+40. Kf1 Rd8 41. Rxd8 Bxd8 42. Ne3 Bc7 43. Kf2 Ke6 44. Kf3 g5 45. Ke4 Bf4 46. b3
+h5 47. g4 h4 48. c4 Bxe3 49. Kxe3 f5 50. gxf5+ Kxf5 51. Kf3 1-0
+
+[Event "BCC"]
+[Site "?"]
+[Date "2011.??.??"]
+[Round "?"]
+[White "Gu Ja Yun"]
+[Black "Gu Ja Young"]
+[Result "1-0"]
+[ECO "C28"]
+[PlyCount "123"]
+[EventDate "2011.??.??"]
+
+1. e4 e5 2. Bc4 Nf6 3. d3 Nc6 4. Nc3 Bb4 5. f4 Bxc3+ 6. bxc3 d6 7. Nf3 O-O 8.
+f5 b6 9. Ng5 h6 10. Nf3 g6 11. fxg6 d5 12. Bxd5 Nxd5 13. exd5 Qxd5 14. Bxh6 Rd8
+15. g7 Rd6 16. Qd2 Ne7 17. c4 Qc6 18. Bg5 Kxg7 19. Bxe7 Re6 20. Qg5+ Rg6 21.
+Qxe5+ f6 22. Qe2 Bg4 23. h3 Bxf3 24. gxf3 Re8 25. Kd2 Kf7 26. Rag1 f5 27. Re1
+Re6 28. Qxe6+ Qxe6 29. Rxe6 Kxe6 30. Bb4 c5 31. Bc3 Rg8 32. Rh2 Rg3 33. Ke2 Rg1
+34. h4 Kf7 35. h5 Kg8 36. Kf2 Rg5 37. Bf6 Rxh5 38. Rxh5 Kf7 39. Be5 Kg6 40. Rh3
+Kg5 41. Bb8 a6 42. Ba7 b5 43. cxb5 axb5 44. Bxc5 Kf6 45. Ke3 Ke5 46. d4+ Kd5
+47. Rh5 Ke6 48. Kf4 Kd5 49. Rxf5+ Kc4 50. Re5 b4 51. Ke3 Kc3 52. f4 b3 53. axb3
+Kxc2 54. f5 Kxb3 55. f6 Kc4 56. f7 Kb5 57. f8=Q Kc6 58. Bb4 Kd7 59. Qd6+ Kc8
+60. Re8+ Kb7 61. Rb8+ Ka7 62. Bc5# 1-0
+
+[Event "BCC"]
+[Site "?"]
+[Date "2011.??.??"]
+[Round "?"]
+[White "Oh Haeng Il"]
+[Black "Gu Ja Yun"]
+[Result "1-0"]
+[ECO "C79"]
+[PlyCount "39"]
+[EventDate "2011.??.??"]
+
+1. e4 e5 2. Nf3 Nc6 3. Bb5 a6 4. Ba4 Nf6 5. O-O d6 6. Re1 Bg4 7. d3 b5 8. Bb3
+Nd4 9. Nbd2 Nxb3 10. axb3 Be7 11. Nf1 O-O 12. h3 Be6 13. d4 exd4 14. Nxd4 Bd7
+15. Ng3 c5 16. Ndf5 Re8 17. Nxd6 Bxd6 18. Qxd6 Qe7 19. Rxa6 Rxa6 20. Qxa6 1-0
+
+[Event "BCC"]
+[Site "?"]
+[Date "2012.??.??"]
+[Round "?"]
+[White "Gu Ja Yun"]
+[Black "Park Won Sik"]
+[Result "0-1"]
+[ECO "C01"]
+[PlyCount "58"]
+[EventDate "2012.??.??"]
+
+1. e4 e6 2. d4 d5 3. Nc3 Bb4 4. exd5 exd5 5. Nf3 Ne7 6. a3 Bxc3+ 7. bxc3 O-O 8.
+Bd3 c6 9. O-O Bg4 10. h3 Be6 11. Ng5 Ng6 12. Bxg6 hxg6 13. Nxe6 fxe6 14. Qg4
+Qf6 15. Bf4 Qxf4 16. Qxe6+ Qf7 17. Rfe1 Nd7 18. Rab1 Nb6 19. Qe7 Qxe7 20. Rxe7
+Rf7 21. Re6 Nc4 22. a4 Na5 23. Rxg6 Re8 24. Kf1 Rfe7 25. f3 Re2 26. Rb2 R8e7
+27. Rg5 b6 28. f4 Nc4 29. Ra2 R2e3 0-1
+
+[Event "BCC"]
+[Site "?"]
+[Date "2012.??.??"]
+[Round "?"]
+[White "Song Ho Seong"]
+[Black "Gu Ja Yun"]
+[Result "0-1"]
+[ECO "C24"]
+[PlyCount "54"]
+[EventDate "2012.??.??"]
+
+1. e4 e5 2. Bc4 Nf6 3. d3 c6 4. Nf3 d5 5. Bb3 Bd6 6. Nc3 Be6 7. Bg5 d4 8. Ne2
+Bxb3 9. axb3 h6 10. Bh4 O-O 11. O-O Be7 12. Nxe5 Nxe4 13. dxe4 Bxh4 14. Nf3 Bf6
+15. Nexd4 c5 16. e5 Bxe5 17. Nxe5 cxd4 18. Nf3 Nc6 19. Qd3 Re8 20. Rfd1 Rc8 21.
+Rac1 Nb4 22. Qd2 d3 23. c3 Re2 24. Qxe2 dxe2 25. Rxd8+ Rxd8 26. Re1 Rd1 27. g3
+Nc2 0-1
+
+[Event "BCC"]
+[Site "?"]
+[Date "2012.??.??"]
+[Round "?"]
+[White "Dennis"]
+[Black "Gu Ja Yun"]
+[Result "1/2-1/2"]
+[ECO "A20"]
+[PlyCount "75"]
+[EventDate "2012.??.??"]
+
+1. c4 e5 2. g3 Nc6 3. Bg2 Bc5 4. Nc3 d6 5. Nf3 f5 6. d3 Nf6 7. Na4 Bb4+ 8. Bd2
+Bxd2+ 9. Nxd2 Bd7 10. Nc3 O-O 11. O-O Kh8 12. e3 Nb4 13. Qe2 Qe7 14. a3 Nc6 15.
+b4 a6 16. Nd5 Nxd5 17. Bxd5 Rab8 18. Bg2 f4 19. Nb3 Rbe8 20. Rae1 fxe3 21. Qxe3
+Bf5 22. Rd1 Nd4 23. Nxd4 exd4 24. Qc1 Qf6 25. f3 Re3 26. f4 c6 27. Rd2 Qg6 28.
+Rfd1 Rfe8 29. Qa1 Qf6 30. Qb1 h6 31. Bf1 Bg4 32. Rc1 c5 33. bxc5 dxc5 34. Qxb7
+Bf5 35. Rb1 Bc8 36. Qc7 Qe6 37. Qxc5 Qf6 38. Rb8 1/2-1/2
+
+[Event "BCC"]
+[Site "?"]
+[Date "2012.??.??"]
+[Round "?"]
+[White "Gu Ja Yun"]
+[Black "Kim Dong Wook"]
+[Result "1-0"]
+[ECO "C44"]
+[PlyCount "33"]
+[EventDate "2012.??.??"]
+
+1. e4 e5 2. Nf3 Nc6 3. d4 Nf6 4. d5 Nd4 5. Nxe5 Qe7 6. Qxd4 Qb4+ 7. Qxb4 Bxb4+
+8. Nd2 Bd6 9. Nec4 O-O 10. e5 Re8 11. Nf3 Ng4 12. Nxd6 cxd6 13. Be2 Nxe5 14.
+Nxe5 Rxe5 15. Be3 Rxd5 16. O-O Rb5 17. Bxb5 1-0
+
+[Event "BCC"]
+[Site "?"]
+[Date "2012.??.??"]
+[Round "?"]
+[White "Gu Ja Yun"]
+[Black "Geoffrey"]
+[Result "1/2-1/2"]
+[ECO "B56"]
+[PlyCount "116"]
+[EventDate "2012.??.??"]
+
+1. e4 c5 2. Nf3 Nc6 3. d4 cxd4 4. Nxd4 d6 5. Nc3 Nf6 6. Bb5 Bd7 7. Nxc6 Bxc6 8.
+Bxc6+ bxc6 9. Bf4 g6 10. Qf3 Qc7 11. O-O Bg7 12. Rad1 Rb8 13. b3 O-O 14. Na4
+Rfd8 15. Nc5 Qb6 16. Nd3 Nd7 17. Be3 c5 18. Nf4 Ne5 19. Qe2 Qc6 20. Nd5 Rb7 21.
+f3 e6 22. Nc3 d5 23. exd5 exd5 24. Bf4 Re7 25. Kh1 Rdd7 26. Qd2 d4 27. Ne4 c4
+28. bxc4 Nxc4 29. Qd3 Nb2 30. Qd2 Nxd1 31. Rxd1 Qc4 32. Bh6 Qxa2 33. Rg1 Qc4
+34. Qg5 Qe6 35. Nc5 Qf6 36. Qxf6 Bxf6 37. Nxd7 Rxd7 38. Re1 Rd8 39. Ra1 Ra8 40.
+Ra6 Bg7 41. Bd2 h6 42. Bb4 Rc8 43. Rxa7 Rxc2 44. Ra1 d3 45. Rd1 Bc3 46. Bxc3
+Rxc3 47. Kg1 Kf8 48. Kf2 Rc2+ 49. Kf1 Rc3 50. Rd2 Ke7 51. Kf2 Rc2 52. Ke3 Rxd2
+53. Kxd2 Ke6 54. Kxd3 Ke5 55. g3 g5 56. Ke3 f5 57. f4+ gxf4+ 58. gxf4+ Kd5
+1/2-1/2
+
+[Event "BCC"]
+[Site "?"]
+[Date "2012.??.??"]
+[Round "?"]
+[White "Oh Haeng Il"]
+[Black "Gu Ja Yun"]
+[Result "1/2-1/2"]
+[ECO "C79"]
+[PlyCount "22"]
+[EventDate "2012.??.??"]
+
+1. e4 e5 2. Nf3 Nc6 3. Bb5 a6 4. Ba4 d6 5. d4 b5 6. Bb3 Nf6 7. O-O Na5 8. dxe5
+Nxb3 9. axb3 Nxe4 10. Qd5 Bf5 11. Qc6+ Ke7 1/2-1/2
+
+[Event "BCC"]
+[Site "?"]
+[Date "2012.??.??"]
+[Round "?"]
+[White "Jung In Je"]
+[Black "Gu Ja Yun"]
+[Result "1/2-1/2"]
+[ECO "D45"]
+[PlyCount "54"]
+[EventDate "2012.??.??"]
+
+1. d4 d5 2. c4 e6 3. Nc3 Nf6 4. Nf3 c6 5. e3 Nbd7 6. a4 Bb4 7. Bd2 O-O 8. Bd3
+b6 9. O-O Bb7 10. cxd5 exd5 11. Re1 Bd6 12. e4 dxe4 13. Nxe4 Nxe4 14. Bxe4 Nf6
+15. Bg5 h6 16. Bh4 Be7 17. Bc2 Qc7 18. Rc1 Rad8 19. Bb3 c5 20. Bg3 Qd7 21. dxc5
+Qxd1 22. Rcxd1 Rxd1 23. Rxd1 Bxc5 24. Bd6 Bxd6 25. Rxd6 Re8 26. Kf1 Ba6+ 27.
+Kg1 Bb7 1/2-1/2
+
+[Event "Seoul"]
+[Site "?"]
+[Date "2012.??.??"]
+[Round "?"]
+[White "Baek Won Gi"]
+[Black "Gu Ja Yun"]
+[Result "1-0"]
+[ECO "D44"]
+[PlyCount "67"]
+[EventDate "2012.??.??"]
+
+1. d4 d5 2. c4 e6 3. Nc3 c6 4. Nf3 dxc4 5. a4 Nf6 6. e4 Bb4 7. Bg5 h6 8. Bxf6
+Qxf6 9. Bxc4 Nd7 10. O-O O-O 11. Qb3 Qe7 12. Na2 Bd6 13. e5 Bc7 14. Nc3 Nb6 15.
+Nd2 Rd8 16. a5 Nxc4 17. Qxc4 Bxe5 18. dxe5 Rxd2 19. b3 Qc7 20. Rfe1 Qe7 21. Ne4
+Rd5 22. f4 Qc7 23. b4 Bd7 24. Ra2 Rd8 25. Nc3 Re8 26. Rc2 Bc8 27. Nxd5 exd5 28.
+Qxd5 Bf5 29. Rc3 Qe7 30. Qc5 Qh4 31. g3 Qh3 32. Qd6 Be6 33. Rf3 Bd5 34. Rf2 1-0
+
+[Event "Seoul"]
+[Site "?"]
+[Date "2012.??.??"]
+[Round "?"]
+[White "Gu Ja Yun"]
+[Black "Hong Hyeon Ho"]
+[Result "1-0"]
+[ECO "B53"]
+[PlyCount "119"]
+[EventDate "2012.??.??"]
+
+1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Qxd4 Nc6 5. Bb5 Bd7 6. Bxc6 Bxc6 7. Nc3 e5 8.
+Qd3 Nf6 9. Bg5 Be7 10. O-O-O O-O 11. Bxf6 Bxf6 12. Qxd6 Bg5+ 13. Kb1 Bf6 14.
+Rd3 h6 15. Rhd1 Qxd6 16. Rxd6 Rfd8 17. Rxd8+ Rxd8 18. Rxd8+ Bxd8 19. Nxe5 Bb6
+20. Nxc6 bxc6 21. f3 Kh7 22. Kc1 Kg6 23. Kd2 Kf6 24. Kd3 Ke5 25. Ne2 g5 26. Ng3
+Bg1 27. h3 Bh2 28. Nf5 h5 29. Nh6 f6 30. Nf5 h4 31. Ne3 Ke6 32. Nf5 Ke5 33. Ne3
+Ke6 34. Nf5 Ke5 35. Ne3 Ke6 36. Nc4 Kd7 37. Ne3 Ke6 38. Kc4 Ke5 39. Ng4+ Kf4
+40. Nxh2 Kg3 41. Nf1+ Kxg2 42. Nd2 Kxh3 43. Kd3 Kg2 44. Ke2 h3 45. Nf1 h2 46.
+Nxh2 Kxh2 47. Kf2 Kh3 48. f4 g4 49. Kg1 Kh4 50. Kg2 g3 51. e5 fxe5 52. fxe5 Kh5
+53. Kxg3 Kg5 54. Kf3 Kf5 55. e6 Kxe6 56. Ke4 Kd6 57. Kd4 c5+ 58. Kc4 Kc6 59. a4
+a5 60. b3 1-0
+
+[Event "Seoul"]
+[Site "?"]
+[Date "2012.??.??"]
+[Round "?"]
+[White "Bae Jung Gi"]
+[Black "Gu Ja Yun"]
+[Result "1-0"]
+[ECO "D31"]
+[PlyCount "53"]
+[EventDate "2012.??.??"]
+
+1. d4 d5 2. c4 e6 3. Nc3 c6 4. e3 dxc4 5. Bxc4 Nf6 6. Nf3 Be7 7. O-O O-O 8. Ne5
+Nbd7 9. f4 Nxe5 10. fxe5 Nd5 11. a3 Bg5 12. Rf3 Qc7 13. Qc2 Qa5 14. Bd2 Qd8 15.
+Bd3 b6 16. Bxh7+ Kh8 17. Rh3 Bh6 18. Bd3 Bb7 19. Rf1 Qd7 20. Qd1 Rad8 21. Bb1
+c5 22. Qc2 g6 23. Rxh6+ Kg8 24. Qd1 Qe7 25. Qg4 Bc8 26. Bxg6 Qd7 27. Bc2# 1-0
+
+[Event "Seoul"]
+[Site "?"]
+[Date "2012.??.??"]
+[Round "?"]
+[White "Gu Ja Yun"]
+[Black "Jang Jae Won"]
+[Result "0-1"]
+[ECO "B23"]
+[PlyCount "68"]
+[EventDate "2012.??.??"]
+
+1. e4 c5 2. Nc3 Nc6 3. Bc4 g6 4. d3 Bg7 5. f4 d6 6. Nf3 Bg4 7. Bb5 e6 8. O-O
+Nge7 9. Qe1 Bxf3 10. Rxf3 a6 11. Bxc6+ Nxc6 12. Qg3 O-O 13. Kh1 b5 14. Nd1 a5
+15. c3 f5 16. exf5 exf5 17. Nf2 b4 18. Bd2 a4 19. Rc1 Re8 20. Nh3 a3 21. b3
+bxc3 22. Bxc3 Bxc3 23. Rxc3 Nd4 24. Re3 Ne2 25. Rxe2 Rxe2 26. Rc1 Rxa2 27. Qe3
+Qe8 28. Qf3 Rd8 29. Ng5 d5 30. Qd1 Qe2 31. Qxe2 Rxe2 32. Ra1 Rde8 33. Nf3 a2
+34. Kg1 Rb2 0-1
+
+[Event "Seoul"]
+[Site "?"]
+[Date "2012.??.??"]
+[Round "?"]
+[White "Kim Sung Min"]
+[Black "Gu Ja Yun"]
+[Result "0-1"]
+[ECO "D31"]
+[PlyCount "134"]
+[EventDate "2012.??.??"]
+
+1. d4 d5 2. c4 e6 3. Nc3 c6 4. cxd5 exd5 5. Bf4 Bf5 6. e3 Bd6 7. Bxd6 Qxd6 8.
+Bd3 Bxd3 9. Qxd3 Nf6 10. Nf3 Nbd7 11. O-O O-O 12. Rab1 Rfe8 13. b4 b5 14. Rfc1
+Nb6 15. Ne5 Nc4 16. a4 a6 17. f4 Nd7 18. e4 dxe4 19. Nxe4 Ndxe5 20. fxe5 Qg6
+21. Qe2 Rad8 22. Rd1 Nd6 23. Nxd6 Rxd6 24. axb5 axb5 25. Qf3 Rxd4 26. Rdc1 Rc4
+27. Rd1 h6 28. Re1 Rxe5 29. Qd1 Rxe1+ 30. Qxe1 Qe4 31. Qd1 Qd4+ 32. Qxd4 Rxd4
+33. Kf2 f5 34. Ke3 Rc4 35. Kd3 Kf7 36. Rf1 Kg6 37. Re1 Kg5 38. Re6 g6 39. g3 c5
+40. bxc5 Rxc5 41. Ke3 b4 42. Rb6 Rc3+ 43. Kd2 Rc4 44. Ke3 Re4+ 45. Kf3 Re1 46.
+Rxb4 Re4 47. Rb6 Rg4 48. Re6 Re4 49. Rd6 Rb4 50. Re6 Rb3+ 51. Kg2 Rb2+ 52. Kh3
+Rf2 53. Rd6 Kh5 54. Rd4 g5 55. g4+ fxg4+ 56. Rxg4 Rf3+ 57. Rg3 Rf4 58. Kg2 Rg4
+59. Rxg4 Kxg4 60. h3+ Kf4 61. Kf2 h5 62. Kg2 Ke3 63. Kg3 h4+ 64. Kg4 Kf2 65.
+Kxg5 Kg3 66. Kf5 Kxh3 67. Kf4 Kg2 0-1
+
+[Event "BCC"]
+[Site "?"]
+[Date "2012.??.??"]
+[Round "?"]
+[White "Song Ho Seong"]
+[Black "Gu Ja Yun"]
+[Result "0-1"]
+[ECO "C24"]
+[PlyCount "118"]
+[EventDate "2012.??.??"]
+
+1. e4 e5 2. Bc4 Nf6 3. d3 c6 4. Nc3 d5 5. Bb3 Bb4 6. Bd2 O-O 7. Nge2 d4 8. Nb1
+Bxd2+ 9. Nxd2 b5 10. a3 c5 11. c3 Nc6 12. c4 a6 13. O-O Re8 14. Ng3 Qb6 15. Qc2
+Bg4 16. h3 Be6 17. Rab1 Rab8 18. Rfe1 Rec8 19. f3 Na5 20. cxb5 Bxb3 21. Nxb3
+Nxb3 22. Qxb3 Qxb5 23. Qc4 Qxc4 24. dxc4 Rb3 25. Nf5 Rc7 26. Re2 Nh5 27. Rd1
+Rd7 28. Kh2 g6 29. Nh6+ Kg7 30. Ng4 f6 31. Nf2 Nf4 32. Red2 Rdb7 33. g3 Ne6 34.
+Nd3 Ng5 35. Kg2 Ne6 36. Kf2 g5 37. g4 h6 38. Kg3 Kg6 39. Re1 Rc7 40. Red1 Rcb7
+41. Re1 Rc7 42. Red1 Nf4 43. Nc1 Re3 44. Nd3 Nxd3 45. Rxd3 Rxd3 46. Rxd3 Rb7
+47. b3 h5 48. h4 a5 49. a4 Rb8 50. gxh5+ Kxh5 51. hxg5 Kxg5 52. Kf2 Kf4 53. Ke2
+Rh8 54. Kf2 Rh2+ 55. Kf1 Kg3 56. Ke1 Rf2 57. f4+ Rf3 58. fxe5 Rxd3 59. e6 Re3+
+0-1
+
+[Event "BCC"]
+[Site "?"]
+[Date "2012.??.??"]
+[Round "?"]
+[White "Gu Ja Yun"]
+[Black "Oh Haeng Il"]
+[Result "0-1"]
+[ECO "B19"]
+[PlyCount "58"]
+[EventDate "2012.??.??"]
+
+1. e4 c6 2. d4 d5 3. Nc3 dxe4 4. Nxe4 Bf5 5. Ng3 Bg6 6. h4 h6 7. Nf3 Nf6 8. h5
+Bh7 9. Bc4 e6 10. O-O Be7 11. c3 O-O 12. Qe2 Nbd7 13. Re1 Nd5 14. b4 Nxc3 15.
+Qe3 Nd5 16. Qe2 Bxb4 17. Rf1 N7b6 18. Bb3 Bd6 19. Bb2 Nf4 20. Qd2 Nbd5 21. Bxd5
+Nxd5 22. Qe2 Bxg3 23. fxg3 Qc7 24. Qf2 Nb4 25. Ba3 a5 26. Ne5 f6 27. Nc4 Rfe8
+28. Bxb4 axb4 29. Qe1 Bd3 0-1
+
+[Event "BCC"]
+[Site "?"]
+[Date "2012.??.??"]
+[Round "?"]
+[White "Dennis"]
+[Black "Gu Ja Yun"]
+[Result "1-0"]
+[ECO "A13"]
+[PlyCount "25"]
+[EventDate "2012.??.??"]
+
+1. Nf3 d5 2. c4 e6 3. g3 Nf6 4. Bg2 dxc4 5. Qa4+ Bd7 6. Qxc4 Nc6 7. b3 Be7 8.
+Bb2 O-O 9. O-O a6 10. d3 Nb4 11. Nbd2 Bb5 12. Qc3 Nfd5 13. Qxg7# 1-0
+
+[Event "BCC"]
+[Site "?"]
+[Date "2012.??.??"]
+[Round "?"]
+[White "Dennis"]
+[Black "Gu Ja Yun"]
+[Result "1/2-1/2"]
+[ECO "A84"]
+[PlyCount "51"]
+[EventDate "2012.??.??"]
+
+1. Nf3 d5 2. c4 e6 3. d4 c6 4. e3 f5 5. Nc3 Bd6 6. cxd5 exd5 7. Bd3 Nf6 8. Qc2
+Ne4 9. O-O O-O 10. a3 Nd7 11. b4 b5 12. Ne2 Nb6 13. Nd2 Nc4 14. f4 Nxe3 15. Qb2
+Nxf1 16. Nxf1 Bd7 17. Be3 Be8 18. Nfg3 Nxg3 19. Nxg3 Qe7 20. Re1 Bg6 21. Qc2
+Qd7 22. Bd2 Rac8 23. Kf1 Bc7 24. Ne2 Rf6 25. Ng3 Rcf8 26. Ne2 1/2-1/2
+
+[Event "BCC"]
+[Site "?"]
+[Date "2012.??.??"]
+[Round "?"]
+[White "Gu Ja Yun"]
+[Black "Park Won Sik"]
+[Result "0-1"]
+[ECO "C30"]
+[PlyCount "54"]
+[EventDate "2012.??.??"]
+
+1. e4 e5 2. Bc4 Nf6 3. Nc3 Bc5 4. d3 d6 5. f4 Bg4 6. Nf3 Nc6 7. Na4 Nd4 8. Nxc5
+dxc5 9. fxe5 Nh5 10. c3 Bxf3 11. gxf3 Qh4+ 12. Kf1 Qh3+ 13. Kf2 Ne6 14. Bxe6
+fxe6 15. Qf1 Qh4+ 16. Ke2 O-O 17. Qg2 Qd8 18. Kd2 Nf4 19. Qf1 c4 20. d4 c5 21.
+Qxc4 cxd4 22. Qxd4 Qc7 23. Kc2 Rad8 24. Qf2 Nd3 25. Qg3 Qc4 26. a3 Nc5 27. Rd1
+Qb3+ 0-1
+
+[Event "BCC"]
+[Site "?"]
+[Date "2012.??.??"]
+[Round "?"]
+[White "You Ha Neul"]
+[Black "Gu Ja Yun"]
+[Result "1-0"]
+[ECO "C30"]
+[PlyCount "47"]
+[EventDate "2012.??.??"]
+
+1. e4 e5 2. Bc4 Nf6 3. d3 Nc6 4. Nc3 Bc5 5. f4 d6 6. Nf3 Bg4 7. Na4 Bb6 8. Nxb6
+axb6 9. O-O Nd4 10. fxe5 dxe5 11. Bxf7+ Kxf7 12. Nxe5+ Ke7 13. Nxg4 Ke8 14.
+Nxf6+ gxf6 15. Qh5+ Ke7 16. e5 Ke6 17. exf6 Nxc2 18. Qe2+ Kf7 19. Qxc2 Qd4+ 20.
+Kh1 Qd6 21. Qc4+ Ke8 22. f7+ Kf8 23. Bg5 h6 24. Bf4 1-0
+
+[Event "BCC"]
+[Site "?"]
+[Date "2012.??.??"]
+[Round "?"]
+[White "Park Sang Min"]
+[Black "Gu Ja Yun"]
+[Result "1-0"]
+[ECO "C42"]
+[PlyCount "60"]
+[EventDate "2012.??.??"]
+
+1. e4 e5 2. Nf3 Nf6 3. Nxe5 d6 4. Nf3 Nxe4 5. d4 d5 6. Bd3 Bd6 7. O-O O-O 8. c4
+c6 9. Nc3 Nxc3 10. bxc3 Qc7 11. Qc2 h6 12. c5 Bf4 13. Bxf4 Qxf4 14. Ne5 Nd7 15.
+g3 Qf6 16. f4 Qe7 17. a4 Nxe5 18. fxe5 Qg5 19. Bf5 Bxf5 20. Rxf5 Qe3+ 21. Kh1
+Rfe8 22. Raf1 Re7 23. Qf2 Qxf2 24. R1xf2 b6 25. cxb6 axb6 26. Rb2 Rb7 27. Rb4
+Kf8 28. Rf1 Ke7 29. Rfb1 Ra6 30. a5 b5 1-0
+
+[Event "BCC"]
+[Site "?"]
+[Date "2012.??.??"]
+[Round "?"]
+[White "Yoo Young Jun"]
+[Black "Gu Ja Yun"]
+[Result "1-0"]
+[ECO "C45"]
+[PlyCount "37"]
+[EventDate "2012.??.??"]
+
+1. e4 e5 2. Nf3 Nc6 3. d4 exd4 4. Nxd4 Bc5 5. Nxc6 Qf6 6. Qd2 Qxc6 7. Bd3 Nf6
+8. O-O O-O 9. Nc3 Bb4 10. Re1 Re8 11. Qe3 d5 12. Bb5 Qxb5 13. Nxb5 Rxe4 14.
+Qxe4 dxe4 15. c3 Ba5 16. Bf4 c6 17. Nd6 Bc7 18. Rad1 Be6 19. Bg5 1-0
+
+[Event "BCC"]
+[Site "?"]
+[Date "2012.??.??"]
+[Round "?"]
+[White "Gu Ja Yun"]
+[Black "Song Jin Ho"]
+[Result "1-0"]
+[ECO "C27"]
+[PlyCount "43"]
+[EventDate "2012.??.??"]
+
+1. e4 e5 2. Bc4 Nf6 3. Nc3 Nxe4 4. Qh5 Nd6 5. Bb3 Nc6 6. Nb5 Qf6 7. Nxc7+ Kd8
+8. Nxa8 Nd4 9. d3 Be7 10. Be3 Nxb3 11. axb3 b5 12. Rxa7 e4 13. Bb6+ Ke8 14.
+Nc7+ Kf8 15. d4 Qf4 16. Ne2 Qf6 17. O-O b4 18. Nd5 Qe6 19. Nef4 Qh6 20. Qe5 Kg8
+21. Qxe7 Nb5 22. Qe8# 1-0
+
+[Event "BCC"]
+[Site "?"]
+[Date "2012.??.??"]
+[Round "?"]
+[White "Gu Ja Yun"]
+[Black "Park Sang Min"]
+[Result "0-1"]
+[ECO "B53"]
+[PlyCount "53"]
+[EventDate "2012.??.??"]
+
+1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Qxd4 Nc6 5. Bb5 Bd7 6. Bxc6 Bxc6 7. Nc3 Nf6 8.
+O-O g6 9. Bg5 Bg7 10. Rad1 O-O 11. Qd3 Qb6 12. b3 a6 13. Nd4 Bd7 14. Bxf6 exf6
+15. Nf3 Qc6 16. Nd5 Rfe8 17. Nf4 Qxe4 18. Qxe4 Rxe4 19. Rxd6 Bb5 20. Nd3 Re2
+21. c4 Bc6 22. a4 Bxf3 23. gxf3 Rd2 24. Rd5 f5 25. Nf4 Rb2 26. Rd3 b5 27. Nd5
+0-1
+
+[Event "BCC"]
+[Site "?"]
+[Date "2012.??.??"]
+[Round "?"]
+[White "Park Jung Hoon"]
+[Black "Gu Ja Yun"]
+[Result "0-1"]
+[ECO "A84"]
+[PlyCount "90"]
+[EventDate "2012.??.??"]
+
+1. d4 d5 2. c4 e6 3. e3 c6 4. Nc3 f5 5. Nf3 Nf6 6. b3 Bd6 7. Bb2 O-O 8. cxd5
+exd5 9. Bd3 Re8 10. O-O Qe7 11. Re1 Ne4 12. Nxe4 fxe4 13. Rc1 Bb4 14. Bc3 Bxc3
+15. Rxc3 Rf8 16. Bxe4 Qxe4 17. Qd3 Bf5 18. Qxe4 Bxe4 19. Nd2 Bg6 20. e4 dxe4
+21. Nxe4 Re8 22. Rce3 Bxe4 23. Rxe4 Rxe4 24. Rxe4 Na6 25. g3 Rc8 26. Kg2 b6 27.
+f4 Nb4 28. d5 Nxd5 29. Kf3 Kf7 30. g4 Nc3 31. Rd4 Ke6 32. f5+ Ke7 33. g5 Rf8
+34. Kg4 Nd5 35. Re4+ Kd7 36. Rd4 Kd6 37. h4 c5 38. Rd1 Kc6 39. Re1 Kd6 40. Rd1
+Re8 41. Kh5 Re4 42. f6 gxf6 43. gxf6 Re5+ 44. Kh6 Ke6 45. Kg7 Nxf6 0-1
+
+[Event "Seoul"]
+[Site "?"]
+[Date "2012.??.??"]
+[Round "?"]
+[White "Ahn Hong Jin"]
+[Black "Gu Ja Yun"]
+[Result "1-0"]
+[ECO "C30"]
+[PlyCount "29"]
+[EventDate "2012.??.??"]
+
+1. e4 e5 2. Nc3 Nc6 3. Bc4 Nf6 4. d3 Bc5 5. f4 d6 6. Nf3 O-O 7. f5 h6 8. h3 Nd4
+9. g4 Nh7 10. h4 Nxf3+ 11. Qxf3 Qf6 12. g5 Qd8 13. gxh6 Qf6 14. Nd5 Qd8 15. Qg3
+1-0
+
+[Event "Seoul"]
+[Site "?"]
+[Date "2012.??.??"]
+[Round "?"]
+[White "Gu Ja Yun"]
+[Black "Park Jae Yoon"]
+[Result "1-0"]
+[ECO "C27"]
+[PlyCount "69"]
+[EventDate "2012.??.??"]
+
+1. e4 e5 2. Bc4 Nf6 3. Nc3 Nxe4 4. Qh5 Qf6 5. Nxe4 Qg6 6. Qxg6 hxg6 7. Nc3 Rh4
+8. Bb3 Nc6 9. Nf3 Rg4 10. O-O e4 11. Re1 f5 12. h3 Rf4 13. d3 Rxf3 14. gxf3 Ne5
+15. Kf1 c6 16. fxe4 d6 17. exf5 Bxf5 18. f4 O-O-O 19. fxe5 dxe5 20. Rxe5 Kb8
+21. Kg2 Bd6 22. Re2 a5 23. Bg5 Rh8 24. h4 Rf8 25. Rae1 Ka7 26. Re8 Rf7 27. Bxf7
+b5 28. Be3+ c5 29. Nxb5+ Kb6 30. Nxd6 a4 31. Nxf5 Ka5 32. Bd2+ Ka6 33. Bc4+ Ka7
+34. R8e7+ Kb6 35. R1e6# 1-0
+
+[Event "Seoul"]
+[Site "?"]
+[Date "2012.??.??"]
+[Round "?"]
+[White "Jang Kyung Sik"]
+[Black "Gu Ja Yun"]
+[Result "1/2-1/2"]
+[ECO "D31"]
+[PlyCount "124"]
+[EventDate "2012.??.??"]
+
+1. c4 e6 2. Nc3 d5 3. cxd5 exd5 4. d4 c6 5. Bf4 Bf5 6. e3 Bd6 7. Bxd6 Qxd6 8.
+Bd3 Bxd3 9. Qxd3 Nf6 10. Nf3 Nbd7 11. O-O O-O 12. Rab1 Rfe8 13. b4 a6 14. a4 b5
+15. a5 Ne4 16. Qc2 Ndf6 17. Ne5 Rac8 18. Nxe4 Nxe4 19. f3 f6 20. fxe4 fxe5 21.
+dxe5 Qxe5 22. Rf4 dxe4 23. Rbf1 Qe6 24. Qc5 Qd5 25. Qa7 Ra8 26. Qb7 Reb8 27.
+Qe7 Re8 28. Qh4 g5 29. Qg3 Rf8 30. R4f2 Rad8 31. h4 h6 32. Qc7 Rxf2 33. Rxf2
+Qd1+ 34. Kh2 Qd6+ 35. Qxd6 Rxd6 36. Rc2 Kf7 37. hxg5 hxg5 38. Rc5 g4 39. Kg3
+Rg6 40. Kf4 Ke7 41. Kxe4 Kd6 42. Kf5 Rg8 43. Rc2 Rg7 44. Rd2+ Kc7 45. e4 g3 46.
+Kf4 Rg8 47. e5 Rf8+ 48. Kxg3 Rf5 49. e6 Re5 50. Rd7+ Kc8 51. Ra7 Rxe6 52. Rxa6
+Kb7 53. Rb6+ Ka7 54. Kf4 Rd6 55. Ke4 Rg6 56. Kf3 Rf6+ 57. Ke3 Rg6 58. Kf3 Rf6+
+59. Kg3 Rg6+ 60. Kf2 Rf6+ 61. Kg1 Rg6 62. Kf1 Rf6+ 1/2-1/2
+
+[Event "Seoul"]
+[Site "?"]
+[Date "2012.??.??"]
+[Round "?"]
+[White "Gu Ja Yun"]
+[Black "Kim Chang Hoon"]
+[Result "0-1"]
+[ECO "B13"]
+[PlyCount "85"]
+[EventDate "2012.??.??"]
+
+1. e4 c6 2. d4 d5 3. exd5 cxd5 4. Bf4 Nc6 5. c3 Bf5 6. Bd3 Bxd3 7. Qxd3 e6 8.
+Nf3 Bd6 9. Bxd6 Qxd6 10. O-O Nf6 11. Nbd2 O-O 12. Rfe1 Rab8 13. Ne5 b5 14. b4
+Nd7 15. Nxd7 Qxd7 16. Nb3 a5 17. a3 Qa7 18. Nc5 Rfd8 19. Qe3 Re8 20. Qg3 Rbd8
+21. Qe3 Ra8 22. Nb3 Qe7 23. Qd3 Reb8 24. Nc5 Qd6 25. Qe3 Re8 26. f4 g6 27. g3
+Ne7 28. Qe5 Qxe5 29. fxe5 Ra7 30. Rf1 Nf5 31. Rf3 axb4 32. cxb4 Nxd4 33. Rd3
+Nc6 34. Re1 Rea8 35. Ree3 d4 36. Re2 Rxa3 37. Rxa3 Rxa3 38. Rc2 Nxe5 39. Kg2
+Nc4 40. Kf2 e5 41. Ke1 f5 42. Kf2 e4 43. h4 0-1
+
+[Event "Seoul"]
+[Site "?"]
+[Date "2012.??.??"]
+[Round "?"]
+[White "Gu Ja Yun"]
+[Black "You Ha Neul"]
+[Result "0-1"]
+[ECO "C27"]
+[PlyCount "62"]
+[EventDate "2012.??.??"]
+
+1. e4 e5 2. Bc4 Nf6 3. Nc3 Nxe4 4. Qh5 Nd6 5. Bb3 Be7 6. Nf3 Nc6 7. h4 g6 8.
+Qh6 Nf5 9. Bxf7+ Kxf7 10. Nxe5+ Nxe5 11. Qf4 Re8 12. Ne2 Bf6 13. h5 Rh8 14. d4
+Nc6 15. g4 Nfxd4 16. Nxd4 Nxd4 17. Kf1 b6 18. g5 Ba6+ 19. Kg2 Bb7+ 20. Kh2 Nf3+
+21. Kg3 Nxg5 22. Re1 Ne4+ 23. Rxe4 Bxe4 24. Qxe4 d5 25. Qf3 Rg8 26. h6 g5 27.
+Qf5 Qd6+ 28. Kg2 Rg6 29. Qh3 g4 30. Qh5 Qe6 31. Bf4 Qe4+ 0-1
+
+[Event "Seoul"]
+[Site "?"]
+[Date "2012.??.??"]
+[Round "?"]
+[White "Song Ho Seong"]
+[Black "Gu Ja Yun"]
+[Result "1-0"]
+[ECO "C28"]
+[PlyCount "111"]
+[EventDate "2012.??.??"]
+
+1. e4 e5 2. Bc4 Nf6 3. d3 Nc6 4. Nc3 Bb4 5. Nge2 O-O 6. O-O d6 7. Bg5 h6 8. Bh4
+Be6 9. a3 Bxc3 10. Nxc3 Bxc4 11. dxc4 Nd4 12. Nd5 g5 13. Nxf6+ Qxf6 14. Bg3 Qg6
+15. f3 f6 16. Qd3 Qf7 17. f4 Qe6 18. f5 Qd7 19. Qd1 Qg7 20. Rf2 Qf7 21. b3 h5
+22. Rd2 Rad8 23. Bf2 Nc6 24. Rd3 b6 25. h4 g4 26. Rg3 Qg7 27. Qd5+ Qf7 28. Qxc6
+Kh7 29. Qd5 Qxd5 30. cxd5 a5 31. b4 a4 32. Rc3 Rd7 33. b5 Ra8 34. Rb1 Ra7 35.
+Rb4 Rd8 36. Rbc4 Rd7 37. Rb4 Rd8 38. Rc6 Rb8 39. Rc3 Kg7 40. Rd3 Kh7 41. Rc4
+Kg7 42. Rdc3 Rbb7 43. Kh2 Kf7 44. Rc6 Kf8 45. Bxb6 Rxb6 46. Rxb6 cxb6 47. Rc6
+Rb7 48. Rxd6 Ke7 49. Re6+ Kf7 50. Kg3 Kg7 51. Kf2 Kf7 52. Ke3 Kg7 53. Kd3 Kf7
+54. c4 Kg7 55. Kc3 Kf7 56. Kb4 1-0
+
+[Event "Korean League"]
+[Site "?"]
+[Date "2012.??.??"]
+[Round "?"]
+[White "Gu Ja Yun"]
+[Black "You Ga Ram"]
+[Result "1-0"]
+[ECO "C27"]
+[PlyCount "131"]
+[EventDate "2012.??.??"]
+
+1. e4 e5 2. Bc4 Nf6 3. Nc3 Nxe4 4. Qh5 Ng5 5. d3 Ne6 6. Nge2 Be7 7. Qxe5 Bf6 8.
+Qg3 d6 9. Bd2 Nc6 10. O-O-O Bh4 11. Qf3 Qf6 12. Qxf6 Bxf6 13. Nd5 Bd8 14. Kb1
+O-O 15. Rde1 Ne5 16. Bb3 Nc5 17. Nd4 Nxb3 18. Nxb3 Be6 19. Nf4 Bxb3 20. axb3
+Bg5 21. h4 Bh6 22. Be3 Ng4 23. Nh3 Nxe3 24. fxe3 Rae8 25. e4 Re7 26. g4 g6 27.
+g5 Bg7 28. Nf4 c6 29. h5 Rfe8 30. hxg6 fxg6 31. Rh4 Be5 32. Ne2 Rf8 33. d4 Bh8
+34. c3 Ref7 35. Reh1 Rf1+ 36. Rxf1 Rxf1+ 37. Kc2 Rf2 38. Kd3 Rg2 39. Nf4 Rxg5
+40. Ne6 Rg3+ 41. Kd2 Rg2+ 42. Kc1 Bf6 43. Rf4 Bg5 44. Nxg5 Rxg5 45. Rf2 Rg4 46.
+Re2 Kf7 47. Kd2 h5 48. Kd3 Ke6 49. Rh2 h4 50. Ke2 g5 51. Kf3 Rg3+ 52. Kf2 a6
+53. b4 b6 54. Ke2 h3 55. Kf2 Rd3 56. Ke2 Rg3 57. Kf2 Rg2+ 58. Rxg2 hxg2 59.
+Kxg2 c5 60. Kg3 cxd4 61. cxd4 Kd7 62. Kg4 Kc6 63. Kxg5 Kb5 64. e5 dxe5 65. dxe5
+Kc6 66. Kf6 1-0
+
+[Event "Korean League"]
+[Site "?"]
+[Date "2012.??.??"]
+[Round "?"]
+[White "Choi Jun Il"]
+[Black "Gu Ja Yun"]
+[Result "1-0"]
+[ECO "C68"]
+[PlyCount "67"]
+[EventDate "2012.??.??"]
+
+1. e4 e5 2. Nf3 Nc6 3. Bb5 a6 4. Bxc6 dxc6 5. O-O Bg4 6. h3 h5 7. d3 Qf6 8. Be3
+Bd6 9. Nbd2 Ne7 10. Nc4 O-O-O 11. a4 Rh7 12. Rb1 Rdh8 13. b4 b6 14. b5 cxb5 15.
+axb5 a5 16. c3 Ng6 17. d4 Kb7 18. dxe5 Bxe5 19. Qd5+ Kb8 20. Nfxe5 Nxe5 21.
+Qxe5 Qxe5 22. Nxe5 Be6 23. c4 Re8 24. Nc6+ Kb7 25. Rfc1 Bd7 26. c5 Rxe4 27.
+cxb6 cxb6 28. Nd8+ Kb8 29. Bxb6 Rh6 30. Bxa5 Ra4 31. Bc7+ Kc8 32. b6 Bf5 33.
+b7+ Kd7 34. b8=Q 1-0
+
+[Event "JSFL"]
+[Site "?"]
+[Date "2012.??.??"]
+[Round "?"]
+[White "Hwang Jae Yoon"]
+[Black "Gu Ja Yun"]
+[Result "1-0"]
+[ECO "A84"]
+[PlyCount "117"]
+[EventDate "2012.??.??"]
+
+1. Nf3 d5 2. c4 e6 3. e3 c6 4. Nc3 f5 5. d4 Bd6 6. a3 Nf6 7. Bd3 Nbd7 8. b4 a5
+9. b5 Ne4 10. Qc2 Ndf6 11. c5 Be7 12. O-O Nxc3 13. Qxc3 Ne4 14. Bxe4 fxe4 15.
+Ne5 Bd7 16. b6 Bf6 17. f4 O-O 18. Bb2 Be8 19. h3 Bh4 20. g4 Bf6 21. Qc2 Bxe5
+22. fxe5 Rxf1+ 23. Rxf1 Qg5 24. Qf2 Bg6 25. Bc1 Qe7 26. Bd2 a4 27. Be1 Rf8 28.
+Qxf8+ Qxf8 29. Rxf8+ Kxf8 30. Kf2 Be8 31. Ke2 Kf7 32. Kd2 Kg6 33. Bh4 h5 34.
+Kc3 hxg4 35. hxg4 Bd7 36. Kb4 Kh6 37. Kxa4 g5 38. Be1 Bc8 39. Kb4 Kg7 40. a4
+Kf7 41. a5 Ke7 42. a6 bxa6 43. b7 Bxb7 44. Ka5 Kd7 45. Kb6 Bc8 46. Ka7 Ke7 47.
+Kb8 Bd7 48. Kb7 Kd8 49. Ba5+ Ke7 50. Kxa6 Kf7 51. Kb7 Ke7 52. Bc7 Ke8 53. Bd6
+Kf7 54. Kb8 Be8 55. Kc8 Kg7 56. Kd8 Bg6 57. Kd7 Kf7 58. Kxc6 Ke8 59. Kc7 1-0
+
+[Event "JSFL"]
+[Site "?"]
+[Date "2012.??.??"]
+[Round "?"]
+[White "Gu Ja Yun"]
+[Black "Bae Ji Soo"]
+[Result "0-1"]
+[ECO "B02"]
+[PlyCount "66"]
+[EventDate "2012.??.??"]
+
+1. e4 Nf6 2. e5 Nd5 3. c4 Nb6 4. c5 Nd5 5. Bc4 e6 6. d4 Nc6 7. Nf3 d6 8. Bxd5
+exd5 9. exd6 cxd6 10. Qe2+ Be6 11. Bg5 Nxd4 12. Nxd4 Qxg5 13. cxd6 Qc1+ 14. Qd1
+Qxb2 15. Nxe6 fxe6 16. Nd2 Qe5+ 17. Qe2 Qxa1+ 18. Qd1 Qxd1+ 19. Kxd1 Bxd6 20.
+Re1 Kd7 21. g3 Rhf8 22. f4 Bb4 23. Re5 Bxd2 24. Kxd2 Rac8 25. Rg5 g6 26. Re5
+Rc4 27. Re2 Rfc8 28. Ke1 Rc1+ 29. Kf2 R8c2 30. Rxc2 Rxc2+ 31. Kg1 d4 32. Kf1 d3
+33. Ke1 Kd6 0-1
+
+[Event "Korean League"]
+[Site "?"]
+[Date "2012.??.??"]
+[Round "?"]
+[White "Lee Kyung Seok"]
+[Black "Gu Ja Yun"]
+[Result "1-0"]
+[ECO "C87"]
+[PlyCount "123"]
+[EventDate "2012.??.??"]
+
+1. e4 e5 2. Nf3 Nc6 3. Bb5 a6 4. Ba4 Nf6 5. O-O d6 6. d3 Be7 7. Re1 Bg4 8. c3
+O-O 9. Bg5 b5 10. Bb3 h6 11. Bxf6 Bxf6 12. Nbd2 Na5 13. Qc2 Nxb3 14. axb3 c5
+15. Ra2 Qb6 16. h3 Bxf3 17. Nxf3 Rfc8 18. Rea1 Rc6 19. Nd2 Bg5 20. Nf1 Qd8 21.
+g3 Qd7 22. h4 Bf6 23. Ne3 Qe6 24. Ra5 Bd8 25. R5a2 Qg6 26. Kh2 Qe6 27. Qd1 g6
+28. Qg4 Qxg4 29. Nxg4 h5 30. Ne3 Kf8 31. Rf1 Kg7 32. Kg2 Ra7 33. f4 exf4 34.
+Rxf4 Re7 35. Rf3 Re5 36. Ra1 Re8 37. Raf1 f6 38. Nd5 Rf8 39. R1f2 Rf7 40. Nf4
+Re7 41. Nd5 Rf7 42. Kf1 Rf8 43. Ke2 Rc8 44. Kd2 Rc6 45. b4 Rc8 46. Rf1 Rc6 47.
+Ra1 Rf7 48. bxc5 dxc5 49. b4 Be7 50. Nxe7 Rxe7 51. bxc5 Ree6 52. d4 Rxe4 53.
+Kc2 Re7 54. Kb3 Re2 55. c4 bxc4+ 56. Kxc4 Re4 57. Kd5 Ree6 58. Raa3 Kf7 59.
+Rfe3 f5 60. Rxe6 Rxe6 61. c6 Ke7 62. c7 1-0
+
+[Event "Korean League"]
+[Site "?"]
+[Date "2012.??.??"]
+[Round "?"]
+[White "Gu Ja Yun"]
+[Black "Lee Young Mi"]
+[Result "0-1"]
+[ECO "B01"]
+[PlyCount "72"]
+[EventDate "2012.??.??"]
+
+1. e4 d5 2. exd5 Qxd5 3. Nc3 Qa5 4. d4 c6 5. Bd2 Qb6 6. Rb1 Qxd4 7. Nf3 Qb6 8.
+Bc4 Bg4 9. h3 Bh5 10. O-O Nf6 11. Re1 e6 12. Bg5 Nbd7 13. Bxf6 Nxf6 14. Qd3 Rd8
+15. Qe3 Qxe3 16. Rxe3 Bc5 17. Re5 Bd6 18. Re3 Bxf3 19. Rxf3 O-O 20. Rd3 Rd7 21.
+Rbd1 Rfd8 22. Re3 Kf8 23. Ne4 Nxe4 24. Rxe4 Bh2+ 25. Kxh2 Rxd1 26. Bd3 R1xd3
+27. cxd3 Rxd3 28. Rb4 b6 29. Rc4 c5 30. Rc3 Rxc3 31. bxc3 Ke7 32. Kg3 Kd6 33.
+Kf3 Kd5 34. Ke3 e5 35. f3 a5 36. a4 Kc4 0-1
+
+[Event "BCC"]
+[Site "?"]
+[Date "2012.??.??"]
+[Round "?"]
+[White "Gu Ja Yun"]
+[Black "Park Sang Yun"]
+[Result "0-1"]
+[ECO "C24"]
+[PlyCount "44"]
+[EventDate "2012.??.??"]
+
+1. e4 e5 2. Bc4 Nf6 3. Nc3 Be7 4. d3 O-O 5. Nf3 d6 6. Bg5 Nc6 7. Qd2 Na5 8. Bb3
+Nxb3 9. axb3 c6 10. O-O-O a5 11. Rdg1 b5 12. Na2 Be6 13. Kb1 a4 14. b4 Nd7 15.
+h4 f6 16. Be3 c5 17. bxc5 dxc5 18. g4 Qe8 19. h5 Qf7 20. Nc1 b4 21. c4 bxc3 22.
+Qxc3 Rfb8 0-1
+
+[Event "BCC"]
+[Site "?"]
+[Date "2012.??.??"]
+[Round "?"]
+[White "Song Ho Seong"]
+[Black "Gu Ja Yun"]
+[Result "1-0"]
+[ECO "C28"]
+[PlyCount "69"]
+[EventDate "2012.??.??"]
+
+1. e4 e5 2. Bc4 Nf6 3. d3 Nc6 4. Nc3 Bb4 5. Nge2 O-O 6. O-O d6 7. Bg5 h6 8. Bh4
+Be6 9. a3 Bxc4 10. dxc4 Bxc3 11. Nxc3 Qe7 12. Nd5 Qe6 13. Nxc7 Qxc4 14. Nxa8
+Nxe4 15. Qd3 Qxd3 16. cxd3 Nc5 17. Nc7 a6 18. Nd5 Nxd3 19. Ne7+ Nxe7 20. Bxe7
+Re8 21. Bxd6 Nxb2 22. Rac1 Re6 23. Bc7 Nd3 24. Rc3 Nf4 25. Rc5 f6 26. Rb1 b5
+27. Ba5 Rd6 28. h3 Ne6 29. Rc3 Nd4 30. Kf1 Ne6 31. Rbc1 Kf7 32. Rc6 Rd3 33.
+R6c3 Rd4 34. Bb4 Rd6 35. Bxd6 1-0
+
+[Event "BCC"]
+[Site "?"]
+[Date "2012.??.??"]
+[Round "?"]
+[White "Lee Min Soo"]
+[Black "Gu Ja Yun"]
+[Result "1-0"]
+[ECO "C77"]
+[PlyCount "57"]
+[EventDate "2012.??.??"]
+
+1. e4 e5 2. Nf3 Nc6 3. Bb5 a6 4. Ba4 d6 5. c3 Nf6 6. d3 Be7 7. Nbd2 O-O 8. Nf1
+Bd7 9. Ng3 b5 10. Bc2 Be6 11. Ng5 h6 12. Nxe6 fxe6 13. O-O Qd7 14. Bb3 Na5 15.
+Bc2 Rf7 16. b4 Nc6 17. a4 Raf8 18. axb5 axb5 19. Bb3 Nb8 20. Be3 Nc6 21. h3 d5
+22. Nh5 Nxh5 23. Qxh5 Nd8 24. exd5 exd5 25. Qxe5 c6 26. Bd4 Bf6 27. Qe4 Bxd4
+28. Qxd4 Ne6 29. Qe3 1-0
+
+[Event "BCC"]
+[Site "?"]
+[Date "2012.??.??"]
+[Round "?"]
+[White "Lee Jun Hyeok"]
+[Black "Gu Ja Yun"]
+[Result "1-0"]
+[ECO "C50"]
+[PlyCount "73"]
+[EventDate "2012.??.??"]
+
+1. e4 e5 2. Nf3 Nc6 3. Bc4 Bc5 4. d3 Nf6 5. Nc3 d6 6. Bg5 h6 7. Bh4 Be6 8. Bb3
+O-O 9. h3 Nd4 10. Qd2 Nxf3+ 11. gxf3 Kh7 12. O-O-O g6 13. Rdg1 Rg8 14. Bg3 Nh5
+15. f4 exf4 16. Bxf4 Nxf4 17. Qxf4 Qe7 18. Nd5 Bxd5 19. Bxd5 Rg7 20. Bxb7 Rb8
+21. Bd5 Bd4 22. Bb3 Bf6 23. h4 Be5 24. Qe3 a5 25. f4 Bf6 26. c3 Bxh4 27. Qh3 g5
+28. Bc2 Qf6 29. f5 Qe5 30. Qf3 Qb5 31. b3 Qc5 32. d4 Qc6 33. f6 Rg6 34. Qf5
+Qxc3 35. Qd5 Rxf6 36. e5+ Rg6 37. Qxf7+ 1-0
+
+[Event "BCC"]
+[Site "?"]
+[Date "2012.??.??"]
+[Round "?"]
+[White "Dong Hoon"]
+[Black "Gu Ja Yun"]
+[Result "1-0"]
+[ECO "A27"]
+[PlyCount "81"]
+[EventDate "2012.??.??"]
+
+1. c4 e5 2. Nc3 Nc6 3. Nf3 Bc5 4. a3 Be7 5. g3 d6 6. Bg2 f5 7. Nd5 Nf6 8. Qa4
+O-O 9. O-O Be6 10. Ng5 Bd7 11. Nxf6+ Bxf6 12. Bd5+ Kh8 13. Nf3 Ne7 14. Qb3 c6
+15. Nxe5 dxe5 16. Bg2 Qc7 17. d3 Ng6 18. Bd2 Rad8 19. Be3 Ra8 20. Rab1 Be6 21.
+Qc2 a6 22. Rfd1 Rad8 23. Qb3 Rd7 24. Bc5 Rfd8 25. Be3 b5 26. Qc2 Rc8 27. c5 Rd5
+28. Bxd5 Bxd5 29. f3 Qe7 30. Bf2 Re8 31. e4 fxe4 32. dxe4 Bc4 33. b3 Be6 34.
+Rd2 Rd8 35. Rbd1 Rxd2 36. Rxd2 Qf7 37. b4 Bg5 38. Rd3 Bc4 39. Rd6 Qe8 40. h4
+Be7 41. Rd1 1-0
+
+[Event "BCC"]
+[Site "?"]
+[Date "2012.??.??"]
+[Round "?"]
+[White "Gu Ja Yun"]
+[Black "Lim Che Won"]
+[Result "0-1"]
+[ECO "C01"]
+[PlyCount "62"]
+[EventDate "2012.??.??"]
+
+1. e4 e6 2. d4 d5 3. exd5 exd5 4. Nc3 c6 5. a3 f5 6. Nf3 Nf6 7. Bf4 Be7 8. Bd3
+O-O 9. Qe2 Re8 10. O-O g6 11. Qd2 Nbd7 12. Ng5 Nf8 13. Rfe1 h6 14. Nf3 g5 15.
+Be5 f4 16. h3 Bd6 17. Bxf6 Rxe1+ 18. Rxe1 Qxf6 19. Qe2 Bd7 20. Qd2 Re8 21. Rxe8
+Bxe8 22. Qe2 Bf7 23. Ne5 Ne6 24. Nb5 cxb5 25. Nxf7 Qxf7 26. Bxb5 Nxd4 27. Qd3
+Nc6 28. Ba4 Qe6 29. Bb3 Qe1+ 30. Kh2 f3+ 31. g3 Qxf2+ 0-1
+
+[Event "(1)"]
+[Site "?"]
+[Date "2012.??.??"]
+[Round "?"]
+[White "Nam Dae Hyeon"]
+[Black "Gu Ja Yun"]
+[Result "0-1"]
+[ECO "D00"]
+[PlyCount "90"]
+[EventDate "2012.??.??"]
+
+1. d4 d5 2. e3 e6 3. Nc3 Nc6 4. Bb5 Nf6 5. Nf3 Bb4 6. Bd2 a6 7. Bxc6+ bxc6 8.
+a3 Bxc3 9. Bxc3 Ne4 10. Qe2 O-O 11. O-O-O Rb8 12. Ne5 Nxc3 13. bxc3 Qd6 14. Kd2
+f6 15. Nf3 e5 16. Rb1 Rxb1 17. Rxb1 Bg4 18. h3 Bh5 19. Qe1 Qe6 20. g4 Bg6 21.
+g5 e4 22. Nh4 fxg5 23. Nxg6 Qxg6 24. Rb4 Qf7 25. c4 Qxf2+ 26. Qxf2 Rxf2+ 27.
+Ke1 Rxc2 28. Rb8+ Kf7 29. Rc8 Rxc4 30. Rxc7+ Kf6 31. Ra7 Ra4 32. Rc7 Rxa3 33.
+Rxc6+ Kf7 34. Rc7+ Kg6 35. Rc6+ Kh5 36. Rd6 Rxe3+ 37. Kd2 Rd3+ 38. Ke2 Rxd4 39.
+Ke3 Rd3+ 40. Ke2 d4 41. Rxa6 Rxh3 42. Ra4 d3+ 43. Kd2 Rh2+ 44. Ke1 e3 45. Rc4
+Rh1# 0-1
+
+[Event "(2)"]
+[Site "?"]
+[Date "2012.??.??"]
+[Round "?"]
+[White "Gu Ja Yun"]
+[Black "Lee Jae Hoon"]
+[Result "1/2-1/2"]
+[ECO "C23"]
+[PlyCount "58"]
+[EventDate "2012.??.??"]
+
+1. e4 e5 2. Bc4 Nc6 3. d3 Bc5 4. Nc3 d6 5. f4 f6 6. Nf3 Bg4 7. h3 Bh5 8. Bd2
+Qd7 9. g4 Bf7 10. Bxf7+ Qxf7 11. f5 Bb4 12. Nd5 Bxd2+ 13. Qxd2 O-O-O 14. b3
+Nge7 15. Nxe7+ Qxe7 16. c3 d5 17. Qe3 Kb8 18. O-O dxe4 19. Qxe4 Qc5+ 20. Kh1
+Qxc3 21. Rfd1 Nd4 22. Rdc1 Qb4 23. Rc4 Qb6 24. Nxd4 Rxd4 25. Rxd4 Qxd4 26. Qxd4
+exd4 27. Re1 c5 28. Re6 Kc7 29. Re7+ Kc6 1/2-1/2
+
+[Event "(3)"]
+[Site "?"]
+[Date "2012.??.??"]
+[Round "?"]
+[White "Jung Jee Wan"]
+[Black "Gu Ja Yun"]
+[Result "1-0"]
+[ECO "C45"]
+[PlyCount "73"]
+[EventDate "2012.??.??"]
+
+1. e4 e5 2. Nf3 Nc6 3. d4 exd4 4. Nxd4 Bc5 5. Be3 Qf6 6. c3 Nge7 7. Be2 d6 8.
+O-O O-O 9. Nxc6 Nxc6 10. Bxc5 dxc5 11. Nd2 Be6 12. Re1 Rad8 13. Qc2 Rfe8 14.
+Rad1 a6 15. b3 b5 16. c4 Nd4 17. Qb1 b4 18. Nf3 Nxe2+ 19. Rxe2 Rxd1+ 20. Qxd1
+Rd8 21. Rd2 Rxd2 22. Qxd2 Bg4 23. h3 Bxf3 24. gxf3 Qg6+ 25. Kh2 Qd6+ 26. Qxd6
+cxd6 27. Kg3 f6 28. f4 g6 29. Kf3 Kf7 30. f5 Kg7 31. fxg6 hxg6 32. Kg4 Kf7 33.
+f4 Ke7 34. h4 Kf7 35. f5 a5 36. fxg6+ Kxg6 37. h5+ 1-0
+
+[Event "JSFL"]
+[Site "?"]
+[Date "2012.??.??"]
+[Round "?"]
+[White "Bae Jung Gi"]
+[Black "Gu Ja Yun"]
+[Result "1-0"]
+[ECO "A84"]
+[PlyCount "67"]
+[EventDate "2012.??.??"]
+
+1. d4 d5 2. c4 e6 3. Nf3 c6 4. e3 f5 5. b3 Bd6 6. Bd3 Nf6 7. O-O Qe7 8. Bb2 O-O
+9. Qc1 b6 10. Ba3 Bb7 11. Bxd6 Qxd6 12. Qb2 Nbd7 13. Ne5 Qc7 14. Nxd7 Nxd7 15.
+Nd2 Qd6 16. Nf3 c5 17. Ne5 Nxe5 18. dxe5 Qc6 19. f4 Rfe8 20. Be2 g6 21. Bf3
+Rad8 22. Rad1 Qc7 23. Rd2 Bc6 24. Rfd1 Qb7 25. Rd3 Rd7 26. Qf2 Rf8 27. g4 Re8
+28. Qg2 Red8 29. gxf5 exf5 30. cxd5 Bb5 31. R3d2 Qb8 32. d6 Re8 33. Bd5+ Kg7
+34. a4 1-0
+
+[Event "JSFL"]
+[Site "?"]
+[Date "2012.??.??"]
+[Round "?"]
+[White "Gu Ja Yun"]
+[Black "Ahn Hong Jin"]
+[Result "0-1"]
+[ECO "B23"]
+[PlyCount "58"]
+[EventDate "2012.??.??"]
+
+1. e4 c5 2. Nc3 Nc6 3. f4 g6 4. Bc4 Bg7 5. d3 e6 6. Bb5 Nge7 7. Nf3 d5 8. Bxc6+
+bxc6 9. O-O O-O 10. Qe1 Ba6 11. Qh4 Nc8 12. Qxd8 Rxd8 13. Bd2 Bxc3 14. Bxc3
+dxe4 15. Ne5 exd3 16. cxd3 Ne7 17. Rf3 h5 18. Rh3 f6 19. Nf3 Nd5 20. Bd2 Bxd3
+21. Rg3 Bf5 22. Nh4 Kf7 23. Nxf5 exf5 24. Rc1 Nb6 25. Be3 c4 26. Rf3 Rd3 27.
+Kf2 Re8 28. Rc2 Re6 29. Ke2 Nd5 0-1
+
+[Event "Korean League"]
+[Site "?"]
+[Date "2012.??.??"]
+[Round "?"]
+[White "Oh Min Ah"]
+[Black "Gu Ja Yun"]
+[Result "1-0"]
+[ECO "C79"]
+[PlyCount "87"]
+[EventDate "2012.??.??"]
+
+1. e4 e5 2. Nf3 Nc6 3. Bb5 Nf6 4. O-O d6 5. Re1 a6 6. Ba4 b5 7. Bb3 Na5 8. c3
+Nxb3 9. Qxb3 Be6 10. Qc2 c5 11. d4 cxd4 12. cxd4 Rc8 13. Qe2 Bc4 14. Qd1 Qc7
+15. d5 b4 16. Qa4+ Bb5 17. Qxb4 Qc4 18. Qxc4 Bxc4 19. h3 Be7 20. Nc3 a5 21. a4
+O-O 22. Bd2 Bd3 23. Nb5 Rb8 24. Bxa5 Bxb5 25. axb5 Rxb5 26. Bc3 Rc8 27. Ra7 Kf8
+28. Nd2 Bd8 29. Ra6 Bb6 30. Ra4 Nh5 31. Nc4 Bc5 32. Na3 Rb3 33. Nc4 Nf4 34. Kf1
+Kg8 35. Na5 Rb5 36. Nc6 Rb7 37. b4 Bb6 38. Rea1 Kf8 39. Ra8 Rbc7 40. R1a6 Bd4
+41. Bxd4 exd4 42. b5 d3 43. Ke1 f6 44. b6 1-0
+
+[Event "Korean League"]
+[Site "?"]
+[Date "2012.??.??"]
+[Round "?"]
+[White "Gu Ja Yun"]
+[Black "Kim Sung Min"]
+[Result "0-1"]
+[ECO "B22"]
+[PlyCount "64"]
+[EventDate "2012.??.??"]
+
+1. e4 c5 2. c3 Nf6 3. e5 Nd5 4. d4 e6 5. Nf3 Nc6 6. Bc4 Nb6 7. Bd3 d6 8. O-O
+cxd4 9. cxd4 dxe5 10. dxe5 Be7 11. Nc3 O-O 12. a3 Nd5 13. Nxd5 Qxd5 14. Re1 Rd8
+15. Bxh7+ Kxh7 16. Qc2+ Qd3 17. Qxd3+ Rxd3 18. Ng5+ Kg6 19. f4 Bxg5 20. fxg5 b6
+21. Bf4 Bb7 22. Rad1 Rad8 23. Rxd3 Rxd3 24. Re2 Rd1+ 25. Kf2 Nd4 26. Re1 Rxe1
+27. Kxe1 Bxg2 28. Kf2 Bd5 29. Ke3 Kf5 30. Bg3 Nc6 31. Kd3 Nxe5+ 32. Ke3 Nc4+
+0-1
+
+[Event "JSFL"]
+[Site "?"]
+[Date "2012.??.??"]
+[Round "?"]
+[White "Lee Jun Hyeok"]
+[Black "Gu Ja Yun"]
+[Result "1-0"]
+[ECO "A84"]
+[PlyCount "89"]
+[EventDate "2012.??.??"]
+
+1. d4 d5 2. Nf3 e6 3. c4 c6 4. e3 f5 5. Bd3 Bd6 6. O-O Nf6 7. c5 Bc7 8. b4 Nbd7
+9. Bb2 a6 10. a4 O-O 11. Ne1 Ng4 12. g3 Qg5 13. f4 Qh6 14. Qe2 Rf6 15. Nf3 Rf8
+16. Nbd2 Ndf6 17. Kg2 Ne4 18. h3 Ngf6 19. Bxe4 Nxe4 20. Nxe4 fxe4 21. Ne5 Qf6
+22. b5 axb5 23. axb5 Rxa1 24. Rxa1 Bxe5 25. dxe5 Qe7 26. Bd4 Qd7 27. bxc6 bxc6
+28. Qb2 Qe8 29. Qb6 Rf7 30. h4 h6 31. g4 Kh7 32. Kg3 g6 33. Ra2 Rg7 34. Rb2 Re7
+35. Kh3 Rg7 36. Qa5 Qf7 37. Qd8 Qd7 38. Qa5 Re7 39. Qa8 Rf7 40. Kg3 Re7 41. g5
+h5 42. Rb6 Re8 43. Qxc6 Qxc6 44. Rxc6 Bd7 45. Rc7 1-0
+
+[Event "Korean League"]
+[Site "?"]
+[Date "2012.??.??"]
+[Round "?"]
+[White "Gu Ja Yun"]
+[Black "Heo Yoon Moo"]
+[Result "1-0"]
+[ECO "B02"]
+[PlyCount "129"]
+[EventDate "2012.??.??"]
+
+1. e4 Nf6 2. e5 Nd5 3. c4 Nb6 4. c5 Nd5 5. d4 g6 6. Bc4 e6 7. Nc3 Nxc3 8. bxc3
+d6 9. cxd6 cxd6 10. exd6 Qxd6 11. Nf3 Bg7 12. Qa4+ Bd7 13. Bb5 Bxb5 14. Qxb5+
+Qd7 15. Qxd7+ Nxd7 16. O-O O-O 17. c4 b6 18. Be3 Rac8 19. Rac1 Rfd8 20. Rfd1
+Bf8 21. a4 Bb4 22. Bf4 Nb8 23. Bg5 Rd7 24. Ne5 Rdc7 25. Bf4 Bd6 26. c5 Bxe5 27.
+Bxe5 Rc6 28. d5 exd5 29. Rxd5 bxc5 30. Rcd1 Re8 31. f4 f6 32. Rd8 Rc8 33. Rxc8
+Rxc8 34. Bxf6 Kf7 35. Be5 Nc6 36. Bc3 Ke6 37. Kf2 Nb4 38. Re1+ Kf7 39. Rd1 Nc6
+40. Rd7+ Ke6 41. Rxh7 Rf8 42. g3 Rf7 43. Rxf7 Kxf7 44. Ke3 Ke6 45. Ke4 Kd6 46.
+Be5+ Nxe5 47. fxe5+ Ke6 48. g4 g5 49. a5 a6 50. h3 c4 51. Kd4 c3 52. Kxc3 Kxe5
+53. Kc4 Ke6 54. Kc5 Kf6 55. Kd5 Kg7 56. Ke6 Kg6 57. Ke5 Kg7 58. Kf5 Kh6 59. Kf6
+Kh7 60. Kxg5 Kg7 61. h4 Kh8 62. Kf6 Kg8 63. g5 Kh7 64. g6+ Kh8 65. g7+ 1-0
+
+[Event "Korean League"]
+[Site "?"]
+[Date "2012.??.??"]
+[Round "?"]
+[White "You Ha Neul"]
+[Black "Gu Ja Yun"]
+[Result "1-0"]
+[ECO "C28"]
+[PlyCount "43"]
+[EventDate "2012.??.??"]
+
+1. e4 e5 2. Bc4 Nf6 3. d3 Nc6 4. Nc3 Bb4 5. f4 d6 6. Nf3 Bg4 7. a3 Bc5 8. Na4
+Bb6 9. Nxb6 axb6 10. O-O Nd4 11. fxe5 dxe5 12. Bxf7+ Ke7 13. Bc4 Nxf3+ 14. gxf3
+Bh3 15. Rf2 Re8 16. f4 exf4 17. Bxf4 Qd7 18. e5 Nd5 19. Bg5+ Ke6 20. Qf3 c6 21.
+Qxh3+ Kxe5 22. Qxd7 1-0
+
+[Event "JSFL"]
+[Site "?"]
+[Date "2012.??.??"]
+[Round "?"]
+[White "Gu Ja Yun"]
+[Black "Park Jong Won"]
+[Result "0-1"]
+[ECO "C27"]
+[PlyCount "52"]
+[EventDate "2012.??.??"]
+
+1. e4 e5 2. Bc4 Nf6 3. Nc3 Nxe4 4. Qh5 Nd6 5. Bb3 Nc6 6. Nb5 g6 7. Qf3 f5 8.
+Qd5 Qf6 9. Nxc7+ Kd8 10. Nxa8 Bh6 11. Qf3 b5 12. Qd1 Bb7 13. Nb6 axb6 14. d3
+Bxc1 15. Rxc1 Re8 16. Ne2 Nd4 17. O-O Qg5 18. g3 Nf3+ 19. Kg2 Qh5 20. h3 Ng5+
+21. f3 Nxf3 22. Nf4 exf4 23. Rxf3 Re3 24. Kh2 Bxf3 25. Qf1 Re2+ 26. Kg1 Rg2+
+0-1
+
+[Event "JSFL"]
+[Site "?"]
+[Date "2012.??.??"]
+[Round "?"]
+[White "Heo Yoon Moo"]
+[Black "Gu Ja Yun"]
+[Result "1-0"]
+[ECO "D53"]
+[PlyCount "83"]
+[EventDate "2012.??.??"]
+
+1. c4 e6 2. d4 d5 3. Nc3 Be7 4. Nf3 Nf6 5. Bg5 O-O 6. e3 Nc6 7. Bd3 h6 8. Bxf6
+Bxf6 9. O-O Bd7 10. cxd5 exd5 11. Nxd5 Bg4 12. Nc3 Nb4 13. Be2 c6 14. h3 Bf5
+15. a3 Nd5 16. Bd3 Be6 17. Ne4 Be7 18. Rc1 Nf6 19. Nc5 Bxc5 20. Rxc5 Qb6 21. b4
+Qc7 22. Bb1 b6 23. Rc1 Bd5 24. Ne5 Rad8 25. Qc2 Rd6 26. Ng4 g6 27. Nxh6+ Kg7
+28. Ng4 Be4 29. Qe2 Bxb1 30. Rxb1 Ne4 31. Qc2 Nf6 32. Ne5 Re8 33. Rfc1 Ree6 34.
+Rb3 Nd7 35. Nxd7 Qxd7 36. Rc3 Rf6 37. Qe2 Qf5 38. e4 Rde6 39. e5 Kh7 40. Qb2
+Qe4 41. exf6 Rxf6 42. Re3 1-0
+
+[Event "JSFL"]
+[Site "?"]
+[Date "2012.??.??"]
+[Round "?"]
+[White "Gu Ja Yun"]
+[Black "Hong Hyeon Ho"]
+[Result "1-0"]
+[ECO "C10"]
+[PlyCount "53"]
+[EventDate "2012.??.??"]
+
+1. e4 e6 2. d4 d5 3. Nc3 c5 4. dxc5 Bxc5 5. exd5 Bb4 6. Bc4 Nf6 7. Bg5 O-O 8.
+dxe6 Qxd1+ 9. Rxd1 fxe6 10. Bxf6 Rxf6 11. Nf3 Nc6 12. O-O Bxc3 13. bxc3 Kh8 14.
+Ne5 h6 15. Nxc6 bxc6 16. Rfe1 Rb8 17. Rd8+ Kh7 18. Ba6 Rb2 19. Rxc8 e5 20. Rxe5
+Rd6 21. Re1 Rxc2 22. Rxc6 Rdd2 23. Rf1 Rxa2 24. Bc4 Rac2 25. Bf7 Kh8 26. Bg6
+Rd8 27. Bxc2 1-0
+
+[Event "JSFL"]
+[Site "?"]
+[Date "2012.??.??"]
+[Round "?"]
+[White "Kim Tae Kyung"]
+[Black "Gu Ja Yun"]
+[Result "1/2-1/2"]
+[ECO "D31"]
+[PlyCount "125"]
+[EventDate "2012.??.??"]
+
+1. d4 d5 2. c4 e6 3. Nc3 c6 4. Nf3 Bd6 5. Qc2 Nd7 6. c5 Bc7 7. b4 a5 8. b5 cxb5
+9. Nxb5 Ngf6 10. c6 bxc6 11. Qxc6 Bb8 12. Qxa8 Qb6 13. Bd2 Qxb5 14. Qxa5 Qxa5
+15. Bxa5 O-O 16. e3 Bd6 17. Bd3 e5 18. dxe5 Nxe5 19. Nxe5 Bxe5 20. Rc1 Be6 21.
+a4 Ra8 22. Bc7 Rc8 23. a5 Rxc7 24. Rxc7 Bxc7 25. a6 Bb6 26. O-O Ba7 27. Rb1 Bc8
+28. Rc1 Bd7 29. Rc7 Bb6 30. a7 Bxa7 31. Rxa7 g6 32. Ra6 Kg7 33. h3 Be6 34. Bc2
+Bd7 35. Ba4 Bf5 36. Bb3 Be6 37. f3 Bc8 38. Rb6 Bf5 39. Rd6 Be6 40. e4 dxe4 41.
+Bxe6 fxe6 42. Rxe6 exf3 43. gxf3 Nh5 44. Re7+ Kh6 45. Kh2 Nf6 46. Kg3 Kh5 47.
+h4 Kh6 48. Rf7 Nh5+ 49. Kg4 Ng7 50. f4 Nf5 51. Rxf5 gxf5+ 52. Kxf5 Kg7 53. h5
+Kf7 54. h6 Ke7 55. Ke5 Kf7 56. Kd6 Kf6 57. Kd7 Kf7 58. f5 Kf8 59. f6 Kf7 60.
+Kd6 Kxf6 61. Kd5 Kg6 62. Ke6 Kxh6 63. Kf5 1/2-1/2
+
+[Event "JSFL"]
+[Site "?"]
+[Date "2012.??.??"]
+[Round "?"]
+[White "Gu Ja Yun"]
+[Black "Jang Kyung Sik"]
+[Result "0-1"]
+[ECO "B23"]
+[PlyCount "48"]
+[EventDate "2012.??.??"]
+
+1. e4 c5 2. Nc3 Nc6 3. f4 g6 4. Nf3 Bg7 5. Bb5 Nd4 6. Bc4 e6 7. Bb3 Ne7 8. O-O
+O-O 9. d3 d5 10. Re1 b5 11. a3 a6 12. Nb1 c4 13. dxc4 dxc4 14. Ba2 Bb7 15. Nbd2
+Qb6 16. Kh1 Rad8 17. h3 Kh8 18. c3 Nxf3 19. Qxf3 Rd3 20. Qe2 Nf5 21. Qg4 h5 22.
+Qd1 Qf2 23. Rf1 Rxh3+ 24. gxh3 Ng3# 0-1
+
+[Event "Korean League"]
+[Site "?"]
+[Date "2012.??.??"]
+[Round "?"]
+[White "Gu Ja Yun"]
+[Black "Song Ho Seong"]
+[Result "0-1"]
+[ECO "C24"]
+[PlyCount "106"]
+[EventDate "2012.??.??"]
+
+1. e4 e5 2. Bc4 Nf6 3. d3 c6 4. Nc3 Bb4 5. Nge2 d5 6. exd5 cxd5 7. a3 Bxc3+ 8.
+Nxc3 dxc4 9. dxc4 Qxd1+ 10. Nxd1 Be6 11. Ne3 O-O 12. O-O Rd8 13. b3 Nc6 14. Bb2
+Rd7 15. Rad1 Rad8 16. Rxd7 Rxd7 17. Rd1 Rxd1+ 18. Nxd1 Kf8 19. Kf1 Ke7 20. Ke2
+b6 21. Ne3 Ng4 22. Nxg4 Bxg4+ 23. f3 Bf5 24. Kd2 f6 25. Bc3 g5 26. Bb4+ Nxb4
+27. axb4 e4 28. fxe4 Bxe4 29. g3 f5 30. b5 f4 31. gxf4 gxf4 32. c3 Kd6 33. Ke2
+Bc2 34. b4 Bb3 35. Kd3 f3 36. h4 f2 37. Ke2 Bxc4+ 38. Kxf2 Bxb5 39. Kf3 Kd5 40.
+Ke3 Kc4 41. Kd2 a5 42. bxa5 bxa5 43. Kc2 a4 44. Kb2 a3+ 45. Kxa3 Kxc3 46. Ka2
+h5 47. Kb1 Kd2 48. Kb2 Ke2 49. Kc2 Kf3 50. Kd2 Kg4 51. Ke1 Kxh4 52. Kf2 Kh3 53.
+Kf3 Bc6+ 0-1
+
+[Event "Korean League"]
+[Site "?"]
+[Date "2012.??.??"]
+[Round "?"]
+[White "Gu Ja Yun"]
+[Black "Oh Min Jee"]
+[Result "0-1"]
+[ECO "C28"]
+[PlyCount "54"]
+[EventDate "2012.??.??"]
+
+1. e4 e5 2. Bc4 Nf6 3. Nc3 Nc6 4. d3 Bb4 5. Nge2 h6 6. f4 d5 7. fxe5 Nxe5 8.
+exd5 Nxd5 9. a3 Bxc3+ 10. Nxc3 Nxc3 11. bxc3 Nxc4 12. Qe2+ Be6 13. dxc4 Qh4+
+14. g3 Qxc4 15. Qxc4 Bxc4 16. Rb1 O-O-O 17. Rb4 Rhe8+ 18. Kf2 Ba6 19. Re1 Rxe1
+20. Kxe1 Re8+ 21. Kf2 Re2+ 22. Kf3 Rxc2 23. Bb2 c5 24. Ra4 Rxb2 25. Ra5 Rb5 26.
+Ra4 Rb3 27. Rc4 Bxc4 0-1
+
+[Event "JSFL"]
+[Site "?"]
+[Date "2012.??.??"]
+[Round "?"]
+[White "Kim Jeong Moo"]
+[Black "Gu Ja Yun"]
+[Result "0-1"]
+[ECO "A25"]
+[PlyCount "62"]
+[EventDate "2012.??.??"]
+
+1. c4 e5 2. Nc3 Nc6 3. g3 f5 4. Bg2 Bb4 5. Qc2 d6 6. a3 Bxc3 7. Qxc3 Nf6 8. d3
+O-O 9. Bg5 h6 10. Bxf6 Qxf6 11. e3 Bd7 12. Ne2 Rae8 13. Bxc6 Bxc6 14. Qa5 Bxh1
+15. Qxc7 Qe7 16. Qa5 b6 17. Qc3 Qf6 18. O-O-O Bf3 19. Re1 Bxe2 20. Rxe2 e4 21.
+Qc2 Qe5 22. d4 Qe6 23. Qa4 Rc8 24. Rc2 Qe7 25. b4 Qf7 26. Kb2 Rxc4 27. Rd2 Rfc8
+28. Qb5 Rc1 29. f4 exf3 30. Rf2 Qe6 31. Rxf3 R8c2# 0-1
+
+[Event "JSFL"]
+[Site "?"]
+[Date "2012.??.??"]
+[Round "?"]
+[White "Gu Ja Yun"]
+[Black "Choi Cheol Hee"]
+[Result "0-1"]
+[ECO "C28"]
+[PlyCount "78"]
+[EventDate "2012.??.??"]
+
+1. e4 e5 2. Bc4 Nf6 3. Nc3 Nc6 4. d3 Bb4 5. f4 d6 6. a3 Bxc3+ 7. bxc3 Be6 8.
+Bb3 O-O 9. Nf3 a6 10. f5 Bxb3 11. cxb3 d5 12. Qe2 Qd7 13. Bg5 dxe4 14. dxe4
+Rad8 15. Bxf6 gxf6 16. O-O Qd3 17. Qxd3 Rxd3 18. Rac1 Rfd8 19. Rfe1 Na7 20. Kf2
+Nb5 21. Re3 Nxa3 22. Rxd3 Rxd3 23. Ke2 Rd8 24. c4 b5 25. Rc3 b4 26. Rc1 c5 27.
+Nd2 a5 28. g4 Ra8 29. h4 h6 30. h5 Kf8 31. Kd1 Ke7 32. Ra1 Rg8 33. Ke2 Rxg4 34.
+Kf3 Rg5 35. Rh1 Nc2 36. Rh3 Nd4+ 37. Ke3 Rg8 38. Kd3 Rd8 39. Ke3 Ra8 0-1
+
+[Event "JSFL"]
+[Site "?"]
+[Date "2012.??.??"]
+[Round "?"]
+[White "You Ha Neul"]
+[Black "Gu Ja Yun"]
+[Result "1-0"]
+[ECO "C30"]
+[PlyCount "73"]
+[EventDate "2012.??.??"]
+
+1. e4 e5 2. Bc4 Nf6 3. d3 Bc5 4. f4 d6 5. Nc3 Nc6 6. Nf3 O-O 7. f5 Bd7 8. Bg5
+Bb4 9. Qe2 Nd4 10. Qf2 c5 11. a3 Ba5 12. b4 cxb4 13. Nd5 Ng4 14. Qh4 Qe8 15.
+Nxd4 exd4 16. Qxg4 Bd8 17. O-O Bxg5 18. Qxg5 Qe5 19. Qh4 h6 20. f6 Qg5 21. Qf2
+g6 22. axb4 a6 23. Qxd4 h5 24. Ne7+ Kh7 25. Qxd6 Rad8 26. Nd5 Kg8 27. Rae1 Qh6
+28. Qe7 Qh7 29. e5 b6 30. e6 Bxe6 31. Rxe6 b5 32. Bb3 Qh6 33. Rxa6 Qh7 34. d4
+Rc8 35. Ra7 Rc6 36. Qxf8+ Kxf8 37. Ra8+ 1-0
+
+[Event "JSFL"]
+[Site "?"]
+[Date "2012.??.??"]
+[Round "?"]
+[White "Gu Ja Yun"]
+[Black "Heo Yoon Moo"]
+[Result "0-1"]
+[ECO "B03"]
+[PlyCount "86"]
+[EventDate "2012.??.??"]
+
+1. e4 Nf6 2. e5 Nd5 3. c4 Nb6 4. d4 d6 5. f4 dxe5 6. fxe5 Nc6 7. Nf3 Bg4 8. Nc3
+Bxf3 9. gxf3 Qxd4 10. Qxd4 Nxd4 11. Kf2 e6 12. Be3 Nc6 13. b3 O-O-O 14. Bg2
+Nxe5 15. f4 Ng4+ 16. Ke2 Nxe3 17. Kxe3 Bc5+ 18. Ke2 Rd4 19. Rad1 Rxf4 20. Ne4
+Be7 21. Rdf1 Rxf1 22. Rxf1 Bf6 23. Re1 Nd7 24. Nxf6 gxf6 25. b4 Rg8 26. Be4 f5
+27. Bc2 Rg2+ 28. Kd1 Rxh2 29. a3 Nf6 30. Rg1 Ng4 31. Kc1 h5 32. Ba4 c6 33. Bd1
+Kd7 34. Rg3 h4 35. Rd3+ Ke7 36. Rd4 e5 37. Rd3 Nf2 38. Rd2 h3 39. Bc2 e4 40.
+Kb1 Rh1+ 41. Ka2 h2 42. Bb1 Rxb1 43. Kxb1 h1=Q+ 0-1
+
+[Event "JSFL"]
+[Site "?"]
+[Date "2012.??.??"]
+[Round "?"]
+[White "Song Ho Seong"]
+[Black "Gu Ja Yun"]
+[Result "1-0"]
+[ECO "C24"]
+[PlyCount "79"]
+[EventDate "2012.??.??"]
+
+1. e4 e5 2. Bc4 Nf6 3. d3 c6 4. Nf3 d6 5. O-O Be7 6. Nc3 O-O 7. h3 Be6 8. Bb3
+Nbd7 9. Be3 Bxb3 10. axb3 a6 11. Ne2 Qc7 12. Ng3 Rfe8 13. d4 d5 14. dxe5 Nxe5
+15. Bf4 Bd6 16. Nxe5 Bxe5 17. Bxe5 Qxe5 18. exd5 Nxd5 19. c3 Rad8 20. Re1 Qxe1+
+21. Qxe1 Rxe1+ 22. Rxe1 g6 23. Rd1 Re8 24. c4 Nf6 25. Kf1 Re7 26. Rd3 Nd7 27.
+Ne4 Ne5 28. Re3 Kf8 29. Nf6 h6 30. Rxe5 Rxe5 31. Nd7+ Ke7 32. Nxe5 Ke6 33. Nd3
+Kd6 34. Ke2 c5 35. Ke3 b6 36. Nf4 Kd7 37. Ke4 Kd6 38. g4 g5 39. Nd5 Kc6 40. Ke5
+1-0
+
+[Event "JSFL"]
+[Site "?"]
+[Date "2012.??.??"]
+[Round "?"]
+[White "Gu Ja Yun"]
+[Black "Kim Jeong Moo"]
+[Result "1/2-1/2"]
+[ECO "B03"]
+[PlyCount "161"]
+[EventDate "2012.??.??"]
+
+1. e4 Nf6 2. e5 Nd5 3. d4 d6 4. f4 Nc6 5. Nf3 Bf5 6. c3 Qd7 7. h3 O-O-O 8. g4
+Be4 9. Qe2 Bxf3 10. Qxf3 Nb6 11. Bb5 Kb8 12. Qg2 a6 13. Bxc6 Qxc6 14. Qxc6 bxc6
+15. Be3 Nc4 16. Bc1 dxe5 17. fxe5 f6 18. b3 Nb6 19. Bf4 fxe5 20. Bxe5 c5 21.
+Nd2 Nd7 22. Nc4 Nxe5 23. Nxe5 cxd4 24. Nf7 Rd5 25. Nxh8 dxc3 26. Rc1 e5 27.
+Rxc3 Bb4 28. Ke2 Bxc3 29. Rd1 Rxd1 30. Kxd1 Kb7 31. Nf7 Kb6 32. Kc2 Ba1 33. Ng5
+h6 34. Ne6 g5 35. Ng7 e4 36. Nf5 Kc5 37. Nxh6 e3 38. Kd3 Kb4 39. Kxe3 Ka3 40.
+Ke4 Kxa2 41. Nf7 Kxb3 42. Nxg5 c5 43. Nf3 c4 44. Nd2+ Kb4 45. Nxc4 Kxc4 46. h4
+a5 47. h5 a4 48. h6 a3 49. g5 a2 50. g6 Bb2 51. g7 a1=Q 52. g8=Q+ Kc3 53. Qc8+
+Kd2 54. Qd7+ Kc1 55. Qc7+ Kb1 56. Qd6 Qa8+ 57. Qd5 Qe8+ 58. Kf3 Qf8+ 59. Ke2
+Qe7+ 60. Kf2 Qh4+ 61. Ke2 Qh2+ 62. Kf1 Qf4+ 63. Ke2 Qh2+ 64. Kf1 Qxh6 65. Qd1+
+Ka2 66. Qa4+ Ba3 67. Qc4+ Kb2 68. Qb5+ Kc3 69. Qa5+ Bb4 70. Qa1+ Kc4 71. Qa2+
+Kc5 72. Qa7+ Kd5 73. Qd7+ Bd6 74. Qb5+ Ke6 75. Qe2+ Kf7 76. Qf3+ Ke8 77. Qe2+
+Be7 78. Qb5+ Kf8 79. Qf5+ Kg8 80. Qd5+ Kh8 81. Qe5+ 1/2-1/2
+
+[Event "JSFL"]
+[Site "?"]
+[Date "2012.??.??"]
+[Round "?"]
+[White "Choi Cheol Hee"]
+[Black "Gu Ja Yun"]
+[Result "1/2-1/2"]
+[ECO "C50"]
+[PlyCount "90"]
+[EventDate "2012.??.??"]
+
+1. e4 e5 2. Nf3 Nc6 3. Bc4 Bc5 4. O-O d6 5. Nc3 Nf6 6. d3 O-O 7. h3 Be6 8. Bb3
+Re8 9. Bg5 h6 10. Bh4 Qe7 11. Re1 Nd4 12. Na4 Nxb3 13. axb3 Bb6 14. Nxb6 axb6
+15. Rxa8 Rxa8 16. d4 exd4 17. Qxd4 Bc8 18. c3 Bd7 19. Bxf6 gxf6 20. Qd3 Qe6 21.
+b4 Bc6 22. Qe2 Re8 23. Nd4 Qe7 24. Nf5 Qe6 25. Rd1 Qxe4 26. Qxe4 Rxe4 27. Nxh6+
+Kg7 28. Nf5+ Kf8 29. Ne3 Re6 30. b3 Be4 31. Nc4 c6 32. Rxd6 Rxd6 33. Nxd6 Bd5
+34. Nxb7 Bxb3 35. Kf1 Ke8 36. Ke2 Ke7 37. Ke3 Ke6 38. Ke4 Bc4 39. f4 b5 40.
+Nc5+ Kd6 41. Kd4 Bf1 42. h4 Bxg2 43. h5 Bh3 44. h6 Bf5 45. h7 Bxh7 1/2-1/2
+
+[Event "JSFL"]
+[Site "?"]
+[Date "2012.??.??"]
+[Round "?"]
+[White "Gu Ja Yun"]
+[Black "You Ha Neul"]
+[Result "0-1"]
+[ECO "C45"]
+[PlyCount "138"]
+[EventDate "2012.??.??"]
+
+1. e4 e5 2. Nf3 Nc6 3. d4 exd4 4. Nxd4 Bc5 5. Be3 Qf6 6. c3 d6 7. Bc4 Nge7 8.
+O-O Qg6 9. f3 Bd7 10. Nd2 Ne5 11. Be2 O-O 12. Kh1 Kh8 13. N2b3 Ba4 14. Qe1 Bxb3
+15. axb3 Nd7 16. Qd2 f5 17. exf5 Nxf5 18. Nxf5 Rxf5 19. Bd3 Bxe3 20. Qxe3 Re5
+21. Qxe5 Nxe5 22. Bxg6 hxg6 23. Rf2 a6 24. Re2 Rf8 25. Ra4 g5 26. b4 g4 27. Ra1
+gxf3 28. gxf3 Rxf3 29. Rg1 Kh7 30. Reg2 Rf7 31. Rg3 g6 32. Kg2 b6 33. Rf1 Re7
+34. h4 Nc4 35. b3 Ne3+ 36. Rxe3 Rxe3 37. Rf7+ Kh6 38. Rxc7 Re2+ 39. Kg3 Rb2 40.
+Rc6 Rxb3 41. Rxb6 Rxc3+ 42. Kg4 d5 43. Rxa6 Rc4+ 44. Kg3 Rxb4 45. Rd6 Rd4 46.
+Kh3 Kh5 47. Kg3 Rg4+ 48. Kf3 d4 49. Rd7 Kxh4 50. Rg7 Rg3+ 51. Kf2 g5 52. Rh7+
+Kg4 53. Rg7 Re3 54. Rd7 Re4 55. Rd5 Kf4 56. Rd6 Ke5 57. Rd7 g4 58. Rd8 Rf4+ 59.
+Ke2 Rf3 60. Re8+ Kf4 61. Rf8+ Kg3 62. Rd8 d3+ 63. Ke1 Kg2 64. Rg8 g3 65. Rg6
+Rf2 66. Rg7 d2+ 67. Kd1 Kh2 68. Rh7+ Kg1 69. Rg7 g2 0-1
+
+[Event "JSFL"]
+[Site "?"]
+[Date "2012.??.??"]
+[Round "?"]
+[White "Heo Yoon Moo"]
+[Black "Gu Ja Yun"]
+[Result "1/2-1/2"]
+[ECO "D31"]
+[PlyCount "64"]
+[EventDate "2012.??.??"]
+
+1. c4 e6 2. Nc3 d5 3. d4 c6 4. cxd5 exd5 5. Bf4 Bf5 6. e3 Nf6 7. Bd3 Bxd3 8.
+Qxd3 Bd6 9. Bg3 O-O 10. Nf3 Bxg3 11. hxg3 Nbd7 12. O-O Re8 13. Rab1 a5 14. b4
+axb4 15. Rxb4 b5 16. Rc1 Nb6 17. Nd2 Qd6 18. Rcb1 Ra3 19. R1b3 Rea8 20. Ndb1
+Rxb3 21. Rxb3 Nc4 22. Qc2 Ng4 23. Qf5 Ncxe3 24. fxe3 Qxg3 25. Ne2 Qh4 26. Qf4
+Qe1+ 27. Qf1 Qh4 28. Qc1 Qf2+ 29. Kh1 Qh4+ 30. Kg1 Qf2+ 31. Kh1 Qh4+ 32. Kg1
+Qf2+ 1/2-1/2
+
+[Event "JSFL"]
+[Site "?"]
+[Date "2012.??.??"]
+[Round "?"]
+[White "Gu Ja Yun"]
+[Black "Song Ho Seong"]
+[Result "0-1"]
+[ECO "C24"]
+[PlyCount "106"]
+[EventDate "2012.??.??"]
+
+1. e4 e5 2. Bc4 Nf6 3. d3 c6 4. Nc3 d5 5. exd5 Nxd5 6. Nge2 Bb4 7. O-O O-O 8.
+Bd2 Bxc3 9. Nxc3 Re8 10. Re1 Bf5 11. Qf3 Be6 12. Rxe5 Nd7 13. Ree1 N7b6 14. Bb3
+Qc7 15. Nxd5 Bxd5 16. Qg4 Qd6 17. Bf4 Qf6 18. Qg3 Nd7 19. c3 g6 20. d4 Be6 21.
+Be5 Nxe5 22. Qxe5 Qd8 23. Re2 Qb6 24. Rae1 Bxb3 25. Qxe8+ Rxe8 26. Rxe8+ Kg7
+27. axb3 Qxb3 28. R1e2 Qa4 29. Kf1 Qa1+ 30. Re1 Qxb2 31. R8e3 a5 32. R1e2 Qb3
+33. g3 a4 34. Re1 a3 35. Rc1 b6 36. Re2 Qc4 37. Ke1 a2 38. Kf1 b5 39. Rce1 Qxc3
+40. Rxa2 Qxd4 41. Rc2 c5 42. Rec1 c4 43. Kg2 Kf6 44. Kg1 Kg7 45. Rb1 c3 46.
+Rbc1 b4 47. Kg2 b3 48. Rxc3 b2 49. Rc4 bxc1=Q 50. Rxc1 g5 51. Re1 h5 52. Re3
+Kg6 53. Rf3 Qe4 0-1
+
+[Event "JSFL"]
+[Site "?"]
+[Date "2013.??.??"]
+[Round "?"]
+[White "Ku Ja Yun"]
+[Black "Kim Chang Hoon"]
+[Result "0-1"]
+[ECO "B14"]
+[PlyCount "72"]
+[EventDate "2013.??.??"]
+
+1. e4 g6 2. d4 Bg7 3. Nf3 c5 4. c3 cxd4 5. cxd4 d5 6. exd5 Nf6 7. Nc3 Nxd5 8.
+Qb3 Nxc3 9. bxc3 O-O 10. Bc4 Nc6 11. Qa4 Bd7 12. O-O Ne5 13. Qb3 Nxf3+ 14. gxf3
+Bh3 15. Re1 Qd6 16. Re4 Be6 17. d5 Bf5 18. Bf4 Qc5 19. Be3 Qa5 20. Rxe7 Qxc3
+21. Rc1 Qf6 22. d6 Rad8 23. Bf4 Bh3 24. Bg3 Rxd6 25. Rxb7 Rb6 26. Rxb6 axb6 27.
+Bd5 h5 28. Qb4 Qg5 29. Rd1 Rd8 30. Qc4 Be6 31. h4 Qf5 32. Qe4 Rxd5 33. Rxd5
+Qxd5 34. Qxd5 Bxd5 35. Bc7 b5 36. Kg2 Bxa2 0-1
+
+[Event "JSFL"]
+[Site "?"]
+[Date "2013.??.??"]
+[Round "?"]
+[White "Kim Yong Tae"]
+[Black "Ku Ja Yun"]
+[Result "1-0"]
+[ECO "D02"]
+[PlyCount "73"]
+[EventDate "2013.??.??"]
+
+1. Nf3 d5 2. g3 Nc6 3. d4 Bf5 4. c4 e6 5. cxd5 exd5 6. Bg2 Nf6 7. O-O Be7 8.
+Nc3 O-O 9. Bf4 Re8 10. Ne5 Bb4 11. Rc1 Bxc3 12. Nxc6 bxc6 13. Rxc3 Qd7 14. f3
+Rab8 15. g4 Bg6 16. Qd2 Re7 17. Rfc1 Re6 18. b3 Rbe8 19. e3 R8e7 20. g5 Ne8 21.
+Bh3 Bh5 22. Kf2 Bg6 23. Rc5 Nd6 24. Rxc6 Nc4 25. bxc4 Qxc6 26. cxd5 Qxd5 27.
+Bxe6 Qxe6 28. Bxc7 Qh3 29. Bg3 Qf5 30. Rc5 Qe6 31. d5 Qd7 32. d6 Re8 33. Rc7
+Qe6 34. d7 Rd8 35. Rc8 Qe7 36. Rxd8+ Qxd8 37. Bc7 1-0
+
+[Event "Incheon"]
+[Site "?"]
+[Date "2013.??.??"]
+[Round "?"]
+[White "Cho Seong Ho"]
+[Black "Ku Ja Yun"]
+[Result "1-0"]
+[ECO "D30"]
+[PlyCount "47"]
+[EventDate "2013.??.??"]
+
+1. d4 d5 2. c4 e6 3. Nf3 c6 4. Qc2 Nf6 5. g3 Nbd7 6. Bg2 dxc4 7. Qxc4 Qc7 8.
+O-O b5 9. Qc2 Bb7 10. a4 a6 11. axb5 axb5 12. Rxa8+ Bxa8 13. Nc3 Qb6 14. Bg5 c5
+15. Ra1 Bb7 16. Qb3 b4 17. Na4 Qb5 18. Nc3 Bd5 19. Nxd5 exd5 20. dxc5 Qxc5 21.
+Rc1 Qb6 22. Rc8+ Ke7 23. Qxd5 h6 24. Nd4 1-0
+
+[Event "Incheon"]
+[Site "?"]
+[Date "2013.??.??"]
+[Round "?"]
+[White "Ku Ja Yun"]
+[Black "Lee Jae Yeul"]
+[Result "1-0"]
+[ECO "C26"]
+[PlyCount "69"]
+[EventDate "2013.??.??"]
+
+1. e4 e5 2. Bc4 Nf6 3. Nc3 Bc5 4. d3 h6 5. f4 d6 6. Nf3 c6 7. Bb3 Ng4 8. Qe2
+Bf2+ 9. Kf1 exf4 10. h3 Ne3+ 11. Kxf2 d5 12. Bxe3 fxe3+ 13. Qxe3 O-O 14. exd5
+Re8 15. Qf4 g5 16. Qd2 cxd5 17. Nxd5 Be6 18. Rae1 Nc6 19. Qc3 Bxd5 20. Rxe8+
+Qxe8 21. Bxd5 Ne7 22. Re1 Qd8 23. Bc4 Nf5 24. Qb3 Qc7 25. Ne5 Qc5+ 26. d4 Qxd4+
+27. Kf1 Rf8 28. Qc3 Qb6 29. Nd7 Qc6 30. Nxf8 Nh4 31. Bxf7+ Kxf7 32. Qxc6 bxc6
+33. Nd7 Nf5 34. Ne5+ Ke6 35. Nxc6+ 1-0
+
+[Event "Incheon"]
+[Site "?"]
+[Date "2013.??.??"]
+[Round "?"]
+[White "Lee Jin Seo"]
+[Black "Ku Ja Yun"]
+[Result "0-1"]
+[ECO "C50"]
+[PlyCount "112"]
+[EventDate "2013.??.??"]
+
+1. e4 e5 2. Nf3 Nf6 3. Nc3 Nc6 4. Bc4 Bc5 5. d3 d6 6. h3 h6 7. Nd5 O-O 8. Be3
+Bb6 9. a3 Be6 10. Nxb6 axb6 11. h4 Bxc4 12. dxc4 Nxe4 13. c3 Ne7 14. Qd3 Nf6
+15. Qe2 Nf5 16. Ng5 Nxe3 17. fxe3 Nh7 18. Nxh7 Kxh7 19. e4 Qf6 20. Qg4 Qe6 21.
+Qxe6 fxe6 22. Ke2 Kg6 23. Rhf1 Rf4 24. Rxf4 exf4 25. Rd1 Rf8 26. Kf3 e5 27. b4
+Kh5 28. c5 bxc5 29. bxc5 Rf6 30. c6 b6 31. Rh1 Rg6 32. c4 Rg3+ 33. Kf2 Rg4 34.
+Ra1 Rxh4 35. a4 Rg4 36. a5 bxa5 37. Rxa5 Rg3 38. Ra7 Rc3 39. Rxc7 Rxc4 40. Rc8
+g5 41. c7 Kg4 42. Rd8 Rxc7 43. Rxd6 Rc2+ 44. Kf1 h5 45. Rd5 Rc3 46. Rxe5 Re3
+47. Kg1 Kh4 48. Kf2 Kg4 49. Kg1 h4 50. Kf2 h3 51. gxh3+ Rxh3 52. Re8 Rh2+ 53.
+Kg1 Re2 54. Kf1 f3 55. e5 Kg3 56. e6 Rh2 0-1
+
+[Event "Incheon"]
+[Site "?"]
+[Date "2013.??.??"]
+[Round "?"]
+[White "Ku Ja Yun"]
+[Black "Park Sang Min"]
+[Result "1/2-1/2"]
+[ECO "B23"]
+[PlyCount "97"]
+[EventDate "2013.??.??"]
+
+1. e4 c5 2. Nc3 Nc6 3. f4 g6 4. Nf3 Bg7 5. Bc4 e6 6. d3 Nge7 7. O-O O-O 8. Qe1
+d6 9. Ng5 Na5 10. Bb3 Nxb3 11. axb3 d5 12. Qh4 h6 13. Nf3 Nc6 14. Qh3 f5 15. e5
+Nb4 16. Rf2 d4 17. Nb5 Nd5 18. Nd6 Qc7 19. Nd2 Ne3 20. N2c4 Nxc4 21. bxc4 Rd8
+22. Bd2 Bf8 23. Qg3 Bxd6 24. Qxg6+ Qg7 25. Qxg7+ Kxg7 26. Ba5 Rd7 27. exd6 Rxd6
+28. Bc7 Rc6 29. Be5+ Kf7 30. Rf3 Bd7 31. Rh3 Kg6 32. Rg3+ Kh5 33. Rf1 Rcc8 34.
+Rg7 Bc6 35. h3 Rg8 36. g4+ fxg4 37. hxg4+ Kh4 38. Bf6+ Kg3 39. g5 Rxg7 40. Bxg7
+h5 41. g6 Rg8 42. Be5 Kg4 43. g7 h4 44. Rf2 h3 45. Rh2 Bg2 46. Kf2 a6 47. b3
+Kf5 48. Kg3 Kg6 49. Kg4 1/2-1/2
+
+[Event "Incheon"]
+[Site "?"]
+[Date "2013.??.??"]
+[Round "?"]
+[White "Yang Hyun Seung"]
+[Black "Ku Ja Yun"]
+[Result "1-0"]
+[ECO "D30"]
+[PlyCount "77"]
+[EventDate "2013.??.??"]
+
+1. d4 d5 2. c4 e6 3. Nf3 c6 4. g3 dxc4 5. Bg2 Bb4+ 6. Nbd2 c3 7. bxc3 Bxc3 8.
+Rb1 Nf6 9. O-O O-O 10. Bb2 Bb4 11. Qc2 b5 12. Bc3 Be7 13. Ne5 Bb7 14. Rxb5 Ba6
+15. Rb3 Bxe2 16. Rc1 Bb5 17. Rxb5 cxb5 18. Bxa8 Nbd7 19. Bg2 Nxe5 20. dxe5 Ng4
+21. Qe4 Nh6 22. Qd4 Qc7 23. Nb3 Rd8 24. Qe4 Ba3 25. Bb2 Qe7 26. Bxa3 Qxa3 27.
+Qc2 g6 28. Re1 Qb4 29. Re4 Qe7 30. Rd4 Rf8 31. Qc5 Qxc5 32. Nxc5 Nf5 33. Rd7
+Rc8 34. Nb3 a5 35. Be4 a4 36. Nd4 Rc1+ 37. Kg2 Rd1 38. Rd8+ Kg7 39. Nxf5+ 1-0
+
+[Event "Incheon"]
+[Site "?"]
+[Date "2013.??.??"]
+[Round "?"]
+[White "Ku Ja Yun"]
+[Black "Sin Ji Hyun"]
+[Result "0-1"]
+[ECO "C30"]
+[PlyCount "80"]
+[EventDate "2013.??.??"]
+
+1. e4 e5 2. Bc4 Nf6 3. Nc3 Bc5 4. d3 Nc6 5. f4 d6 6. Nf3 O-O 7. f5 h6 8. h3 Bb4
+9. a3 Bxc3+ 10. bxc3 d5 11. exd5 Nxd5 12. Bxd5 Qxd5 13. c4 Qc5 14. g4 Nd4 15.
+Bd2 Qc6 16. Rf1 Nxf3+ 17. Qxf3 Qxf3 18. Rxf3 b6 19. Re3 f6 20. Rb1 Bb7 21. c5
+Rac8 22. Bb4 Rfe8 23. cxb6 cxb6 24. c4 e4 25. Kd2 exd3 26. Rxe8+ Rxe8 27. Kxd3
+Be4+ 28. Ke3 Bxb1+ 29. Kf3 Kf7 30. Kg3 Re3+ 31. Kh2 g6 32. fxg6+ Kxg6 33. Kg2
+f5 34. c5 bxc5 35. Bxc5 Be4+ 36. Kh2 Re2+ 37. Kg3 fxg4 38. hxg4 a6 39. Kf4 Bc6
+40. Kg3 Kg5 0-1
+
+[Event "Korea Junior"]
+[Site "?"]
+[Date "2013.??.??"]
+[Round "?"]
+[White "Lee Jun Hyeok"]
+[Black "Ku Ja Yun"]
+[Result "1-0"]
+[ECO "D35"]
+[PlyCount "71"]
+[EventDate "2013.??.??"]
+
+1. d4 d5 2. c4 e6 3. Nc3 c6 4. cxd5 exd5 5. Nf3 Bd6 6. Bg5 Nf6 7. Qc2 O-O 8. e3
+h6 9. Bh4 Bg4 10. Ne5 Be6 11. Bd3 Nbd7 12. f4 Be7 13. f5 Nxe5 14. dxe5 Ng4 15.
+Bxe7 Qxe7 16. fxe6 Nxe3 17. Qd2 d4 18. Nd1 Qg5 19. Nxe3 dxe3 20. Qc3 fxe6 21.
+O-O-O e2+ 22. Rd2 Qxg2 23. Re1 Qxh2 24. Bxe2 Rf2 25. Bc4 Rxd2 26. Bxe6+ Kf8 27.
+Qxd2 Qxd2+ 28. Kxd2 Ke7 29. Bb3 h5 30. Rf1 Rf8 31. Rg1 Rf2+ 32. Ke3 Rxb2 33.
+Rxg7+ Ke8 34. Rxb7 h4 35. Bf7+ Kf8 36. Rxb2 1-0
+
+[Event "Korea Junior"]
+[Site "?"]
+[Date "2013.??.??"]
+[Round "?"]
+[White "Song Ho Seong"]
+[Black "Ku Ja Yun"]
+[Result "1-0"]
+[ECO "C24"]
+[PlyCount "91"]
+[EventDate "2013.??.??"]
+
+1. e4 e5 2. Bc4 Nf6 3. d3 c6 4. Nf3 d5 5. Bb3 Bg4 6. Qe2 Nbd7 7. Bg5 h6 8. Bh4
+Be7 9. Bxf6 Nxf6 10. exd5 Bxf3 11. gxf3 cxd5 12. Ba4+ Nd7 13. Bxd7+ Qxd7 14.
+Qxe5 O-O 15. Rg1 Bb4+ 16. Kd1 g6 17. Qf4 Kh7 18. Qxb4 Rfe8 19. Kd2 b6 20. Nc3
+Qf5 21. Qg4 Qe5 22. Rae1 Qxh2 23. Rxe8 Rxe8 24. Rg2 Qh1 25. Rg1 Qh2 26. Qg3 Qh5
+27. Qf4 Kg7 28. Qd4+ Kg8 29. Nxd5 Qh2 30. Re1 Rxe1 31. Kxe1 Qg1+ 32. Kd2 Qg5+
+33. f4 Qh4 34. Qe3 Qd8 35. Nc3 Qd7 36. d4 Qd6 37. d5 h5 38. Qe5 Qc5 39. Ne4
+Qb4+ 40. Kd3 Qb5+ 41. c4 Qa4 42. d6 Qd1+ 43. Kc3 Qe1+ 44. Kd3 Qd1+ 45. Nd2 Qa4
+46. Qe7 1-0
+
+[Event "Korea Junior"]
+[Site "?"]
+[Date "2013.??.??"]
+[Round "?"]
+[White "Ku Ja Yun"]
+[Black "Park San Gyun"]
+[Result "0-1"]
+[ECO "B23"]
+[PlyCount "88"]
+[EventDate "2013.??.??"]
+
+1. e4 c5 2. Nc3 Nc6 3. f4 Nf6 4. Nf3 g6 5. Bb5 Nd4 6. d3 a6 7. Bc4 b5 8. Bb3
+Nxb3 9. axb3 d5 10. O-O d4 11. Nxb5 Bg4 12. Na3 Bg7 13. h3 Bh5 14. g4 Nxg4 15.
+hxg4 Bxg4 16. Qe2 e5 17. Qg2 Qd7 18. Nc4 Bh3 19. Qh2 Qg4+ 20. Kf2 Bxf1 21. Kxf1
+Qxf3+ 22. Qf2 Qd1+ 23. Kg2 Qg4+ 24. Qg3 Qe2+ 25. Qf2 Qh5 26. Bd2 exf4 27. Bxf4
+O-O 28. Rh1 Qg4+ 29. Bg3 f5 30. Rh4 Qg5 31. e5 Rae8 32. Qf4 Qxf4 33. Bxf4 h6
+34. Bxh6 Bxh6 35. Rxh6 Kg7 36. Rh1 f4 37. Kf3 g5 38. Rg1 Kg6 39. Rg2 Rh8 40.
+Ke4 Re6 41. Nd6 Rh4 42. Kd5 Re7 43. Kxc5 Rxe5+ 44. Kxd4 f3+ 0-1
+
+[Event "Korea Junior"]
+[Site "?"]
+[Date "2013.??.??"]
+[Round "?"]
+[White "Choi Yoon Young"]
+[Black "Ku Ja Yun"]
+[Result "0-1"]
+[ECO "C55"]
+[PlyCount "110"]
+[EventDate "2013.??.??"]
+
+1. e4 e5 2. Bc4 Nf6 3. Nc3 Nc6 4. Nf3 Nxe4 5. Qe2 Nxc3 6. dxc3 d6 7. h3 Be7 8.
+Bd2 O-O 9. O-O-O Na5 10. Bd3 c5 11. Qe4 f5 12. Qd5+ Kh8 13. Nh2 Nc6 14. g4 e4
+15. Be2 Rf6 16. Bg5 Be6 17. Qd2 Rf7 18. Bxe7 Qxe7 19. b3 Raf8 20. Rhf1 Qh4 21.
+Qxd6 Qxh3 22. g5 Bc8 23. Rh1 Qh4 24. Qxc5 Qxg5+ 25. Qe3 Qxe3+ 26. fxe3 f4 27.
+exf4 Rxf4 28. Rdf1 Rxf1+ 29. Rxf1 Rxf1+ 30. Nxf1 g6 31. Kd2 Kg7 32. Ke3 Bf5 33.
+Ng3 Kf6 34. Nxe4+ Bxe4 35. Kxe4 h5 36. Kf4 g5+ 37. Kg3 h4+ 38. Kh3 Kf5 39. Bg4+
+Kf4 40. Bd1 Ne5 41. Be2 Nf3 42. a4 Ng1+ 43. Kg2 Nxe2 44. c4 g4 45. Kf2 h3 46.
+c5 g3+ 47. Kxe2 h2 48. Kd3 h1=Q 49. Kc4 g2 50. b4 g1=Q 51. Kb5 Qc6+ 52. Kc4
+Qf1+ 53. Kb3 Qb1+ 54. Ka3 Qf3+ 55. c3 Qxc3# 0-1
+
+[Event "Korea Junior"]
+[Site "?"]
+[Date "2013.??.??"]
+[Round "?"]
+[White "Ku Ja Yun"]
+[Black "Park Jong Yun"]
+[Result "0-1"]
+[ECO "C30"]
+[PlyCount "48"]
+[EventDate "2013.??.??"]
+
+1. e4 e5 2. Bc4 Nf6 3. Nc3 Nc6 4. d3 Bc5 5. f4 d6 6. Nf3 Bg4 7. Na4 Bb6 8. Nxb6
+axb6 9. h3 Bh5 10. g4 Nxg4 11. hxg4 Bxg4 12. Qe2 Nd4 13. Qf2 Bxf3 14. Rg1 Bh5
+15. Rxg7 Qf6 16. Rg3 O-O-O 17. f5 Rhg8 18. Rxg8 Rxg8 19. c3 Nc2+ 20. Kf1 Nxa1
+21. Be3 c5 22. Bb5 Qg7 23. Ba4 Qg4 24. f6 b5 0-1
+
+[Event "Korea Junior"]
+[Site "?"]
+[Date "2013.??.??"]
+[Round "?"]
+[White "Ku Ja Yun"]
+[Black "Lee Jee Ho"]
+[Result "1-0"]
+[ECO "B02"]
+[PlyCount "38"]
+[EventDate "2013.??.??"]
+
+1. e4 Nf6 2. e5 Nd5 3. c4 Nb6 4. c5 Nd5 5. d4 d6 6. Bc4 Nb4 7. Qb3 a5 8. Bxf7+
+Kd7 9. e6+ Kc6 10. Nf3 dxc5 11. O-O cxd4 12. Qc4+ Kb6 13. Nxd4 c5 14. Qb5+ Ka7
+15. Qxc5+ Ka6 16. Qb5+ Ka7 17. Be3 b6 18. Nc6+ Kb7 19. Nxd8+ Ka7 1-0
+
+[Event "Korea Junior"]
+[Site "?"]
+[Date "2013.??.??"]
+[Round "?"]
+[White "Ku Ja Yun"]
+[Black "Shin Ji Heon"]
+[Result "0-1"]
+[ECO "C26"]
+[PlyCount "76"]
+[EventDate "2013.??.??"]
+
+1. e4 e5 2. Bc4 Nf6 3. Nc3 Bc5 4. d3 d6 5. f4 Ng4 6. Nf3 Nf2 7. Qe2 Nxh1 8. Ng5
+Be6 9. Bxe6 fxe6 10. fxe5 dxe5 11. Qg4 Qf6 12. Qxe6+ Qxe6 13. Nxe6 Na6 14. Nd5
+Bb6 15. c4 c6 16. Nxb6 axb6 17. Nxg7+ Kd7 18. Nf5 Nb4 19. Ke2 Nxa2 20. Bd2 Nc3+
+21. Bxc3 Rxa1 22. b4 Ra2+ 23. Kf1 Ra3 24. Bxe5 Rxd3 25. Bxh8 c5 26. b5 Ke6 27.
+Ng7+ Ke5 28. Nf5+ Kxe4 29. Ke2 Rd8 30. Bf6 Ra8 31. Nd6+ Kf4 32. g3+ Kg4 33.
+Nxb7 Ra2+ 34. Kf1 Rxh2 35. Kg1 Rh5 36. Bd8 Nxg3 37. Bxb6 Kf3 38. Bxc5 Rh1# 0-1
+
+[Event "JSFL"]
+[Site "?"]
+[Date "2013.??.??"]
+[Round "?"]
+[White "Bae Jung Gi"]
+[Black "Ku Ja Yun"]
+[Result "0-1"]
+[ECO "C50"]
+[PlyCount "96"]
+[EventDate "2013.??.??"]
+
+1. e4 e5 2. Nf3 Nf6 3. Nc3 Nc6 4. Bc4 Bc5 5. O-O O-O 6. d3 d6 7. Ne2 h6 8. c3
+Bg4 9. Ng3 Re8 10. h3 Bd7 11. Be3 Bb6 12. Bb3 Ne7 13. d4 exd4 14. cxd4 Ng6 15.
+Bc2 c6 16. Re1 Qc7 17. Rc1 Rac8 18. Bd3 Ba5 19. Re2 Be6 20. d5 Bd7 21. dxc6
+Bxc6 22. Bd4 Qe7 23. Nf5 Qd8 24. Qc2 Nf4 25. Re3 Nxd3 26. Qxd3 Bxe4 27. Rxc8
+Qxc8 28. Rxe4 Rxe4 29. Nxh6+ gxh6 30. Bxf6 Qc1+ 31. Kh2 Qf4+ 32. g3 Qf5 33. Bd4
+Qd5 34. Qc2 Rxd4 35. Nxd4 Qxd4 36. Qc8+ Kg7 37. Qf5 Bb6 38. Kg2 d5 39. b3 Qe4+
+40. Qf3 Qxf3+ 41. Kxf3 Kf6 42. Ke2 Ke5 43. f3 Kd4 44. h4 Bc7 45. g4 Bf4 46. b4
+Kc3 47. b5 Kc2 48. a4 d4 0-1
+
+[Event "JSFL"]
+[Site "?"]
+[Date "2013.??.??"]
+[Round "?"]
+[White "Ku Ja Yun"]
+[Black "Song Ho Seong"]
+[Result "1-0"]
+[ECO "C30"]
+[PlyCount "101"]
+[EventDate "2013.??.??"]
+
+1. e4 e5 2. Bc4 Nf6 3. Nc3 Nc6 4. d3 Bc5 5. f4 d6 6. Nf3 Bg4 7. Na4 O-O 8. Nxc5
+dxc5 9. c3 Qd6 10. f5 a6 11. Bb3 Rad8 12. h3 Bxf3 13. Qxf3 Qxd3 14. Qxd3 Rxd3
+15. Bc2 Rd7 16. Be3 b6 17. Ba4 Rd6 18. c4 Nxe4 19. Rd1 Rxd1+ 20. Kxd1 Nd4 21.
+Bxd4 cxd4 22. Re1 Nc5 23. Bc6 f6 24. Kd2 h6 25. b4 Rb8 26. bxc5 bxc5 27. Kc2 a5
+28. Rb1 Rb6 29. Rxb6 cxb6 30. a4 Kh7 31. Be4 h5 32. h4 Kg8 33. Kd3 Kf7 34. g3
+Ke7 35. Bf3 g6 36. fxg6 f5 37. Bxh5 Kf6 38. g4 e4+ 39. Ke2 f4 40. g5+ Kg7 41.
+Ke1 f3 42. Kf2 d3 43. Bxf3 exf3 44. Kxf3 Kxg6 45. Ke3 d2 46. Kxd2 Kf5 47. Ke3
+Ke5 48. g6 Kf6 49. h5 Kg7 50. Ke4 Kf6 51. Kd5 1-0
+
+[Event "Korean League"]
+[Site "?"]
+[Date "2013.??.??"]
+[Round "?"]
+[White "Ku Ja Yun"]
+[Black "Uttam Ray"]
+[Result "1/2-1/2"]
+[ECO "B23"]
+[PlyCount "83"]
+[EventDate "2013.??.??"]
+
+1. e4 c5 2. Nc3 e6 3. f4 d5 4. exd5 exd5 5. Bb5+ Nc6 6. Nf3 Nf6 7. Ne5 Bd7 8.
+Nxd7 Qxd7 9. Be2 Bd6 10. d3 O-O 11. Bd2 Rae8 12. O-O Nd4 13. Bf3 Bc7 14. Ne2
+Nf5 15. Nc3 Ne3 16. Bxe3 Rxe3 17. g3 Rfe8 18. Qd2 Ba5 19. Qf2 Bxc3 20. bxc3 d4
+21. c4 Ng4 22. Qg2 R3e7 23. Bxg4 Qxg4 24. Rab1 b6 25. Qf3 Qd7 26. Qf2 Re2 27.
+Qf3 Rxc2 28. Rf2 Rxf2 29. Kxf2 Qe7 30. Rf1 Qe3+ 31. Qxe3 Rxe3 32. Re1 Rxe1 33.
+Kxe1 Kf8 34. Ke2 f5 35. h3 Ke7 36. Kd2 a6 37. a4 Kd6 38. Kc2 Kc6 39. Kb3 h6 40.
+h4 h5 41. Kb2 b5 42. a5 1/2-1/2
+
+[Event "Korean League"]
+[Site "?"]
+[Date "2013.??.??"]
+[Round "?"]
+[White "Wang Cheng Jia"]
+[Black "Ku Ja Yun"]
+[Result "1-0"]
+[ECO "C49"]
+[PlyCount "53"]
+[EventDate "2013.??.??"]
+
+1. e4 e5 2. Nf3 Nf6 3. Nc3 Nc6 4. Bb5 Bb4 5. d3 d6 6. a3 Ba5 7. b4 Bb6 8. Bg5
+h6 9. Bd2 a6 10. Ba4 Bg4 11. h3 Bd7 12. g4 Nd4 13. g5 Bxa4 14. Nxa4 hxg5 15.
+Bxg5 Qd7 16. Nxb6 cxb6 17. Nxd4 exd4 18. Qf3 Qe6 19. Kd2 Kd7 20. e5 Qxe5 21.
+Qxb7+ Ke6 22. Rae1 Kf5 23. Rxe5+ dxe5 24. Bxf6 gxf6 25. Qd7+ Kg6 26. Qg4+ Kh7
+27. Rg1 1-0
+

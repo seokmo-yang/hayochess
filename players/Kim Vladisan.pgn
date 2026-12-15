@@ -1,0 +1,108 @@
+[Event "Korean League"]
+[Site "?"]
+[Date "2023.??.??"]
+[Round "?"]
+[White "Kim Joo Yeon"]
+[Black "Kim Vladisan"]
+[Result "1-0"]
+[ECO "B10"]
+[PlyCount "57"]
+[EventDate "2023.??.??"]
+
+1. e4 c6 2. Nf3 d5 3. Nc3 e6 4. d4 dxe4 5. Nxe4 Qd5 6. Bd3 b5 7. Qe2 Nf6 8.
+Nxf6+ gxf6 9. c4 bxc4 10. Bxc4 Bb4+ 11. Bd2 Bxd2+ 12. Nxd2 Qxg2 13. O-O-O Qg5
+14. Kb1 f5 15. d5 Bd7 16. dxe6 fxe6 17. Bxe6 Bxe6 18. Qxe6+ Qe7 19. Qxf5 Qf7
+20. Qe5+ Qe7 21. Qxh8+ Qf8 22. Rhe1+ Kf7 23. Nc4 Qxh8 24. Nd6+ Kf6 25. Rd3 Kg6
+26. Rg3+ Kf6 27. Rf3+ Kg6 28. Rg1+ Kh5 29. Rh3# 1-0
+
+[Event "Korean League"]
+[Site "?"]
+[Date "2023.??.??"]
+[Round "?"]
+[White "Kim Vladisan"]
+[Black "Byun Jun Seok"]
+[Result "1-0"]
+[ECO "C90"]
+[PlyCount "84"]
+[EventDate "2023.??.??"]
+
+1. e4 e5 2. Nf3 Nc6 3. Bb5 a6 4. Ba4 Nf6 5. O-O Be7 6. Re1 b5 7. Bb3 d6 8. a4
+Bb7 9. c3 Na5 10. Bc2 c5 11. d4 Qc7 12. Nbd2 O-O 13. Nf1 Rfe8 14. Ng3 Nc6 15.
+d5 Na5 16. Be3 g6 17. Bh6 Bf8 18. Bxf8 Rxf8 19. Qd2 Rfc8 20. Qe3 Qd8 21. h3 b4
+22. Qg5 b3 23. Bd3 c4 24. Bf1 Nd7 25. Qh6 Qf8 26. Qe3 Nc5 27. Nd2 Qe8 28. Nxc4
+Nxc4 29. Bxc4 Nxa4 30. Bxb3 Nc5 31. Bc2 Qb5 32. b4 Nd7 33. Ba4 Qc4 34. Bxd7 Rc7
+35. Bg4 Qxc3 36. Qh6 Qxb4 37. Nh5 gxh5 38. Bf5 f6 39. Re3 Rf8 40. Rg3+ Kf7 41.
+Rg7+ Ke8 42. Rxc7 Qb2 1-0
+
+[Event "Korean League"]
+[Site "https://lichess.org"]
+[Date "2023.??.??"]
+[Round "?"]
+[White "Chan Hyeon Wi"]
+[Black "Kim Vladisan"]
+[Result "0-1"]
+[ECO "B15"]
+[PlyCount "30"]
+[EventDate "10.??.??"]
+
+1. e4 c6 2. d4 d5 3. Nd2 dxe4 4. Nxe4 Nf6 5. Nxf6+ exf6 6. c3 Bd6 7. Bd3 O-O 8.
+Qc2 h5 9. Ne2 Re8 10. Be3 Na6 11. O-O-O b5 12. b4 Nc7 13. Qb2 Nd5 14. Bd2 a5
+15. a3 axb4 0-1
+
+[Event "Korean League"]
+[Site "https://lichess.org"]
+[Date "2023.??.??"]
+[Round "?"]
+[White "Kim Vladisan"]
+[Black "Choi Gyung Sook"]
+[Result "1-0"]
+[ECO "C01"]
+[PlyCount "96"]
+[EventDate "10.??.??"]
+
+1. e4 e6 2. d4 d5 3. exd5 exd5 4. c4 c6 5. Nc3 Nf6 6. Nf3 Bd6 7. Be2 dxc4 8.
+O-O b5 9. Bg5 h6 10. Bxf6 Qxf6 11. a4 b4 12. Ne4 Qd8 13. Bxc4 O-O 14. Ne5 Bxe5
+15. dxe5 Nd7 16. Qh5 Qe7 17. f4 Nc5 18. Nf6+ Kh8 19. Ng4 Bxg4 20. Qxg4 Ne4 21.
+Qe2 f5 22. exf6 Qc5+ 23. Kh1 Nxf6 24. Rac1 Rae8 25. Be6 Qd6 26. f5 Nd5 27. Qd2
+Rd8 28. Rf3 Nc7 29. Qxd6 Rxd6 30. Re3 Re8 31. Rce1 Nxe6 32. fxe6 Kg8 33. e7 Rd7
+34. g4 g6 35. h4 Rd4 36. Re4 Rxe4 37. Rxe4 Kf7 38. Rxb4 Rxe7 39. Kg2 a5 40. Rb6
+Re4 41. b3 Rxg4+ 42. Kh3 Rb4 43. Rxb4 axb4 44. a5 Ke7 45. a6 Kd7 46. a7 Kc7 47.
+a8=Q c5 48. Qd5 Kb6 1-0
+
+[Event "Korean League"]
+[Site "?"]
+[Date "2023.??.??"]
+[Round "?"]
+[White "Kim Vladisan"]
+[Black "Oh Se Jun"]
+[Result "0-1"]
+[ECO "D31"]
+[PlyCount "51"]
+[EventDate "2023.??.??"]
+
+1. d4 d5 2. c4 c6 3. Nc3 e6 4. Nf3 dxc4 5. e4 b5 6. Be2 Nf6 7. Bg5 Be7 8. O-O
+O-O 9. e5 Nd5 10. Bxe7 Qxe7 11. a4 Nxc3 12. bxc3 Bb7 13. axb5 cxb5 14. Qc2 Nd7
+15. Ra5 a6 16. Nd2 Bd5 17. f4 Nb6 18. Ra2 a5 19. Ne4 Bxe4 20. Qxe4 Nd5 21. Rc2
+a4 22. f5 Qg5 23. h4 Qe3+ 24. Qxe3 Nxe3 25. Rcc1 Nxf1 26. Kxf1 0-1
+
+[Event "Korean League"]
+[Site "?"]
+[Date "2023.??.??"]
+[Round "?"]
+[White "Kim Min Geon"]
+[Black "Kim Vladisan"]
+[Result "1/2-1/2"]
+[ECO "B22"]
+[PlyCount "104"]
+[EventDate "2023.??.??"]
+
+1. e4 c5 2. c3 e6 3. d4 d5 4. exd5 exd5 5. Bb5+ Nc6 6. Nf3 Nf6 7. O-O Be7 8.
+dxc5 Bxc5 9. Bg5 O-O 10. Bxf6 Qxf6 11. Qxd5 Bb6 12. Bxc6 bxc6 13. Qe5 Qxe5 14.
+Nxe5 Re8 15. Nc4 Re2 16. Nbd2 Ba6 17. Rae1 Bxf2+ 18. Rxf2 Rxe1+ 19. Rf1 Rxf1+
+20. Kxf1 Rd8 21. Kf2 Bxc4 22. Nxc4 f6 23. Ke2 Kf7 24. Na5 c5 25. Nb7 Rb8 26.
+Nd6+ Ke6 27. Nc4 a5 28. b3 a4 29. bxa4 Kd5 30. Kd3 Kc6 31. Na5+ Kc7 32. Nb3 Kb6
+33. Kc4 Ra8 34. a5+ Kc6 35. Nxc5 Rxa5 36. Nd3 Rg5 37. g3 h5 38. Nb4+ Kb6 39.
+Nd5+ Ka5 40. Kc5 Ka4 41. c4 Re5 42. Kd6 g5 43. Nxf6 Re2 44. Nxh5 Rd2+ 45. Kc5
+Rxa2 46. Nf6 Rxh2 47. Ne4 Rg2 48. Kd5 Kb4 49. c5 Rc2 50. c6 Kb5 51. Nxg5 Rxc6
+52. Ne6 Rc1 1/2-1/2
+

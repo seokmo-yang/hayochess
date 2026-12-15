@@ -1,0 +1,373 @@
+[Event "Pattaya"]
+[Site "?"]
+[Date "2015.??.??"]
+[Round "?"]
+[White "Kwun Min Hyeok"]
+[Black "Tan Soon Wei"]
+[Result "0-1"]
+[ECO "B23"]
+[PlyCount "80"]
+[EventDate "2015.??.??"]
+
+1. e4 c5 2. Nc3 d6 3. f4 g6 4. Nf3 Bg7 5. Bb5+ Bd7 6. Bxd7+ Qxd7 7. O-O Nc6 8.
+d3 e6 9. Qe1 Nge7 10. Ne2 O-O 11. Qh4 Nd4 12. Nexd4 cxd4 13. f5 exf5 14. Bh6 f6
+15. Kf2 fxe4 16. dxe4 d5 17. Bxg7 Kxg7 18. Nxd4 Nc6 19. Rad1 Rad8 20. Kg1 dxe4
+21. Qxe4 Nxd4 22. c3 Rfe8 23. Qxd4 Qxd4+ 24. Rxd4 Rxd4 25. cxd4 Re2 26. Rf2
+Re1+ 27. Rf1 Rxf1+ 28. Kxf1 Kf7 29. Ke2 Ke6 30. g4 f5 31. gxf5+ Kxf5 32. Ke3 b5
+33. b4 g5 34. h3 h5 35. Kf3 g4+ 36. hxg4+ hxg4+ 37. Ke3 g3 38. Kf3 g2 39. Kxg2
+Ke4 40. d5 Kxd5 0-1
+
+[Event "Pattaya"]
+[Site "?"]
+[Date "2015.??.??"]
+[Round "?"]
+[White "Sartay"]
+[Black "Kwun Min Hyeok"]
+[Result "0-1"]
+[ECO "B07"]
+[PlyCount "126"]
+[EventDate "2015.??.??"]
+
+1. e4 d6 2. d4 Nf6 3. Nc3 c6 4. Nf3 Qa5 5. Bd2 Bg4 6. h3 Bxf3 7. Qxf3 g6 8. Bc4
+b5 9. Nd5 Qd8 10. Nxf6+ exf6 11. Bb3 Bg7 12. O-O O-O 13. Rad1 Nd7 14. Rfe1 Qb6
+15. Bb4 c5 16. dxc5 Nxc5 17. Bd5 Rac8 18. a3 a5 19. Bc3 Na4 20. Bxf6 Rxc2 21.
+Bxg7 Kxg7 22. Bb3 Rxb2 23. Bxa4 bxa4 24. Qg3 Rd8 25. h4 Rb3 26. Re3 Rxe3 27.
+fxe3 Qc5 28. Rf1 Qxa3 29. Qg5 Rf8 30. h5 Qc3 31. h6+ Kg8 32. Rf5 f6 33. Qg3 a3
+34. Rf2 Qe1+ 35. Kh2 a2 36. Rxa2 Qxg3+ 37. Kxg3 Ra8 38. Kf2 Kf7 39. Ke2 Ke6 40.
+Kd3 d5 41. Rc2 dxe4+ 42. Kxe4 a4 43. Rc7 a3 44. Rc6+ Kf7 45. Rc7+ Kg8 46. Rc1
+Kf7 47. Rc7+ Kg8 48. Rc1 a2 49. Ra1 Kf7 50. Kd5 f5 51. Ke5 Ra5+ 52. Kf4 Kf6 53.
+g3 g5+ 54. Kf3 Ra4 55. Ke2 Kg6 56. Kd2 Kxh6 57. Kc2 Kh5 58. Kb3 Ra8 59. Rxa2
+Rxa2 60. Kxa2 Kg4 61. Kb3 Kxg3 62. Kc3 Kf3 63. Kd3 g4 0-1
+
+[Event "Pattaya"]
+[Site "?"]
+[Date "2015.??.??"]
+[Round "?"]
+[White "Kwun Min Hyeok"]
+[Black "Nattavutthisit"]
+[Result "0-1"]
+[ECO "B23"]
+[PlyCount "64"]
+[EventDate "2015.??.??"]
+
+1. e4 c5 2. Nc3 Nc6 3. f4 g6 4. Nf3 Bg7 5. Bb5 Nd4 6. O-O Nxb5 7. Nxb5 a6 8.
+Nc3 e6 9. d3 Ne7 10. Qe1 O-O 11. f5 exf5 12. Qh4 fxe4 13. dxe4 d5 14. Bh6 dxe4
+15. Ng5 Qd4+ 16. Kh1 Nf5 17. Rxf5 Bxf5 18. Bxg7 Qxg7 19. Nd5 Rfe8 20. Nxh7 Re6
+21. Ndf6+ Rxf6 22. Nxf6+ Kf8 23. Nxe4 Qxb2 24. Re1 Re8 25. Nd6 Rxe1+ 26. Qxe1
+Be6 27. h3 Qxc2 28. Nxb7 Bd5 29. Qg3 Qb1+ 30. Kh2 Qxb7 31. Qd6+ Kg7 32. Qxc5
+Bxg2 0-1
+
+[Event "Pattaya"]
+[Site "?"]
+[Date "2015.??.??"]
+[Round "?"]
+[White "Mukhanov"]
+[Black "Kwun Min Hyeok"]
+[Result "1/2-1/2"]
+[ECO "B07"]
+[PlyCount "107"]
+[EventDate "2015.??.??"]
+
+1. e4 d6 2. d4 Nf6 3. Nc3 c6 4. a4 g6 5. g3 Bg7 6. Bg2 O-O 7. Nge2 Nbd7 8. a5
+c5 9. O-O cxd4 10. Nxd4 Qc7 11. Nb3 Ne5 12. h3 Be6 13. Nd5 Nxd5 14. exd5 Bf5
+15. c3 Qc4 16. Nd2 Qb5 17. Re1 Rfe8 18. g4 Bd7 19. Nf3 Nxf3+ 20. Bxf3 Be5 21.
+Be3 Qc4 22. Be2 Qc7 23. Bd4 Bxd4 24. Qxd4 b6 25. h4 Rab8 26. h5 bxa5 27. h6 f6
+28. g5 Kf7 29. Bg4 Bxg4 30. Qxg4 Kf8 31. Qf3 Qd8 32. Re6 Kf7 33. Ra4 f5 34. Qe3
+Qb6 35. Rd4 Qxb2 36. Rxg6 Kxg6 37. Qe6+ Kxg5 38. Qe3+ Kf6 39. Rf4 Qb1+ 40. Kh2
+Rg8 41. Qe6+ Kg5 42. Rf3 Qe4 43. Rg3+ Kh4 44. Rh3+ Kg4 45. f3+ Qxf3 46. Rxf3
+Kxf3 47. Qxf5+ Ke3 48. Qxh7 Rh8 49. Qxe7+ Kd3 50. Qxd6 Kxc3 51. Kg3 a4 52. Qa3+
+Kd4 53. Qxa4+ Kxd5 54. Qxa7 1/2-1/2
+
+[Event "Pattaya"]
+[Site "?"]
+[Date "2015.??.??"]
+[Round "?"]
+[White "Hong Hyeon Ho"]
+[Black "Kwun Min Hyeok"]
+[Result "1/2-1/2"]
+[ECO "C24"]
+[PlyCount "83"]
+[EventDate "2015.??.??"]
+
+1. e4 e5 2. Bc4 Nf6 3. d3 h6 4. Nc3 Bb4 5. Nge2 d5 6. Bb5+ Bd7 7. O-O Bxb5 8.
+Nxb5 a6 9. Nbc3 d4 10. a3 Be7 11. Na2 a5 12. c4 O-O 13. f4 Bd6 14. Qe1 Nc6 15.
+f5 Be7 16. Qh4 Nd7 17. Qg3 Kh7 18. Bd2 Rb8 19. a4 Nc5 20. Nac1 Na6 21. Na2 Bh4
+22. Qg4 Be7 23. Qg3 Bh4 24. Qg4 Qe7 25. f6 Bxf6 26. Qf5+ Kh8 27. Bxh6 gxh6 28.
+Qxf6+ Qxf6 29. Rxf6 Kg7 30. Rff1 Nc5 31. Nac1 Nb4 32. Rf3 f6 33. h3 Nc2 34. Ra2
+Ne3 35. Ng3 Kg6 36. Nf5 Nxf5 37. Rxf5 Rg8 38. b3 Kf7 39. Raf2 Nd7 40. Ne2 Rg5
+41. R5f3 Rbg8 42. Kh2 1/2-1/2
+
+[Event "Seoul"]
+[Site "?"]
+[Date "2015.??.??"]
+[Round "?"]
+[White "Kwun Min Hyeok"]
+[Black "Park Jun Ho"]
+[Result "1-0"]
+[ECO "C64"]
+[PlyCount "65"]
+[EventDate "2015.??.??"]
+
+1. e4 e5 2. Nf3 Nc6 3. Bb5 Bc5 4. c3 Bb6 5. O-O Nf6 6. Bxc6 bxc6 7. Nxe5 d6 8.
+Nxc6 Qd7 9. Nd4 O-O 10. d3 c5 11. Nf5 Ba6 12. Bg5 Bd8 13. Qf3 Bb7 14. Qg3 Nh5
+15. Qg4 Nf6 16. Bxf6 Bxf6 17. Nh6+ Kh8 18. Qxd7 Rab8 19. Nxf7+ Kg8 20. Qxd6
+Kxf7 21. e5 Rbd8 22. Qc7+ Be7 23. Qxb7 Rb8 24. Qd5+ Kg6 25. Qe6+ Bf6 26. f4
+Rbe8 27. f5+ Kg5 28. h4+ Kxh4 29. Qc4+ Kg5 30. Qf4+ Kh5 31. g4+ Kh4 32. Kg2 Bg5
+33. Rh1# 1-0
+
+[Event "Seoul"]
+[Site "?"]
+[Date "2015.??.??"]
+[Round "?"]
+[White "Kim Tae Hyung"]
+[Black "Kwun Min Hyeok"]
+[Result "1-0"]
+[ECO "B07"]
+[PlyCount "57"]
+[EventDate "2015.??.??"]
+
+1. e4 d6 2. Nf3 Nf6 3. Nc3 g6 4. Bc4 Bg7 5. d3 O-O 6. Be3 a6 7. e5 Ng4 8. exd6
+cxd6 9. Bg5 Qb6 10. d4 Qxb2 11. Nd5 Nc6 12. Rb1 Qa3 13. Bd2 Nxd4 14. Bb4 Nxf3+
+15. gxf3 Qa4 16. fxg4 Qe8 17. Nc7 Qc6 18. Nxa8 Qxh1+ 19. Kd2 Qxd1+ 20. Rxd1
+Bxg4 21. Re1 Rxa8 22. Rxe7 d5 23. Bb3 b5 24. Rxf7 Bh6+ 25. Kd3 Rd8 26. Rf6 Bf5+
+27. Ke2 Re8+ 28. Kd1 Re5 29. Bc3 1-0
+
+[Event "Seoul"]
+[Site "?"]
+[Date "2015.??.??"]
+[Round "?"]
+[White "Kwun Min Hyeok"]
+[Black "Oh Ji Seok"]
+[Result "1-0"]
+[ECO "C70"]
+[PlyCount "49"]
+[EventDate "2015.??.??"]
+
+1. e4 e5 2. Nf3 Nc6 3. Bb5 a6 4. Ba4 Bc5 5. c3 b5 6. Bc2 d6 7. h3 h6 8. d4 exd4
+9. cxd4 Bb6 10. O-O Nge7 11. Nc3 O-O 12. Ne2 d5 13. e5 Bf5 14. a3 Be4 15. Be3
+Bxf3 16. gxf3 Qd7 17. Kh2 Nf5 18. Qd3 Nce7 19. Rg1 g6 20. Ng3 Qe6 21. Nxf5 Nxf5
+22. Qxf5 Qxf5 23. Bxf5 g5 24. Bxg5 Kh8 25. Bf6# 1-0
+
+[Event "Seoul"]
+[Site "?"]
+[Date "2015.??.??"]
+[Round "?"]
+[White "Kim Jun Ho"]
+[Black "Kwun Min Hyeok"]
+[Result "1-0"]
+[ECO "A06"]
+[PlyCount "77"]
+[EventDate "2015.??.??"]
+
+1. b3 d5 2. Bb2 Nf6 3. e3 e6 4. c4 c5 5. Nf3 Bd6 6. Qc2 Nc6 7. a3 a6 8. cxd5
+exd5 9. d4 Qb6 10. dxc5 Bxc5 11. Nbd2 h6 12. Bd3 Be6 13. O-O Rc8 14. Rac1 Ne7
+15. Qb1 a5 16. Nd4 Bd7 17. Rc2 Nc6 18. Nxc6 Rxc6 19. a4 O-O 20. Bb5 Rd6 21.
+Bxd7 Rxd7 22. Rfc1 Bb4 23. Bd4 Qd6 24. Nf3 Ne4 25. Rd1 Qe6 26. Ne5 Re7 27. f3
+Nf6 28. Nd3 Bd6 29. Nc5 Qc8 30. Bxf6 gxf6 31. Ne4 Qe6 32. Rxd5 Bb4 33. Qb2 Kg7
+34. Qd4 Kg6 35. h4 f5 36. h5+ Kxh5 37. Rxf5+ Qxf5 38. g4+ Kh4 39. Rh2# 1-0
+
+[Event "Seoul"]
+[Site "?"]
+[Date "2015.??.??"]
+[Round "?"]
+[White "Kwun Min Hyeok"]
+[Black "Ha Jae Bin"]
+[Result "1-0"]
+[ECO "C95"]
+[PlyCount "149"]
+[EventDate "2015.??.??"]
+
+1. e4 e5 2. Nf3 Nc6 3. Bb5 a6 4. Ba4 Be7 5. O-O Nf6 6. Re1 b5 7. Bb3 d6 8. h3
+O-O 9. c3 Nb8 10. d4 Nbd7 11. Nbd2 Bb7 12. Bc2 c5 13. Nf1 Qc7 14. dxe5 dxe5 15.
+Ng3 g6 16. Qd2 Rfe8 17. Qh6 Bf8 18. Qh4 Bg7 19. Bh6 Rad8 20. Bxg7 Kxg7 21. Qg5
+Kh8 22. Rad1 Qb6 23. Re2 Qe6 24. b3 Nb6 25. Rxd8 Rxd8 26. Nxe5 Re8 27. Nf3 c4
+28. Nd4 Qe5 29. Qxe5 Rxe5 30. f4 Re8 31. bxc4 Nxc4 32. a4 bxa4 33. Bxa4 Rc8 34.
+Bb3 a5 35. Nb5 Ba6 36. Bxc4 Rxc4 37. Rb2 Bxb5 38. Rxb5 Rxc3 39. Kf2 a4 40. Ra5
+Ra3 41. e5 Nd7 42. Ne4 Kg7 43. g3 Nb6 44. Ke2 Ra2+ 45. Kd1 Nc4 46. Rc5 Nb2+ 47.
+Kd2 a3 48. Rc2 Ra1 49. Nc3 a2 50. Rxb2 Rd1+ 51. Nxd1 a1=Q 52. Kc2 Qa4+ 53. Rb3
+Qe4+ 54. Rd3 Qg2+ 55. Kc3 Qxh3 56. Nf2 Qc8+ 57. Kd2 Qc4 58. Ke2 h5 59. Kf3 g5
+60. Kg2 gxf4 61. gxf4 Qc6+ 62. Kg3 Qg6+ 63. Kh4 Qg2 64. Rg3+ Qxg3+ 65. Kxg3 Kg6
+66. Nh3 Kf5 67. Kh4 Kg6 68. Ng5 Kf5 69. Nxf7 Ke6 70. Ng5+ Kd7 71. Kxh5 Ke8 72.
+Kg6 Ke7 73. Kg7 Ke8 74. f5 Ke7 75. f6+ 1-0
+
+[Event "Seoul"]
+[Site "?"]
+[Date "2015.??.??"]
+[Round "?"]
+[White "Kang Ji In"]
+[Black "Kwun Min Hyeok"]
+[Result "0-1"]
+[ECO "E21"]
+[PlyCount "116"]
+[EventDate "2015.??.??"]
+
+1. d4 Nf6 2. c4 e6 3. Nc3 Bb4 4. Bd2 O-O 5. e3 b6 6. Nf3 Bb7 7. Be2 c5 8. O-O
+d6 9. Qc2 Re8 10. Rfe1 Nbd7 11. Rac1 Qc7 12. a3 Bxc3 13. Bxc3 d5 14. cxd5 Nxd5
+15. dxc5 Nxc3 16. Qxc3 bxc5 17. Qc2 Qa5 18. Qc3 Qb6 19. Red1 Red8 20. b4 Rac8
+21. bxc5 Rxc5 22. Qd3 Rxc1 23. Rxc1 Ne5 24. Qb1 Nxf3+ 25. Bxf3 Qxb1 26. Rxb1
+Bxf3 27. gxf3 Kf8 28. Kf1 Rd7 29. Ke2 Ke7 30. Rb3 g5 31. Rb8 Rd8 32. Rxd8 Kxd8
+33. Kd3 Kd7 34. Kd4 Kd6 35. Kc4 Kc6 36. h3 f5 37. Kd4 Kd6 38. Kc4 a6 39. Kb4
+Kc6 40. Ka5 Kb7 41. a4 Ka7 42. Kb4 Kb6 43. a5+ Kc6 44. Kc4 h6 45. e4 h5 46. e5
+f4 47. Kd4 Kb5 48. Kc3 Kc5 49. Kb3 Kb5 50. Ka3 Kxa5 51. Ka2 Ka4 52. Kb2 Kb4 53.
+Ka2 a5 54. Kb2 a4 55. Kb1 a3 56. Ka1 Kb3 57. Kb1 a2+ 58. Ka1 Kc2 0-1
+
+[Event "Suwon"]
+[Site "?"]
+[Date "2015.??.??"]
+[Round "?"]
+[White "Nguyen Dong Hong"]
+[Black "Kwun Min Hyeok"]
+[Result "1-0"]
+[ECO "E65"]
+[PlyCount "36"]
+[EventDate "2015.??.??"]
+
+1. d4 Nf6 2. Nf3 g6 3. g3 Bg7 4. Bg2 O-O 5. O-O d6 6. c4 c5 7. Nc3 a6 8. b3
+Nfd7 9. Bb2 Nc6 10. e3 Rb8 11. dxc5 Nxc5 12. Nd4 Nb4 13. Nce2 Nbd3 14. Nc3 Ne5
+15. Qd2 b6 16. f4 Bb7 17. Bxb7 Rxb7 18. fxe5 dxe5 1-0
+
+[Event "Suwon"]
+[Site "?"]
+[Date "2015.??.??"]
+[Round "?"]
+[White "Kwun Min Hyeok"]
+[Black "Tan Soon Wei"]
+[Result "1-0"]
+[ECO "B23"]
+[PlyCount "55"]
+[EventDate "2015.??.??"]
+
+1. e4 c5 2. Nc3 g6 3. f4 Bg7 4. Bc4 e6 5. Nf3 Ne7 6. d3 O-O 7. O-O Nbc6 8. Qe1
+a6 9. Qh4 b5 10. Bb3 d5 11. a4 b4 12. Ne2 Bb7 13. f5 exf5 14. Bh6 f6 15. Bxg7
+Kxg7 16. Nf4 Qd6 17. exd5 Nd8 18. Rae1 Nxd5 19. Bxd5 Bxd5 20. Qg3 Nf7 21. Nh4
+Kh6 22. Nhxg6 Rfe8 23. Nh4 Qd7 24. Nxd5 Rxe1 25. Qxe1 Kg7 26. Nxf5+ Kh8 27.
+Nxf6 Qxa4 28. Qg3 1-0
+
+[Event "Suwon"]
+[Site "?"]
+[Date "2015.??.??"]
+[Round "?"]
+[White "Boldoo"]
+[Black "Kwun Min Hyeok"]
+[Result "1-0"]
+[ECO "E92"]
+[PlyCount "65"]
+[EventDate "2015.??.??"]
+
+1. d4 Nf6 2. c4 g6 3. Nc3 Bg7 4. e4 d6 5. Be2 O-O 6. Nf3 Nc6 7. Be3 e5 8. d5
+Ne7 9. Nd2 Nd7 10. b4 c6 11. c5 dxc5 12. d6 cxb4 13. dxe7 Qxe7 14. Ncb1 b5 15.
+Qc2 Bb7 16. Nb3 Rfc8 17. Nc5 Nxc5 18. Bxc5 Qh4 19. Nd2 a5 20. O-O Rd8 21. Be3
+Rdc8 22. Bc5 Rd8 23. Rfd1 Rd7 24. Nf3 Qd8 25. Rxd7 Qxd7 26. Rd1 Qe8 27. Bd6 Rd8
+28. Qc5 Qd7 29. Nxe5 Bxe5 30. Qxe5 Bc8 31. Qf6 h6 32. h4 Re8 33. Be5 1-0
+
+[Event "Suwon"]
+[Site "?"]
+[Date "2015.??.??"]
+[Round "?"]
+[White "Kwun Min Hyeok"]
+[Black "Ahn Hong Jin"]
+[Result "0-1"]
+[ECO "B23"]
+[PlyCount "32"]
+[EventDate "2015.??.??"]
+
+1. e4 c5 2. Nc3 Nc6 3. f4 e6 4. Nf3 Nge7 5. Bc4 d5 6. Bb5 a6 7. Bxc6+ Nxc6 8.
+d3 Be7 9. O-O O-O 10. a4 Rb8 11. Qe1 b5 12. axb5 axb5 13. Ne2 Nb4 14. Qd2 dxe4
+15. dxe4 Bb7 16. Qxd8 Rfxd8 0-1
+
+[Event "Suwon"]
+[Site "?"]
+[Date "2015.??.??"]
+[Round "?"]
+[White "Yap"]
+[Black "Kwun Min Hyeok"]
+[Result "1-0"]
+[ECO "A45"]
+[PlyCount "51"]
+[EventDate "2015.??.??"]
+
+1. d4 Nf6 2. e3 g6 3. f4 d6 4. Nf3 Bg7 5. Bc4 O-O 6. O-O Nc6 7. c3 a6 8. a4 Rb8
+9. Qe2 Na5 10. Bd3 c5 11. Nbd2 cxd4 12. exd4 Nc6 13. b4 Na7 14. b5 Qa5 15. c4
+axb5 16. Nb3 Qc7 17. axb5 b6 18. Bb2 Ra8 19. Rfc1 Bb7 20. c5 Nc8 21. c6 Rxa1
+22. Rxa1 Bxc6 23. bxc6 Qxc6 24. Bb5 Qe4 25. Qxe4 Nxe4 26. Bc6 1-0
+
+[Event "Suwon"]
+[Site "?"]
+[Date "2015.??.??"]
+[Round "?"]
+[White "Kwun Min Hyeok"]
+[Black "Oh Ji Seok"]
+[Result "1/2-1/2"]
+[ECO "C23"]
+[PlyCount "40"]
+[EventDate "2015.??.??"]
+
+1. e4 e5 2. Bc4 Nc6 3. Nc3 Bc5 4. d3 d6 5. f4 Bxg1 6. Rxg1 Qh4+ 7. Kf1 Qxh2 8.
+f5 g6 9. fxg6 hxg6 10. Qf3 Be6 11. Bxe6 fxe6 12. Bg5 Qh5 13. Nb5 Qxf3+ 14. gxf3
+Kd7 15. c3 a6 16. Na3 Rh5 17. Be3 Nge7 18. Rg2 Rh1+ 19. Rg1 Rh2 20. Rg2 Rh1+
+1/2-1/2
+
+[Event "Suwon"]
+[Site "?"]
+[Date "2015.??.??"]
+[Round "?"]
+[White "Kwun Min Hyeok"]
+[Black "You Ha Neul"]
+[Result "0-1"]
+[ECO "C74"]
+[PlyCount "64"]
+[EventDate "2015.??.??"]
+
+1. e4 e5 2. Nf3 Nc6 3. Bb5 a6 4. Ba4 d6 5. c3 Bg4 6. d3 Nf6 7. Nbd2 Be7 8. Nf1
+d5 9. h3 Bxf3 10. Qxf3 b5 11. Bc2 dxe4 12. dxe4 O-O 13. Ng3 Bc5 14. Nf5 Ne7 15.
+Qg3 Nxf5 16. exf5 Kh8 17. O-O Qe7 18. Re1 Rae8 19. Bg5 h6 20. Qh4 Kg8 21. Bxh6
+gxh6 22. Qxh6 e4 23. g4 Nh7 24. g5 Qxg5+ 25. Qxg5+ Nxg5 26. Kg2 e3 27. f4 Ne4
+28. Kf3 Nf6 29. Rg1+ Kh8 30. Rg2 e2 31. Re1 Re3+ 32. Kf2 Rxc3+ 0-1
+
+[Event "Suwon"]
+[Site "?"]
+[Date "2015.??.??"]
+[Round "?"]
+[White "Isaev"]
+[Black "Kwun Min Hyeok"]
+[Result "1-0"]
+[ECO "E81"]
+[PlyCount "35"]
+[EventDate "2015.??.??"]
+
+1. d4 Nf6 2. c4 g6 3. Nc3 Bg7 4. e4 d6 5. f3 O-O 6. Bg5 Na6 7. Qd2 c5 8. d5 Nc7
+9. Bd3 e5 10. Nge2 Bd7 11. g4 a6 12. h4 b5 13. Ng3 Qc8 14. h5 bxc4 15. Bxc4
+Nxg4 16. fxg4 Bxg4 17. Be2 Bxe2 18. Qxe2 1-0
+
+[Event "I-Chess"]
+[Site "?"]
+[Date "2019.??.??"]
+[Round "?"]
+[White "Lee Chan Joo"]
+[Black "Kwun Min Hyeok"]
+[Result "1-0"]
+[ECO "B07"]
+[PlyCount "51"]
+[EventDate "2019.??.??"]
+
+1. e4 d6 2. d4 Nf6 3. Nc3 g6 4. e5 dxe5 5. dxe5 Qxd1+ 6. Nxd1 Nfd7 7. Nf3 Bg7
+8. Bf4 O-O 9. Be2 Nc6 10. O-O Ndxe5 11. Nxe5 Nxe5 12. h3 Bf5 13. Rc1 Rfd8 14.
+Ne3 Be4 15. Bg5 Nc6 16. Bf4 e5 17. Bg5 Rd2 18. Bb5 Nd4 19. Bc4 b5 20. Bd5 Ne2+
+21. Kh1 Nxc1 22. Bxa8 Bxa8 23. Rxc1 Rxf2 24. Rd1 Bf8 25. Rd8 Be4 26. Bh6 1-0
+
+[Event "I-Chess"]
+[Site "?"]
+[Date "2019.??.??"]
+[Round "?"]
+[White "Kwun Min Hyeok"]
+[Black "Lee Ji Hun"]
+[Result "1-0"]
+[ECO "A40"]
+[PlyCount "41"]
+[EventDate "2019.??.??"]
+
+1. d4 e5 2. dxe5 d5 3. exd6 Bxd6 4. e4 Nf6 5. Nc3 Bc5 6. h3 O-O 7. Qf3 Qd4 8.
+Be3 Qb4 9. Bxc5 Qxc5 10. O-O-O Nc6 11. g4 g5 12. Qxf6 Nb4 13. a3 Be6 14. axb4
+Qc4 15. Bxc4 Bxc4 16. Nd5 Bxd5 17. Rxd5 Rfe8 18. Rxg5+ Kf8 19. Nf3 Rxe4 20. Ne5
+Rxb4 21. Qxf7# 1-0
+

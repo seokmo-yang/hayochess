@@ -1,0 +1,165 @@
+[Event "Bangkok"]
+[Site "?"]
+[Date "2024.??.??"]
+[Round "?"]
+[White "Itokazu"]
+[Black "Seol Young Jun"]
+[Result "1-0"]
+[ECO "C42"]
+[PlyCount "63"]
+[EventDate "2024.??.??"]
+
+1. e4 e5 2. Nf3 Nf6 3. Nxe5 d6 4. Nf3 Nxe4 5. Nc3 Nxc3 6. dxc3 d5 7. Be3 Be7 8.
+Bd3 Bg4 9. h3 Bh5 10. O-O Nc6 11. Be2 Qd7 12. Nd4 Bc5 13. Bxh5 Bxd4 14. cxd4 g6
+15. Bf3 O-O-O 16. c3 Rhg8 17. b4 Ne7 18. Bg5 Rde8 19. Bxe7 Rxe7 20. Qb3 c6 21.
+Rae1 Rge8 22. Rxe7 Rxe7 23. c4 dxc4 24. Qxc4 Qe6 25. d5 h5 26. dxe6 fxe6 27.
+Bxc6 bxc6 28. Qxc6+ Rc7 29. Qxe6+ Rd7 30. Rd1 Kb8 31. Rxd7 Kc8 32. Qe8# 1-0
+
+[Event "Bangkok"]
+[Site "?"]
+[Date "2024.??.??"]
+[Round "?"]
+[White "Seol Young Jun"]
+[Black "Tan Shao Min"]
+[Result "0-1"]
+[ECO "C01"]
+[PlyCount "22"]
+[EventDate "2024.??.??"]
+
+1. e4 e6 2. d4 d5 3. exd5 exd5 4. c3 Bd6 5. Bd3 Ne7 6. Nf3 Bf5 7. Bxf5 Nxf5 8.
+O-O O-O 9. Qc2 Ne7 10. Bg5 c6 11. Bxe7 Qxe7 0-1
+
+[Event "Bangkok"]
+[Site "?"]
+[Date "2024.??.??"]
+[Round "?"]
+[White "Kim Rian"]
+[Black "Seol Young Jun"]
+[Result "1-0"]
+[ECO "E61"]
+[PlyCount "101"]
+[EventDate "2024.??.??"]
+
+1. d4 Nf6 2. Bf4 g6 3. c4 Bg7 4. Nc3 O-O 5. e3 d6 6. Nge2 Bf5 7. Ng3 Bd7 8. Qb3
+b6 9. Be2 a5 10. h4 a4 11. Qc2 h5 12. Bf3 Nc6 13. a3 Bg4 14. Bxc6 Ra6 15. Bxa4
+Qa8 16. Bb3 Qxg2 17. c5 Bf5 18. Qe2 Raa8 19. cxb6 cxb6 20. Qf1 Qxf1+ 21. Rxf1
+Bd3 22. Nge2 b5 23. Kd2 Bxe2 24. Kxe2 Rfb8 25. Rg1 b4 26. Nd5 bxa3 27. Nxf6+
+Bxf6 28. Rxg6+ Kh8 29. Rh6+ Kg7 30. Rg1+ Kf8 31. bxa3 Rxb3 32. Rxh5 Raxa3 33.
+Bg5 Rb2+ 34. Kf3 Bxg5 35. Rhxg5 Ke8 36. h5 Kd7 37. h6 Rb8 38. Rg8 Raa8 39. h7
+Rc8 40. Rxc8 Rxc8 41. Rg8 Rc6 42. h8=Q Ke6 43. e4 d5 44. exd5+ Kxd5 45. Qe5+
+Kc4 46. Qxe7 Kc3 47. Qe5 Kb4 48. d5 Rc3+ 49. Qxc3+ Kxc3 50. d6 Kd3 51. d7 1-0
+
+[Event "Bangkok"]
+[Site "?"]
+[Date "2024.??.??"]
+[Round "?"]
+[White "Seol Young Jun"]
+[Black "Al Riyami"]
+[Result "1/2-1/2"]
+[ECO "C45"]
+[PlyCount "100"]
+[EventDate "2024.??.??"]
+
+1. e4 e5 2. Nf3 Nc6 3. d4 exd4 4. Nxd4 Nxd4 5. Qxd4 Qf6 6. Qxf6 Nxf6 7. Nc3 Bb4
+8. Bd3 O-O 9. O-O d6 10. Bg5 Ng4 11. Nd5 c5 12. Be7 Re8 13. Bb5 Rxe7 14. Nxe7+
+Kf8 15. Nxc8 Rxc8 16. Bd7 Rd8 17. Bxg4 Re8 18. Bf3 Rc8 19. Rad1 c4 20. c3 Bc5
+21. b4 cxb3 22. axb3 Ba3 23. c4 Bc5 24. Rfe1 Bb4 25. Re2 a6 26. e5 dxe5 27.
+Bxb7 Rb8 28. Rxe5 f6 29. Red5 Rxb7 30. Rd8+ Ke7 31. R8d3 g6 32. Re3+ Kf7 33.
+Rh3 h5 34. g4 Kg7 35. gxh5 gxh5 36. Rxh5 Kg6 37. Rhd5 Rb6 38. Kh1 Ba3 39. Rg1+
+Kf7 40. h4 Rxb3 41. Rd8 Rh3+ 42. Kg2 Rxh4 43. Ra1 Be7 44. Ra8 Rxc4 45. R1xa6
+Kg6 46. R8a7 Bc5 47. Rc7 Rc2 48. Kh3 Rc3+ 49. Kg2 Rc2 50. Kh3 Rc3+ 1/2-1/2
+
+[Event "Bangkok"]
+[Site "?"]
+[Date "2024.??.??"]
+[Round "?"]
+[White "Maksut"]
+[Black "Seol Young Jun"]
+[Result "1-0"]
+[ECO "C43"]
+[PlyCount "125"]
+[EventDate "2024.??.??"]
+
+1. e4 e5 2. Nf3 Nf6 3. d4 exd4 4. e5 Ng4 5. h3 Nh6 6. Bxh6 gxh6 7. Bc4 d5 8.
+exd6 Bxd6 9. Qxd4 Rg8 10. Nc3 Nc6 11. Qd3 Qe7+ 12. Kd1 Rxg2 13. Re1 Ne5 14.
+Nxe5 Bxe5 15. Qe4 Rxf2 16. Qxe5 Qxe5 17. Rxe5+ Kf8 18. Be2 Bxh3 19. Kd2 Bg4 20.
+Ke3 Rg2 21. Bxg4 Rxg4 22. Rh1 Rg6 23. Nd5 Re8 24. Rxe8+ Kxe8 25. Nxc7+ Kd8 26.
+Nd5 Rg2 27. Kd3 Rg3+ 28. Ne3 Rg6 29. Nf5 Ra6 30. a3 Rb6 31. b3 Ra6 32. a4 Rb6
+33. Rxh6 Rxh6 34. Nxh6 Ke7 35. Ke4 Kf6 36. Kf4 Ke6 37. c4 Kd6 38. b4 Kc6 39.
+Ke5 a6 40. a5 f6+ 41. Ke6 Kc7 42. Kd5 Kd7 43. Kc5 Kc7 44. b5 axb5 45. Kxb5 Kb8
+46. Kb6 f5 47. Nxf5 h5 48. c5 h4 49. Nxh4 Ka8 50. a6 Kb8 51. c6 bxc6 52. Kxc6
+Ka7 53. Kb5 Ka8 54. Kb6 Kb8 55. Nf5 Ka8 56. Nd4 Kb8 57. Nb5 Ka8 58. Nc7+ Kb8
+59. a7+ Kc8 60. a8=Q+ Kd7 61. Qd5+ Kc8 62. Qe6+ Kd8 63. Qe8# 1-0
+
+[Event "Bangkok"]
+[Site "?"]
+[Date "2024.??.??"]
+[Round "?"]
+[White "Seol Young Jun"]
+[Black "Akiyama"]
+[Result "0-1"]
+[ECO "C45"]
+[PlyCount "64"]
+[EventDate "2024.??.??"]
+
+1. e4 e5 2. Nf3 Nc6 3. d4 exd4 4. Nxd4 Bc5 5. Be3 Qf6 6. c3 Nge7 7. Bc4 Ne5 8.
+Bb3 d6 9. O-O Ng4 10. Qd2 h6 11. Nb5 Bxe3 12. fxe3 Qe5 13. g3 Qxb5 14. Bxf7+
+Kd8 15. Na3 Qc5 16. Nc2 Ne5 17. Nd4 N7c6 18. Be6 Ke7 19. Nxc6+ Qxc6 20. Bd5 Qb5
+21. Rf2 Be6 22. Bxe6 Kxe6 23. a4 Qd3 24. Qxd3 Nxd3 25. Rd2 Nc5 26. Rd4 Nb3 27.
+Rad1 Nxd4 28. cxd4 c5 29. d5+ Ke5 30. Rf1 Rhf8 31. Rxf8 Rxf8 32. b3 a5 0-1
+
+[Event "Bangkok"]
+[Site "?"]
+[Date "2024.??.??"]
+[Round "?"]
+[White "Dusiyamee"]
+[Black "Seol Young Jun"]
+[Result "0-1"]
+[ECO "C55"]
+[PlyCount "46"]
+[EventDate "2024.??.??"]
+
+1. e4 e5 2. Nf3 Nf6 3. Nc3 Nc6 4. Bc4 Nxe4 5. Nxe4 d5 6. Bb5 dxe4 7. Bxc6+ bxc6
+8. Nxe5 Bb7 9. f3 Bd6 10. Nc4 c5 11. d3 Qh4+ 12. g3 Bxg3+ 13. Ke2 exf3+ 14. Kd2
+Qf4+ 15. Kc3 Qd4+ 16. Kd2 Bf4+ 17. Ne3 Bxe3+ 18. Ke1 f2+ 19. Kf1 Bxh1 20. Qe1
+fxe1=Q+ 21. Kxe1 Bxc1 22. Rxc1 Qe3+ 23. Kd1 Bf3# 0-1
+
+[Event "Bangkok"]
+[Site "?"]
+[Date "2024.??.??"]
+[Round "?"]
+[White "Seol Young Jun"]
+[Black "Kijkamjai"]
+[Result "1/2-1/2"]
+[ECO "C01"]
+[PlyCount "81"]
+[EventDate "2024.??.??"]
+
+1. e4 e6 2. d4 d5 3. exd5 exd5 4. c3 Nf6 5. Bd3 c5 6. Nf3 Nc6 7. Bf4 Be7 8.
+Nbd2 O-O 9. Qc2 c4 10. Bf5 Bxf5 11. Qxf5 Qc8 12. Qxc8 Rfxc8 13. O-O b5 14. Rfe1
+Nh5 15. Be3 b4 16. a3 a5 17. cxb4 axb4 18. Ne5 Bf6 19. Nxc6 Rxc6 20. axb4 Rca6
+21. Rxa6 Rxa6 22. Bg5 Kf8 23. Bxf6 Nxf6 24. Rb1 Rb6 25. b3 c3 26. Nf3 Rxb4 27.
+h3 c2 28. Rc1 Rxb3 29. Rxc2 Rb4 30. Ng5 h6 31. Nf3 Rc4 32. Rxc4 dxc4 33. Kf1
+Ke7 34. Ke2 Kd6 35. Ke3 Nd5+ 36. Kd2 g5 37. Ne5 Ke6 38. Nxc4 Nf4 39. Ne3 f5 40.
+Kc3 Ne2+ 41. Kc4 1/2-1/2
+
+[Event "Bangkok"]
+[Site "?"]
+[Date "2024.??.??"]
+[Round "?"]
+[White "Telmen"]
+[Black "Seol Young Jun"]
+[Result "1-0"]
+[ECO "C48"]
+[PlyCount "91"]
+[EventDate "2024.??.??"]
+
+1. e4 e5 2. Nf3 Nf6 3. Nc3 Nc6 4. Bb5 Bc5 5. Nxe5 Nxe5 6. d4 Bb4 7. dxe5 Nxe4
+8. Qf3 Bxc3+ 9. bxc3 Ng5 10. Qg4 h6 11. f4 c6 12. fxg5 cxb5 13. gxh6 gxh6 14.
+Qg7 Qh4+ 15. Qg3 Qxg3+ 16. hxg3 h5 17. g4 h4 18. Bg5 d5 19. exd6 Bxg4 20. Rxh4
+Rxh4 21. Bxh4 Rc8 22. Kd2 Rc6 23. Re1+ Kd7 24. Re7+ Kxd6 25. Rxf7 Rc7 26. Bg3+
+Ke6 27. Rxc7 Bf5 28. Rxb7 Be4 29. Rxb5 Bxg2 30. Ra5 Kf6 31. Rxa7 Bd5 32. Ra5
+Ke6 33. Rxd5 Kxd5 34. a4 Kc5 35. Kd3 Kb6 36. c4 Kb7 37. c5 Kc6 38. Bd6 Kb7 39.
+a5 Ka8 40. c6 Ka7 41. c7 Kb7 42. a6+ Kc8 43. a7 Kb7 44. a8=Q+ Kxa8 45. c8=Q+
+Ka7 46. Bc5# 1-0
+

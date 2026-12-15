@@ -1,0 +1,2622 @@
+[
+  {
+    "id": "builtin_mikhail_tal",
+    "name": "미하일 탈 (공격형 샘플)",
+    "description": "공격적인 압박 · 퀸을 살려두는 복잡한 싸움 선호 · 날카로운 전술 성향 스타일",
+    "targetPlayer": "Tal, Mikhail",
+    "gamesAnalyzed": 120,
+    "estimatedElo": 1500,
+    "file": "mikhail_tal.json",
+    "source": "builtin"
+  },
+  {
+    "id": "builtin_capablanca",
+    "name": "카파블랑카 (안정·단순화 샘플)",
+    "description": "차분한 포지션 운영 · 빠른 퀸 교환·엔드게임 지향 · 견고한 캐슬링 수비 스타일",
+    "targetPlayer": "Capablanca, Jose Raul",
+    "gamesAnalyzed": 120,
+    "estimatedElo": 1450,
+    "file": "capablanca.json",
+    "source": "builtin"
+  },
+  {
+    "id": "builtin_abylaykyzy",
+    "name": "Abylaykyzy",
+    "description": "공격적인 압박 · 적극적인 기물 교환 · 견고한 캐슬링 수비 스타일",
+    "targetPlayer": "Abylaykyzy",
+    "gamesAnalyzed": 47,
+    "estimatedElo": 1473,
+    "file": "abylaykyzy.json",
+    "source": "builtin"
+  },
+  {
+    "id": "builtin_ahn_hong_jin",
+    "name": "Ahn Hong Jin",
+    "description": "공격적인 압박 · 퀸을 살려두는 복잡한 싸움 선호 · 적극적인 기물 교환 스타일",
+    "targetPlayer": "Ahn Hong Jin",
+    "gamesAnalyzed": 775,
+    "estimatedElo": 2252,
+    "file": "ahn_hong_jin.json",
+    "source": "builtin"
+  },
+  {
+    "id": "builtin_ahn_sung_min",
+    "name": "Ahn Sung Min",
+    "description": "공격적인 압박 · 퀸을 살려두는 복잡한 싸움 선호 · 적극적인 기물 교환 스타일",
+    "targetPlayer": "Ahn Sung Min",
+    "gamesAnalyzed": 224,
+    "estimatedElo": 1841,
+    "file": "ahn_sung_min.json",
+    "source": "builtin"
+  },
+  {
+    "id": "builtin_ahn_tae_hyun",
+    "name": "Ahn Tae Hyun",
+    "description": "공격적인 압박 · 적극적인 기물 교환 · 견고한 캐슬링 수비 스타일",
+    "targetPlayer": "Ahn Tae Hyun",
+    "gamesAnalyzed": 57,
+    "estimatedElo": 1511,
+    "file": "ahn_tae_hyun.json",
+    "source": "builtin"
+  },
+  {
+    "id": "builtin_alshin",
+    "name": "Alshin",
+    "description": "공격적인 압박 · 적극적인 기물 교환 · 견고한 캐슬링 수비 스타일",
+    "targetPlayer": "Alshin",
+    "gamesAnalyzed": 75,
+    "estimatedElo": 1755,
+    "file": "alshin.json",
+    "source": "builtin"
+  },
+  {
+    "id": "builtin_angar",
+    "name": "Angar",
+    "description": "적극적인 기물 교환 · 견고한 캐슬링 수비 스타일",
+    "targetPlayer": "Angar",
+    "gamesAnalyzed": 38,
+    "estimatedElo": 1620,
+    "file": "angar.json",
+    "source": "builtin"
+  },
+  {
+    "id": "builtin_anudari",
+    "name": "Anudari",
+    "description": "공격적인 압박 · 적극적인 기물 교환 · 견고한 캐슬링 수비 스타일",
+    "targetPlayer": "Anudari",
+    "gamesAnalyzed": 44,
+    "estimatedElo": 1623,
+    "file": "anudari.json",
+    "source": "builtin"
+  },
+  {
+    "id": "builtin_bae_jae_min",
+    "name": "Bae Jae Min",
+    "description": "공격적인 압박 · 퀸을 살려두는 복잡한 싸움 선호 · 적극적인 기물 교환 스타일",
+    "targetPlayer": "Bae Jae Min",
+    "gamesAnalyzed": 75,
+    "estimatedElo": 1710,
+    "file": "bae_jae_min.json",
+    "source": "builtin"
+  },
+  {
+    "id": "builtin_bae_ji_soo",
+    "name": "Bae Ji Soo",
+    "description": "공격적인 압박 · 적극적인 기물 교환 · 견고한 캐슬링 수비 스타일",
+    "targetPlayer": "Bae Ji Soo",
+    "gamesAnalyzed": 59,
+    "estimatedElo": 1350,
+    "file": "bae_ji_soo.json",
+    "source": "builtin"
+  },
+  {
+    "id": "builtin_bae_jin_woo",
+    "name": "Bae Jin Woo",
+    "description": "공격적인 압박 · 적극적인 기물 교환 · 견고한 캐슬링 수비 스타일",
+    "targetPlayer": "Bae Jin Woo",
+    "gamesAnalyzed": 29,
+    "estimatedElo": 1350,
+    "file": "bae_jin_woo.json",
+    "source": "builtin"
+  },
+  {
+    "id": "builtin_bae_jung_gi",
+    "name": "Bae Jung Gi",
+    "description": "공격적인 압박 · 퀸을 살려두는 복잡한 싸움 선호 · 적극적인 기물 교환 스타일",
+    "targetPlayer": "Bae Jung Gi",
+    "gamesAnalyzed": 141,
+    "estimatedElo": 1710,
+    "file": "bae_jung_gi.json",
+    "source": "builtin"
+  },
+  {
+    "id": "builtin_bae_sung_woo",
+    "name": "Bae Sung Woo",
+    "description": "공격적인 압박 · 퀸을 살려두는 복잡한 싸움 선호 · 적극적인 기물 교환 스타일",
+    "targetPlayer": "Bae Sung Woo",
+    "gamesAnalyzed": 54,
+    "estimatedElo": 1674,
+    "file": "bae_sung_woo.json",
+    "source": "builtin"
+  },
+  {
+    "id": "builtin_baek_won_gi",
+    "name": "Baek Won Gi",
+    "description": "공격적인 압박 · 적극적인 기물 교환 · 견고한 캐슬링 수비 스타일",
+    "targetPlayer": "Baek Won Gi",
+    "gamesAnalyzed": 126,
+    "estimatedElo": 1738,
+    "file": "baek_won_gi.json",
+    "source": "builtin"
+  },
+  {
+    "id": "builtin_barkovskiy",
+    "name": "Barkovskiy",
+    "description": "공격과 수비가 고르게 균형 잡힌 올라운더 스타일",
+    "targetPlayer": "Dunin Barkovskiy",
+    "gamesAnalyzed": 1,
+    "estimatedElo": 1350,
+    "file": "barkovskiy.json",
+    "source": "builtin"
+  },
+  {
+    "id": "builtin_browning",
+    "name": "Browning",
+    "description": "공격적인 압박 · 적극적인 기물 교환 · 견고한 캐슬링 수비 스타일",
+    "targetPlayer": "Browning",
+    "gamesAnalyzed": 137,
+    "estimatedElo": 1625,
+    "file": "browning.json",
+    "source": "builtin"
+  },
+  {
+    "id": "builtin_byun_jun_seok",
+    "name": "Byun Jun Seok",
+    "description": "공격적인 압박 · 퀸을 살려두는 복잡한 싸움 선호 · 적극적인 기물 교환 스타일",
+    "targetPlayer": "Byun Jun Seok",
+    "gamesAnalyzed": 130,
+    "estimatedElo": 1841,
+    "file": "byun_jun_seok.json",
+    "source": "builtin"
+  },
+  {
+    "id": "builtin_byun_sung_won",
+    "name": "Byun Sung Won",
+    "description": "퀸을 살려두는 복잡한 싸움 선호 · 적극적인 기물 교환 · 견고한 캐슬링 수비 스타일",
+    "targetPlayer": "Byun Sung Won",
+    "gamesAnalyzed": 78,
+    "estimatedElo": 1630,
+    "file": "byun_sung_won.json",
+    "source": "builtin"
+  },
+  {
+    "id": "builtin_chang_yoon_huck",
+    "name": "Chang Yoon Huck",
+    "description": "공격적인 압박 · 빠른 퀸 교환·엔드게임 지향 · 적극적인 기물 교환 스타일",
+    "targetPlayer": "Chang Yoon Huck",
+    "gamesAnalyzed": 19,
+    "estimatedElo": 1350,
+    "file": "chang_yoon_huck.json",
+    "source": "builtin"
+  },
+  {
+    "id": "builtin_cheon_se_hyuk",
+    "name": "Cheon Se Hyuk",
+    "description": "공격적인 압박 · 적극적인 기물 교환 · 견고한 캐슬링 수비 스타일",
+    "targetPlayer": "Cheon Se Hyuk",
+    "gamesAnalyzed": 77,
+    "estimatedElo": 1755,
+    "file": "cheon_se_hyuk.json",
+    "source": "builtin"
+  },
+  {
+    "id": "builtin_cho_hyun_you",
+    "name": "Cho Hyun You",
+    "description": "공격적인 압박 · 적극적인 기물 교환 · 견고한 캐슬링 수비 스타일",
+    "targetPlayer": "Cho Hyun You",
+    "gamesAnalyzed": 33,
+    "estimatedElo": 1845,
+    "file": "cho_hyun_you.json",
+    "source": "builtin"
+  },
+  {
+    "id": "builtin_cho_seong_ho",
+    "name": "Cho Seong Ho",
+    "description": "적극적인 기물 교환 · 견고한 캐슬링 수비 스타일",
+    "targetPlayer": "Cho Seong Ho",
+    "gamesAnalyzed": 139,
+    "estimatedElo": 1914,
+    "file": "cho_seong_ho.json",
+    "source": "builtin"
+  },
+  {
+    "id": "builtin_cho_yeon_hee",
+    "name": "Cho Yeon Hee",
+    "description": "공격적인 압박 · 퀸을 살려두는 복잡한 싸움 선호 · 적극적인 기물 교환 스타일",
+    "targetPlayer": "Cho Yeon Hee",
+    "gamesAnalyzed": 235,
+    "estimatedElo": 1660,
+    "file": "cho_yeon_hee.json",
+    "source": "builtin"
+  },
+  {
+    "id": "builtin_choe_ha_joon",
+    "name": "Choe Ha Joon",
+    "description": "공격적인 압박 · 적극적인 기물 교환 · 견고한 캐슬링 수비 스타일",
+    "targetPlayer": "Choe Ha Joon",
+    "gamesAnalyzed": 37,
+    "estimatedElo": 1583,
+    "file": "choe_ha_joon.json",
+    "source": "builtin"
+  },
+  {
+    "id": "builtin_choi_chan_uk",
+    "name": "Choi Chan Uk",
+    "description": "퀸을 살려두는 복잡한 싸움 선호 · 적극적인 기물 교환 · 견고한 캐슬링 수비 스타일",
+    "targetPlayer": "Choi Chan Uk",
+    "gamesAnalyzed": 31,
+    "estimatedElo": 1795,
+    "file": "choi_chan_uk.json",
+    "source": "builtin"
+  },
+  {
+    "id": "builtin_choi_cheol_hee",
+    "name": "Choi Cheol Hee",
+    "description": "공격적인 압박 · 적극적인 기물 교환 · 견고한 캐슬링 수비 스타일",
+    "targetPlayer": "Choi Cheol Hee",
+    "gamesAnalyzed": 20,
+    "estimatedElo": 1350,
+    "file": "choi_cheol_hee.json",
+    "source": "builtin"
+  },
+  {
+    "id": "builtin_choi_gyung_sook",
+    "name": "Choi Gyung Sook",
+    "description": "공격적인 압박 · 적극적인 기물 교환 · 견고한 캐슬링 수비 스타일",
+    "targetPlayer": "Choi Gyung Sook",
+    "gamesAnalyzed": 98,
+    "estimatedElo": 1350,
+    "file": "choi_gyung_sook.json",
+    "source": "builtin"
+  },
+  {
+    "id": "builtin_choi_jeong_woo",
+    "name": "Choi Jeong Woo",
+    "description": "공격적인 압박 · 적극적인 기물 교환 스타일",
+    "targetPlayer": "Choi Jeong Woo",
+    "gamesAnalyzed": 11,
+    "estimatedElo": 1350,
+    "file": "choi_jeong_woo.json",
+    "source": "builtin"
+  },
+  {
+    "id": "builtin_choi_jung_woon",
+    "name": "Choi Jung Woon",
+    "description": "공격적인 압박 · 적극적인 기물 교환 · 견고한 캐슬링 수비 스타일",
+    "targetPlayer": "Choi Jung Woon",
+    "gamesAnalyzed": 216,
+    "estimatedElo": 1735,
+    "file": "choi_jung_woon.json",
+    "source": "builtin"
+  },
+  {
+    "id": "builtin_chon_yong_joon",
+    "name": "Chon Yong Joon",
+    "description": "공격적인 압박 · 적극적인 기물 교환 · 견고한 캐슬링 수비 스타일",
+    "targetPlayer": "Chon Yong Joon",
+    "gamesAnalyzed": 371,
+    "estimatedElo": 1917,
+    "file": "chon_yong_joon.json",
+    "source": "builtin"
+  },
+  {
+    "id": "builtin_chung_eun_chong",
+    "name": "Chung Eun Chong",
+    "description": "공격적인 압박 · 적극적인 기물 교환 · 견고한 캐슬링 수비 스타일",
+    "targetPlayer": "Chung Eun Chong",
+    "gamesAnalyzed": 70,
+    "estimatedElo": 1350,
+    "file": "chung_eun_chong.json",
+    "source": "builtin"
+  },
+  {
+    "id": "builtin_chung_jun_hyeon",
+    "name": "Chung Jun Hyeon",
+    "description": "공격적인 압박 · 퀸을 살려두는 복잡한 싸움 선호 · 적극적인 기물 교환 스타일",
+    "targetPlayer": "Chung Jun Hyeon",
+    "gamesAnalyzed": 157,
+    "estimatedElo": 1625,
+    "file": "chung_jun_hyeon.json",
+    "source": "builtin"
+  },
+  {
+    "id": "builtin_dovchin",
+    "name": "Dovchin",
+    "description": "공격적인 압박 · 퀸을 살려두는 복잡한 싸움 선호 · 적극적인 기물 교환 스타일",
+    "targetPlayer": "Dovchin",
+    "gamesAnalyzed": 54,
+    "estimatedElo": 1350,
+    "file": "dovchin.json",
+    "source": "builtin"
+  },
+  {
+    "id": "builtin_eom_hui_sang",
+    "name": "Eom Hui Sang",
+    "description": "공격적인 압박 · 퀸을 살려두는 복잡한 싸움 선호 · 적극적인 기물 교환 스타일",
+    "targetPlayer": "Eom Hui Sang",
+    "gamesAnalyzed": 56,
+    "estimatedElo": 1645,
+    "file": "eom_hui_sang.json",
+    "source": "builtin"
+  },
+  {
+    "id": "builtin_eynula",
+    "name": "Eynula",
+    "description": "공격적인 압박 · 퀸을 살려두는 복잡한 싸움 선호 · 적극적인 기물 교환 스타일",
+    "targetPlayer": "Eynula",
+    "gamesAnalyzed": 60,
+    "estimatedElo": 2102,
+    "file": "eynula.json",
+    "source": "builtin"
+  },
+  {
+    "id": "builtin_feigin",
+    "name": "Feigin",
+    "description": "공격적인 압박 · 적극적인 기물 교환 · 견고한 캐슬링 수비 스타일",
+    "targetPlayer": "Feigin",
+    "gamesAnalyzed": 75,
+    "estimatedElo": 1350,
+    "file": "feigin.json",
+    "source": "builtin"
+  },
+  {
+    "id": "builtin_foister",
+    "name": "Foister",
+    "description": "공격적인 압박 · 퀸을 살려두는 복잡한 싸움 선호 · 적극적인 기물 교환 스타일",
+    "targetPlayer": "Foister",
+    "gamesAnalyzed": 24,
+    "estimatedElo": 2006,
+    "file": "foister.json",
+    "source": "builtin"
+  },
+  {
+    "id": "builtin_fruit",
+    "name": "Fruit",
+    "description": "공격적인 압박 · 적극적인 기물 교환 · 견고한 캐슬링 수비 스타일",
+    "targetPlayer": "Fruit",
+    "gamesAnalyzed": 92,
+    "estimatedElo": 1756,
+    "file": "fruit.json",
+    "source": "builtin"
+  },
+  {
+    "id": "builtin_gim_ha_jin",
+    "name": "Gim Ha Jin",
+    "description": "공격적인 압박 · 적극적인 기물 교환 · 견고한 캐슬링 수비 스타일",
+    "targetPlayer": "Gim Ha Jin",
+    "gamesAnalyzed": 75,
+    "estimatedElo": 1350,
+    "file": "gim_ha_jin.json",
+    "source": "builtin"
+  },
+  {
+    "id": "builtin_gon_andrei",
+    "name": "Gon Andrei",
+    "description": "퀸을 살려두는 복잡한 싸움 선호 · 적극적인 기물 교환 · 견고한 캐슬링 수비 스타일",
+    "targetPlayer": "Gon Andrei",
+    "gamesAnalyzed": 47,
+    "estimatedElo": 1770,
+    "file": "gon_andrei.json",
+    "source": "builtin"
+  },
+  {
+    "id": "builtin_gu_in_jung",
+    "name": "Gu In Jung",
+    "description": "공격적인 압박 · 퀸을 살려두는 복잡한 싸움 선호 · 적극적인 기물 교환 스타일",
+    "targetPlayer": "Gu In Jung",
+    "gamesAnalyzed": 119,
+    "estimatedElo": 1729,
+    "file": "gu_in_jung.json",
+    "source": "builtin"
+  },
+  {
+    "id": "builtin_gupta",
+    "name": "Gupta",
+    "description": "퀸을 살려두는 복잡한 싸움 선호 · 적극적인 기물 교환 · 견고한 캐슬링 수비 스타일",
+    "targetPlayer": "Gupta",
+    "gamesAnalyzed": 43,
+    "estimatedElo": 1350,
+    "file": "gupta.json",
+    "source": "builtin"
+  },
+  {
+    "id": "builtin_han_gi_uk",
+    "name": "Han Gi Uk",
+    "description": "공격적인 압박 · 퀸을 살려두는 복잡한 싸움 선호 · 적극적인 기물 교환 스타일",
+    "targetPlayer": "Han Gi Uk",
+    "gamesAnalyzed": 78,
+    "estimatedElo": 1784,
+    "file": "han_gi_uk.json",
+    "source": "builtin"
+  },
+  {
+    "id": "builtin_han_seung_hyeon",
+    "name": "Han Seung Hyeon",
+    "description": "공격적인 압박 · 적극적인 기물 교환 · 견고한 캐슬링 수비 스타일",
+    "targetPlayer": "Han Seung Hyeon",
+    "gamesAnalyzed": 38,
+    "estimatedElo": 1350,
+    "file": "han_seung_hyeon.json",
+    "source": "builtin"
+  },
+  {
+    "id": "builtin_hong_joo_hyuk",
+    "name": "Hong Joo Hyuk",
+    "description": "공격적인 압박 · 적극적인 기물 교환 · 견고한 캐슬링 수비 스타일",
+    "targetPlayer": "Hong Joo Hyuk",
+    "gamesAnalyzed": 107,
+    "estimatedElo": 1350,
+    "file": "hong_joo_hyuk.json",
+    "source": "builtin"
+  },
+  {
+    "id": "builtin_hong_ju_eun",
+    "name": "Hong Ju Eun",
+    "description": "공격적인 압박 · 적극적인 기물 교환 · 견고한 캐슬링 수비 스타일",
+    "targetPlayer": "Hong Ju Eun",
+    "gamesAnalyzed": 107,
+    "estimatedElo": 1650,
+    "file": "hong_ju_eun.json",
+    "source": "builtin"
+  },
+  {
+    "id": "builtin_hong_ju_won",
+    "name": "Hong Ju Won",
+    "description": "공격적인 압박 · 적극적인 기물 교환 · 견고한 캐슬링 수비 스타일",
+    "targetPlayer": "Hong Ju Won",
+    "gamesAnalyzed": 38,
+    "estimatedElo": 1840,
+    "file": "hong_ju_won.json",
+    "source": "builtin"
+  },
+  {
+    "id": "builtin_huh_eun_hong",
+    "name": "Huh Eun Hong",
+    "description": "공격적인 압박 · 적극적인 기물 교환 · 견고한 캐슬링 수비 스타일",
+    "targetPlayer": "Huh Eun Hong",
+    "gamesAnalyzed": 50,
+    "estimatedElo": 1350,
+    "file": "huh_eun_hong.json",
+    "source": "builtin"
+  },
+  {
+    "id": "builtin_huh_isaak",
+    "name": "Huh Isaak",
+    "description": "공격적인 압박 · 퀸을 살려두는 복잡한 싸움 선호 · 적극적인 기물 교환 스타일",
+    "targetPlayer": "Huh Isaak",
+    "gamesAnalyzed": 243,
+    "estimatedElo": 2063,
+    "file": "huh_isaak.json",
+    "source": "builtin"
+  },
+  {
+    "id": "builtin_hur_ji_yu",
+    "name": "Hur Ji Yu",
+    "description": "공격적인 압박 · 적극적인 기물 교환 · 견고한 캐슬링 수비 스타일",
+    "targetPlayer": "Hur Ji Yu",
+    "gamesAnalyzed": 109,
+    "estimatedElo": 1350,
+    "file": "hur_ji_yu.json",
+    "source": "builtin"
+  },
+  {
+    "id": "builtin_hwang_jae_yoon",
+    "name": "Hwang Jae Yoon",
+    "description": "적극적인 기물 교환 · 견고한 캐슬링 수비 스타일",
+    "targetPlayer": "Hwang Jae Yoon",
+    "gamesAnalyzed": 16,
+    "estimatedElo": 1350,
+    "file": "hwang_jae_yoon.json",
+    "source": "builtin"
+  },
+  {
+    "id": "builtin_hwang_si_woo",
+    "name": "Hwang Si Woo",
+    "description": "공격적인 압박 · 적극적인 기물 교환 · 견고한 캐슬링 수비 스타일",
+    "targetPlayer": "Hwang Si Woo",
+    "gamesAnalyzed": 47,
+    "estimatedElo": 1350,
+    "file": "hwang_si_woo.json",
+    "source": "builtin"
+  },
+  {
+    "id": "builtin_hwang_ye_rin",
+    "name": "Hwang Ye Rin",
+    "description": "적극적인 기물 교환 · 견고한 캐슬링 수비 스타일",
+    "targetPlayer": "Hwang Ye Rin",
+    "gamesAnalyzed": 20,
+    "estimatedElo": 1350,
+    "file": "hwang_ye_rin.json",
+    "source": "builtin"
+  },
+  {
+    "id": "builtin_i_mark",
+    "name": "I Mark",
+    "description": "공격적인 압박 · 적극적인 기물 교환 · 견고한 캐슬링 수비 스타일",
+    "targetPlayer": "I Mark",
+    "gamesAnalyzed": 79,
+    "estimatedElo": 1350,
+    "file": "i_mark.json",
+    "source": "builtin"
+  },
+  {
+    "id": "builtin_ishdagva",
+    "name": "Ishdagva",
+    "description": "공격적인 압박 · 퀸을 살려두는 복잡한 싸움 선호 · 적극적인 기물 교환 스타일",
+    "targetPlayer": "Ishdagva",
+    "gamesAnalyzed": 37,
+    "estimatedElo": 1350,
+    "file": "ishdagva.json",
+    "source": "builtin"
+  },
+  {
+    "id": "builtin_jang_alex",
+    "name": "Jang Alex",
+    "description": "적극적인 기물 교환 스타일",
+    "targetPlayer": "Jang Alex",
+    "gamesAnalyzed": 6,
+    "estimatedElo": 1350,
+    "file": "jang_alex.json",
+    "source": "builtin"
+  },
+  {
+    "id": "builtin_jang_jae_won",
+    "name": "Jang Jae Won",
+    "description": "공격적인 압박 · 적극적인 기물 교환 · 견고한 캐슬링 수비 스타일",
+    "targetPlayer": "Jang Jae Won",
+    "gamesAnalyzed": 123,
+    "estimatedElo": 1688,
+    "file": "jang_jae_won.json",
+    "source": "builtin"
+  },
+  {
+    "id": "builtin_jang_jun_hyeok",
+    "name": "Jang Jun Hyeok",
+    "description": "공격적인 압박 · 적극적인 기물 교환 스타일",
+    "targetPlayer": "Jang Jun Hyeok",
+    "gamesAnalyzed": 6,
+    "estimatedElo": 1350,
+    "file": "jang_jun_hyeok.json",
+    "source": "builtin"
+  },
+  {
+    "id": "builtin_jang_jun_young",
+    "name": "Jang Jun Young",
+    "description": "공격적인 압박 · 퀸을 살려두는 복잡한 싸움 선호 · 적극적인 기물 교환 스타일",
+    "targetPlayer": "Jang Jun Young",
+    "gamesAnalyzed": 161,
+    "estimatedElo": 1630,
+    "file": "jang_jun_young.json",
+    "source": "builtin"
+  },
+  {
+    "id": "builtin_jang_kyung_sik",
+    "name": "Jang Kyung Sik",
+    "description": "공격적인 압박 · 퀸을 살려두는 복잡한 싸움 선호 · 적극적인 기물 교환 스타일",
+    "targetPlayer": "Jang Kyung Sik",
+    "gamesAnalyzed": 99,
+    "estimatedElo": 1830,
+    "file": "jang_kyung_sik.json",
+    "source": "builtin"
+  },
+  {
+    "id": "builtin_jang_seo_jun",
+    "name": "Jang Seo Jun",
+    "description": "공격적인 압박 · 적극적인 기물 교환 · 견고한 캐슬링 수비 스타일",
+    "targetPlayer": "Jang Seo Jun",
+    "gamesAnalyzed": 50,
+    "estimatedElo": 1350,
+    "file": "jang_seo_jun.json",
+    "source": "builtin"
+  },
+  {
+    "id": "builtin_jang_yun_seo",
+    "name": "Jang Yun Seo",
+    "description": "공격적인 압박 · 적극적인 기물 교환 · 견고한 캐슬링 수비 스타일",
+    "targetPlayer": "Jang Yun Seo",
+    "gamesAnalyzed": 44,
+    "estimatedElo": 1350,
+    "file": "jang_yun_seo.json",
+    "source": "builtin"
+  },
+  {
+    "id": "builtin_je_ji_woo",
+    "name": "Je Ji Woo",
+    "description": "공격적인 압박 · 퀸을 살려두는 복잡한 싸움 선호 · 적극적인 기물 교환 스타일",
+    "targetPlayer": "Je Ji Woo",
+    "gamesAnalyzed": 78,
+    "estimatedElo": 1729,
+    "file": "je_ji_woo.json",
+    "source": "builtin"
+  },
+  {
+    "id": "builtin_jeong_ha_jun",
+    "name": "Jeong Ha Jun",
+    "description": "공격적인 압박 · 퀸을 살려두는 복잡한 싸움 선호 · 적극적인 기물 교환 스타일",
+    "targetPlayer": "Jeong Ha Jun",
+    "gamesAnalyzed": 28,
+    "estimatedElo": 1350,
+    "file": "jeong_ha_jun.json",
+    "source": "builtin"
+  },
+  {
+    "id": "builtin_jeong_mi_suk",
+    "name": "Jeong Mi Suk",
+    "description": "공격적인 압박 · 적극적인 기물 교환 · 견고한 캐슬링 수비 스타일",
+    "targetPlayer": "Jeong Mi Suk",
+    "gamesAnalyzed": 41,
+    "estimatedElo": 1350,
+    "file": "jeong_mi_suk.json",
+    "source": "builtin"
+  },
+  {
+    "id": "builtin_jeong_yeon_woo",
+    "name": "Jeong Yeon Woo",
+    "description": "공격적인 압박 · 적극적인 기물 교환 · 날카로운 전술 성향 스타일",
+    "targetPlayer": "Jeong Yeon Woo",
+    "gamesAnalyzed": 42,
+    "estimatedElo": 1350,
+    "file": "jeong_yeon_woo.json",
+    "source": "builtin"
+  },
+  {
+    "id": "builtin_jin_neon",
+    "name": "Jin Neon",
+    "description": "적극적인 기물 교환 · 견고한 캐슬링 수비 스타일",
+    "targetPlayer": "Jin Neon",
+    "gamesAnalyzed": 6,
+    "estimatedElo": 1350,
+    "file": "jin_neon.json",
+    "source": "builtin"
+  },
+  {
+    "id": "builtin_jo_uk_rae",
+    "name": "Jo Uk Rae",
+    "description": "공격적인 압박 · 적극적인 기물 교환 · 견고한 캐슬링 수비 스타일",
+    "targetPlayer": "Jo Uk Rae",
+    "gamesAnalyzed": 27,
+    "estimatedElo": 1873,
+    "file": "jo_uk_rae.json",
+    "source": "builtin"
+  },
+  {
+    "id": "builtin_joi_woo_joo",
+    "name": "Joi Woo Joo",
+    "description": "공격적인 압박 · 빠른 퀸 교환·엔드게임 지향 · 적극적인 기물 교환 스타일",
+    "targetPlayer": "Joi Woo Joo",
+    "gamesAnalyzed": 33,
+    "estimatedElo": 1350,
+    "file": "joi_woo_joo.json",
+    "source": "builtin"
+  },
+  {
+    "id": "builtin_joo_e_ram",
+    "name": "Joo E Ram",
+    "description": "공격적인 압박 · 적극적인 기물 교환 · 견고한 캐슬링 수비 스타일",
+    "targetPlayer": "Joo E Ram",
+    "gamesAnalyzed": 156,
+    "estimatedElo": 1350,
+    "file": "joo_e_ram.json",
+    "source": "builtin"
+  },
+  {
+    "id": "builtin_jun_sang_hui",
+    "name": "Jun Sang Hui",
+    "description": "공격적인 압박 · 적극적인 기물 교환 · 견고한 캐슬링 수비 스타일",
+    "targetPlayer": "Jun Sang Hui",
+    "gamesAnalyzed": 66,
+    "estimatedElo": 1350,
+    "file": "jun_sang_hui.json",
+    "source": "builtin"
+  },
+  {
+    "id": "builtin_jung_ian",
+    "name": "Jung Ian",
+    "description": "공격적인 압박 · 적극적인 기물 교환 · 견고한 캐슬링 수비 스타일",
+    "targetPlayer": "Jung Ian",
+    "gamesAnalyzed": 13,
+    "estimatedElo": 1350,
+    "file": "jung_ian.json",
+    "source": "builtin"
+  },
+  {
+    "id": "builtin_jung_in_je",
+    "name": "Jung In Je",
+    "description": "공격적인 압박 · 적극적인 기물 교환 · 견고한 캐슬링 수비 스타일",
+    "targetPlayer": "Jung In Je",
+    "gamesAnalyzed": 95,
+    "estimatedElo": 1745,
+    "file": "jung_in_je.json",
+    "source": "builtin"
+  },
+  {
+    "id": "builtin_jung_jin_uk",
+    "name": "Jung Jin Uk",
+    "description": "공격적인 압박 · 적극적인 기물 교환 · 견고한 캐슬링 수비 스타일",
+    "targetPlayer": "Jung Jin Uk",
+    "gamesAnalyzed": 26,
+    "estimatedElo": 1350,
+    "file": "jung_jin_uk.json",
+    "source": "builtin"
+  },
+  {
+    "id": "builtin_jung_jin_woo",
+    "name": "Jung Jin Woo",
+    "description": "공격적인 압박 · 적극적인 기물 교환 · 견고한 캐슬링 수비 스타일",
+    "targetPlayer": "Jung Jin Woo",
+    "gamesAnalyzed": 169,
+    "estimatedElo": 1350,
+    "file": "jung_jin_woo.json",
+    "source": "builtin"
+  },
+  {
+    "id": "builtin_jung_min_jo",
+    "name": "Jung Min Jo",
+    "description": "적극적인 기물 교환 스타일",
+    "targetPlayer": "Jung Min Jo",
+    "gamesAnalyzed": 23,
+    "estimatedElo": 1350,
+    "file": "jung_min_jo.json",
+    "source": "builtin"
+  },
+  {
+    "id": "builtin_jung_min_ju",
+    "name": "Jung Min Ju",
+    "description": "공격적인 압박 · 적극적인 기물 교환 · 견고한 캐슬링 수비 스타일",
+    "targetPlayer": "Jung Min Ju",
+    "gamesAnalyzed": 51,
+    "estimatedElo": 1350,
+    "file": "jung_min_ju.json",
+    "source": "builtin"
+  },
+  {
+    "id": "builtin_kan_egor",
+    "name": "Kan Egor",
+    "description": "공격적인 압박 · 적극적인 기물 교환 · 견고한 캐슬링 수비 스타일",
+    "targetPlayer": "Kan Egor",
+    "gamesAnalyzed": 31,
+    "estimatedElo": 1350,
+    "file": "kan_egor.json",
+    "source": "builtin"
+  },
+  {
+    "id": "builtin_kang_dong_yoon",
+    "name": "Kang Dong Yoon",
+    "description": "공격적인 압박 · 적극적인 기물 교환 · 견고한 캐슬링 수비 스타일",
+    "targetPlayer": "Kang Dong Yoon",
+    "gamesAnalyzed": 108,
+    "estimatedElo": 1350,
+    "file": "kang_dong_yoon.json",
+    "source": "builtin"
+  },
+  {
+    "id": "builtin_kang_han_seul",
+    "name": "Kang Han Seul",
+    "description": "공격적인 압박 · 적극적인 기물 교환 · 견고한 캐슬링 수비 스타일",
+    "targetPlayer": "Kang Han Seul",
+    "gamesAnalyzed": 86,
+    "estimatedElo": 1350,
+    "file": "kang_han_seul.json",
+    "source": "builtin"
+  },
+  {
+    "id": "builtin_kang_ji_in",
+    "name": "Kang Ji In",
+    "description": "공격적인 압박 · 적극적인 기물 교환 · 견고한 캐슬링 수비 스타일",
+    "targetPlayer": "Kang Ji In",
+    "gamesAnalyzed": 65,
+    "estimatedElo": 1350,
+    "file": "kang_ji_in.json",
+    "source": "builtin"
+  },
+  {
+    "id": "builtin_kang_so_hyun",
+    "name": "Kang So Hyun",
+    "description": "공격적인 압박 · 적극적인 기물 교환 · 견고한 캐슬링 수비 스타일",
+    "targetPlayer": "Kang So Hyun",
+    "gamesAnalyzed": 118,
+    "estimatedElo": 1707,
+    "file": "kang_so_hyun.json",
+    "source": "builtin"
+  },
+  {
+    "id": "builtin_kang_tae_hyung",
+    "name": "Kang Tae Hyung",
+    "description": "적극적인 기물 교환 · 견고한 캐슬링 수비 스타일",
+    "targetPlayer": "Kang Tae Hyung",
+    "gamesAnalyzed": 63,
+    "estimatedElo": 1798,
+    "file": "kang_tae_hyung.json",
+    "source": "builtin"
+  },
+  {
+    "id": "builtin_karimov",
+    "name": "Karimov",
+    "description": "공격적인 압박 · 적극적인 기물 교환 · 견고한 캐슬링 수비 스타일",
+    "targetPlayer": "Karimov",
+    "gamesAnalyzed": 27,
+    "estimatedElo": 1885,
+    "file": "karimov.json",
+    "source": "builtin"
+  },
+  {
+    "id": "builtin_khan_anastasiia",
+    "name": "Khan Anastasiia",
+    "description": "공격적인 압박 · 적극적인 기물 교환 · 견고한 캐슬링 수비 스타일",
+    "targetPlayer": "Khan Anastasiia",
+    "gamesAnalyzed": 69,
+    "estimatedElo": 1837,
+    "file": "khan_anastasiia.json",
+    "source": "builtin"
+  },
+  {
+    "id": "builtin_khegai",
+    "name": "Khegai",
+    "description": "공격적인 압박 · 빠른 퀸 교환·엔드게임 지향 · 적극적인 기물 교환 스타일",
+    "targetPlayer": "Khegai",
+    "gamesAnalyzed": 14,
+    "estimatedElo": 1350,
+    "file": "khegai.json",
+    "source": "builtin"
+  },
+  {
+    "id": "builtin_khvan_viacheslav",
+    "name": "Khvan Viacheslav",
+    "description": "공격적인 압박 · 적극적인 기물 교환 · 견고한 캐슬링 수비 스타일",
+    "targetPlayer": "Khvan Viacheslav",
+    "gamesAnalyzed": 21,
+    "estimatedElo": 1350,
+    "file": "khvan_viacheslav.json",
+    "source": "builtin"
+  },
+  {
+    "id": "builtin_kim_andrey",
+    "name": "Kim Andrey",
+    "description": "공격적인 압박 · 적극적인 기물 교환 · 견고한 캐슬링 수비 스타일",
+    "targetPlayer": "Kim Andrey",
+    "gamesAnalyzed": 112,
+    "estimatedElo": 1873,
+    "file": "kim_andrey.json",
+    "source": "builtin"
+  },
+  {
+    "id": "builtin_kim_chang_hoon",
+    "name": "Kim Chang Hoon",
+    "description": "공격적인 압박 · 퀸을 살려두는 복잡한 싸움 선호 · 적극적인 기물 교환 스타일",
+    "targetPlayer": "Kim Chang Hoon",
+    "gamesAnalyzed": 257,
+    "estimatedElo": 1845,
+    "file": "kim_chang_hoon.json",
+    "source": "builtin"
+  },
+  {
+    "id": "builtin_kim_da_won",
+    "name": "Kim Da Won",
+    "description": "적극적인 기물 교환 · 견고한 캐슬링 수비 스타일",
+    "targetPlayer": "Kim Da Won",
+    "gamesAnalyzed": 22,
+    "estimatedElo": 1350,
+    "file": "kim_da_won.json",
+    "source": "builtin"
+  },
+  {
+    "id": "builtin_kim_dae_il",
+    "name": "Kim Dae Il",
+    "description": "적극적인 기물 교환 · 견고한 캐슬링 수비 스타일",
+    "targetPlayer": "Kim Dae Il",
+    "gamesAnalyzed": 46,
+    "estimatedElo": 1690,
+    "file": "kim_dae_il.json",
+    "source": "builtin"
+  },
+  {
+    "id": "builtin_kim_do_hun",
+    "name": "Kim Do Hun",
+    "description": "공격적인 압박 · 퀸을 살려두는 복잡한 싸움 선호 · 적극적인 기물 교환 스타일",
+    "targetPlayer": "Kim Do Hun",
+    "gamesAnalyzed": 31,
+    "estimatedElo": 1350,
+    "file": "kim_do_hun.json",
+    "source": "builtin"
+  },
+  {
+    "id": "builtin_kim_do_kyeong",
+    "name": "Kim Do Kyeong",
+    "description": "공격적인 압박 · 적극적인 기물 교환 · 견고한 캐슬링 수비 스타일",
+    "targetPlayer": "Kim Do Kyeong",
+    "gamesAnalyzed": 99,
+    "estimatedElo": 1350,
+    "file": "kim_do_kyeong.json",
+    "source": "builtin"
+  },
+  {
+    "id": "builtin_kim_do_yeon",
+    "name": "Kim Do Yeon",
+    "description": "공격적인 압박 · 적극적인 기물 교환 · 견고한 캐슬링 수비 스타일",
+    "targetPlayer": "Kim Do Yeon",
+    "gamesAnalyzed": 167,
+    "estimatedElo": 1736,
+    "file": "kim_do_yeon.json",
+    "source": "builtin"
+  },
+  {
+    "id": "builtin_kim_do_yun",
+    "name": "Kim Do Yun",
+    "description": "공격적인 압박 · 퀸을 살려두는 복잡한 싸움 선호 · 적극적인 기물 교환 스타일",
+    "targetPlayer": "Kim Do Yun",
+    "gamesAnalyzed": 174,
+    "estimatedElo": 1687,
+    "file": "kim_do_yun.json",
+    "source": "builtin"
+  },
+  {
+    "id": "builtin_kim_dong_han",
+    "name": "Kim Dong Han",
+    "description": "공격적인 압박 · 퀸을 살려두는 복잡한 싸움 선호 · 적극적인 기물 교환 스타일",
+    "targetPlayer": "Kim Dong Han",
+    "gamesAnalyzed": 135,
+    "estimatedElo": 1743,
+    "file": "kim_dong_han.json",
+    "source": "builtin"
+  },
+  {
+    "id": "builtin_kim_e_chae",
+    "name": "Kim E Chae",
+    "description": "공격적인 압박 · 퀸을 살려두는 복잡한 싸움 선호 · 적극적인 기물 교환 스타일",
+    "targetPlayer": "Kim E Chae",
+    "gamesAnalyzed": 66,
+    "estimatedElo": 1350,
+    "file": "kim_e_chae.json",
+    "source": "builtin"
+  },
+  {
+    "id": "builtin_kim_geon_o",
+    "name": "Kim Geon O",
+    "description": "공격적인 압박 · 적극적인 기물 교환 · 견고한 캐슬링 수비 스타일",
+    "targetPlayer": "Kim Geon O",
+    "gamesAnalyzed": 82,
+    "estimatedElo": 1350,
+    "file": "kim_geon_o.json",
+    "source": "builtin"
+  },
+  {
+    "id": "builtin_kim_ha_joon",
+    "name": "Kim Ha Joon",
+    "description": "공격적인 압박 · 퀸을 살려두는 복잡한 싸움 선호 · 적극적인 기물 교환 스타일",
+    "targetPlayer": "Kim Ha Joon",
+    "gamesAnalyzed": 45,
+    "estimatedElo": 1350,
+    "file": "kim_ha_joon.json",
+    "source": "builtin"
+  },
+  {
+    "id": "builtin_kim_han_nah",
+    "name": "Kim Han Nah",
+    "description": "공격적인 압박 · 적극적인 기물 교환 · 견고한 캐슬링 수비 스타일",
+    "targetPlayer": "Kim Han Nah",
+    "gamesAnalyzed": 36,
+    "estimatedElo": 1350,
+    "file": "kim_han_nah.json",
+    "source": "builtin"
+  },
+  {
+    "id": "builtin_kim_hee_you",
+    "name": "Kim Hee You",
+    "description": "공격적인 압박 · 적극적인 기물 교환 · 견고한 캐슬링 수비 스타일",
+    "targetPlayer": "Kim Hee You",
+    "gamesAnalyzed": 102,
+    "estimatedElo": 1350,
+    "file": "kim_hee_you.json",
+    "source": "builtin"
+  },
+  {
+    "id": "builtin_kim_herrie",
+    "name": "Kim Herrie",
+    "description": "공격적인 압박 · 적극적인 기물 교환 · 견고한 캐슬링 수비 스타일",
+    "targetPlayer": "Kim Herrie",
+    "gamesAnalyzed": 44,
+    "estimatedElo": 1350,
+    "file": "kim_herrie.json",
+    "source": "builtin"
+  },
+  {
+    "id": "builtin_kim_hyo_young",
+    "name": "Kim Hyo Young",
+    "description": "공격적인 압박 · 적극적인 기물 교환 · 견고한 캐슬링 수비 스타일",
+    "targetPlayer": "Kim Hyo Young",
+    "gamesAnalyzed": 65,
+    "estimatedElo": 1350,
+    "file": "kim_hyo_young.json",
+    "source": "builtin"
+  },
+  {
+    "id": "builtin_kim_hyung_joon",
+    "name": "Kim Hyung Joon",
+    "description": "공격적인 압박 · 적극적인 기물 교환 · 견고한 캐슬링 수비 스타일",
+    "targetPlayer": "Kim Hyung Joon",
+    "gamesAnalyzed": 58,
+    "estimatedElo": 1350,
+    "file": "kim_hyung_joon.json",
+    "source": "builtin"
+  },
+  {
+    "id": "builtin_kim_in_guh",
+    "name": "Kim In Guh",
+    "description": "공격적인 압박 · 적극적인 기물 교환 · 견고한 캐슬링 수비 스타일",
+    "targetPlayer": "Kim In Guh",
+    "gamesAnalyzed": 314,
+    "estimatedElo": 1873,
+    "file": "kim_in_guh.json",
+    "source": "builtin"
+  },
+  {
+    "id": "builtin_kim_jae_ha",
+    "name": "Kim Jae Ha",
+    "description": "공격적인 압박 · 적극적인 기물 교환 · 견고한 캐슬링 수비 스타일",
+    "targetPlayer": "Kim Jae Ha",
+    "gamesAnalyzed": 87,
+    "estimatedElo": 1660,
+    "file": "kim_jae_ha.json",
+    "source": "builtin"
+  },
+  {
+    "id": "builtin_kim_jae_yun",
+    "name": "Kim Jae Yun",
+    "description": "공격적인 압박 · 적극적인 기물 교환 · 견고한 캐슬링 수비 스타일",
+    "targetPlayer": "Kim Jae Yun",
+    "gamesAnalyzed": 53,
+    "estimatedElo": 1350,
+    "file": "kim_jae_yun.json",
+    "source": "builtin"
+  },
+  {
+    "id": "builtin_kim_ji_hwan",
+    "name": "Kim Ji Hwan",
+    "description": "공격적인 압박 · 적극적인 기물 교환 · 견고한 캐슬링 수비 스타일",
+    "targetPlayer": "Kim Ji Hwan",
+    "gamesAnalyzed": 223,
+    "estimatedElo": 1350,
+    "file": "kim_ji_hwan.json",
+    "source": "builtin"
+  },
+  {
+    "id": "builtin_kim_ji_won",
+    "name": "Kim Ji Won",
+    "description": "공격적인 압박 · 적극적인 기물 교환 · 견고한 캐슬링 수비 스타일",
+    "targetPlayer": "Kim Ji Won",
+    "gamesAnalyzed": 42,
+    "estimatedElo": 1350,
+    "file": "kim_ji_won.json",
+    "source": "builtin"
+  },
+  {
+    "id": "builtin_kim_ji_yoon",
+    "name": "Kim Ji Yoon",
+    "description": "공격적인 압박 · 적극적인 기물 교환 스타일",
+    "targetPlayer": "Kim Ji Yoon",
+    "gamesAnalyzed": 60,
+    "estimatedElo": 1350,
+    "file": "kim_ji_yoon.json",
+    "source": "builtin"
+  },
+  {
+    "id": "builtin_kim_jin_soo",
+    "name": "Kim Jin Soo",
+    "description": "공격적인 압박 · 퀸을 살려두는 복잡한 싸움 선호 · 적극적인 기물 교환 스타일",
+    "targetPlayer": "Kim Jin Soo",
+    "gamesAnalyzed": 138,
+    "estimatedElo": 2016,
+    "file": "kim_jin_soo.json",
+    "source": "builtin"
+  },
+  {
+    "id": "builtin_kim_joo_yeon",
+    "name": "Kim Joo Yeon",
+    "description": "공격적인 압박 · 적극적인 기물 교환 · 견고한 캐슬링 수비 스타일",
+    "targetPlayer": "Kim Joo Yeon",
+    "gamesAnalyzed": 199,
+    "estimatedElo": 1840,
+    "file": "kim_joo_yeon.json",
+    "source": "builtin"
+  },
+  {
+    "id": "builtin_kim_joon_yeob",
+    "name": "Kim Joon Yeob",
+    "description": "공격적인 압박 · 빠른 퀸 교환·엔드게임 지향 · 적극적인 기물 교환 스타일",
+    "targetPlayer": "Kim Joon Yeob",
+    "gamesAnalyzed": 11,
+    "estimatedElo": 1350,
+    "file": "kim_joon_yeob.json",
+    "source": "builtin"
+  },
+  {
+    "id": "builtin_kim_june_sun",
+    "name": "Kim June Sun",
+    "description": "공격적인 압박 · 적극적인 기물 교환 · 견고한 캐슬링 수비 스타일",
+    "targetPlayer": "Kim June Sun",
+    "gamesAnalyzed": 162,
+    "estimatedElo": 1350,
+    "file": "kim_june_sun.json",
+    "source": "builtin"
+  },
+  {
+    "id": "builtin_kim_keon_woo",
+    "name": "Kim Keon Woo",
+    "description": "공격적인 압박 · 적극적인 기물 교환 · 견고한 캐슬링 수비 스타일",
+    "targetPlayer": "Kim Keon Woo",
+    "gamesAnalyzed": 112,
+    "estimatedElo": 1685,
+    "file": "kim_keon_woo.json",
+    "source": "builtin"
+  },
+  {
+    "id": "builtin_kim_kun_hoo",
+    "name": "Kim Kun Hoo",
+    "description": "공격적인 압박 · 퀸을 살려두는 복잡한 싸움 선호 · 적극적인 기물 교환 스타일",
+    "targetPlayer": "Kim Kun Hoo",
+    "gamesAnalyzed": 45,
+    "estimatedElo": 1730,
+    "file": "kim_kun_hoo.json",
+    "source": "builtin"
+  },
+  {
+    "id": "builtin_kim_kwan_soo",
+    "name": "Kim Kwan Soo",
+    "description": "공격적인 압박 · 적극적인 기물 교환 · 날카로운 전술 성향 스타일",
+    "targetPlayer": "Kim Kwan Soo",
+    "gamesAnalyzed": 26,
+    "estimatedElo": 1350,
+    "file": "kim_kwan_soo.json",
+    "source": "builtin"
+  },
+  {
+    "id": "builtin_kim_min_ho",
+    "name": "Kim Min Ho",
+    "description": "공격적인 압박 · 퀸을 살려두는 복잡한 싸움 선호 · 적극적인 기물 교환 스타일",
+    "targetPlayer": "Kim Min Ho",
+    "gamesAnalyzed": 105,
+    "estimatedElo": 1830,
+    "file": "kim_min_ho.json",
+    "source": "builtin"
+  },
+  {
+    "id": "builtin_kim_min_jae",
+    "name": "Kim Min Jae",
+    "description": "공격적인 압박 · 적극적인 기물 교환 · 견고한 캐슬링 수비 스타일",
+    "targetPlayer": "Kim Min Jae",
+    "gamesAnalyzed": 41,
+    "estimatedElo": 1350,
+    "file": "kim_min_jae.json",
+    "source": "builtin"
+  },
+  {
+    "id": "builtin_kim_min_seok",
+    "name": "Kim Min Seok",
+    "description": "공격적인 압박 · 적극적인 기물 교환 · 견고한 캐슬링 수비 스타일",
+    "targetPlayer": "Kim Min Seok",
+    "gamesAnalyzed": 24,
+    "estimatedElo": 1690,
+    "file": "kim_min_seok.json",
+    "source": "builtin"
+  },
+  {
+    "id": "builtin_kim_min_woo",
+    "name": "Kim Min Woo",
+    "description": "공격적인 압박 · 적극적인 기물 교환 · 견고한 캐슬링 수비 스타일",
+    "targetPlayer": "Kim Min Woo",
+    "gamesAnalyzed": 30,
+    "estimatedElo": 1350,
+    "file": "kim_min_woo.json",
+    "source": "builtin"
+  },
+  {
+    "id": "builtin_kim_na_yoon",
+    "name": "Kim Na Yoon",
+    "description": "공격적인 압박 · 퀸을 살려두는 복잡한 싸움 선호 · 적극적인 기물 교환 스타일",
+    "targetPlayer": "Kim Na Yoon",
+    "gamesAnalyzed": 207,
+    "estimatedElo": 1641,
+    "file": "kim_na_yoon.json",
+    "source": "builtin"
+  },
+  {
+    "id": "builtin_kim_ria",
+    "name": "Kim Ria",
+    "description": "공격적인 압박 · 적극적인 기물 교환 · 견고한 캐슬링 수비 스타일",
+    "targetPlayer": "Kim Ria",
+    "gamesAnalyzed": 304,
+    "estimatedElo": 1630,
+    "file": "kim_ria.json",
+    "source": "builtin"
+  },
+  {
+    "id": "builtin_kim_rian",
+    "name": "Kim Rian",
+    "description": "공격적인 압박 · 적극적인 기물 교환 스타일",
+    "targetPlayer": "Kim Rian",
+    "gamesAnalyzed": 218,
+    "estimatedElo": 1350,
+    "file": "kim_rian.json",
+    "source": "builtin"
+  },
+  {
+    "id": "builtin_kim_ro_won",
+    "name": "Kim Ro Won",
+    "description": "퀸을 살려두는 복잡한 싸움 선호 · 적극적인 기물 교환 · 날카로운 전술 성향 스타일",
+    "targetPlayer": "Kim Ro Won",
+    "gamesAnalyzed": 10,
+    "estimatedElo": 1350,
+    "file": "kim_ro_won.json",
+    "source": "builtin"
+  },
+  {
+    "id": "builtin_kim_sa_rang",
+    "name": "Kim Sa Rang",
+    "description": "공격적인 압박 · 퀸을 살려두는 복잡한 싸움 선호 · 적극적인 기물 교환 스타일",
+    "targetPlayer": "Kim Sa Rang",
+    "gamesAnalyzed": 187,
+    "estimatedElo": 1727,
+    "file": "kim_sa_rang.json",
+    "source": "builtin"
+  },
+  {
+    "id": "builtin_kim_sae_byeok",
+    "name": "Kim Sae Byeok",
+    "description": "공격적인 압박 · 퀸을 살려두는 복잡한 싸움 선호 · 적극적인 기물 교환 스타일",
+    "targetPlayer": "Kim Sae Byeok",
+    "gamesAnalyzed": 122,
+    "estimatedElo": 1960,
+    "file": "kim_sae_byeok.json",
+    "source": "builtin"
+  },
+  {
+    "id": "builtin_kim_seung_tae",
+    "name": "Kim Seung Tae",
+    "description": "공격적인 압박 · 빠른 퀸 교환·엔드게임 지향 · 적극적인 기물 교환 스타일",
+    "targetPlayer": "Kim Seung Tae",
+    "gamesAnalyzed": 30,
+    "estimatedElo": 1350,
+    "file": "kim_seung_tae.json",
+    "source": "builtin"
+  },
+  {
+    "id": "builtin_kim_si_won",
+    "name": "Kim Si Won",
+    "description": "공격적인 압박 · 적극적인 기물 교환 · 견고한 캐슬링 수비 스타일",
+    "targetPlayer": "Kim Si Won",
+    "gamesAnalyzed": 44,
+    "estimatedElo": 1350,
+    "file": "kim_si_won.json",
+    "source": "builtin"
+  },
+  {
+    "id": "builtin_kim_sung_min",
+    "name": "Kim Sung Min",
+    "description": "공격적인 압박 · 적극적인 기물 교환 · 견고한 캐슬링 수비 스타일",
+    "targetPlayer": "Kim Sung Min",
+    "gamesAnalyzed": 100,
+    "estimatedElo": 1350,
+    "file": "kim_sung_min.json",
+    "source": "builtin"
+  },
+  {
+    "id": "builtin_kim_tae_gyeong",
+    "name": "Kim Tae Gyeong",
+    "description": "공격적인 압박 · 적극적인 기물 교환 · 견고한 캐슬링 수비 스타일",
+    "targetPlayer": "Kim Tae Gyeong",
+    "gamesAnalyzed": 80,
+    "estimatedElo": 1350,
+    "file": "kim_tae_gyeong.json",
+    "source": "builtin"
+  },
+  {
+    "id": "builtin_kim_tae_woo",
+    "name": "Kim Tae Woo",
+    "description": "공격적인 압박 · 적극적인 기물 교환 · 견고한 캐슬링 수비 스타일",
+    "targetPlayer": "Kim Tae Woo",
+    "gamesAnalyzed": 123,
+    "estimatedElo": 1699,
+    "file": "kim_tae_woo.json",
+    "source": "builtin"
+  },
+  {
+    "id": "builtin_kim_tae_woo_2002",
+    "name": "Kim Tae Woo 2002",
+    "description": "공격적인 압박 · 퀸을 살려두는 복잡한 싸움 선호 · 적극적인 기물 교환 스타일",
+    "targetPlayer": "Kim Tae Woo",
+    "gamesAnalyzed": 142,
+    "estimatedElo": 1870,
+    "file": "kim_tae_woo_2002.json",
+    "source": "builtin"
+  },
+  {
+    "id": "builtin_kim_tae_woo_2006",
+    "name": "Kim Tae Woo 2006",
+    "description": "공격적인 압박 · 적극적인 기물 교환 · 견고한 캐슬링 수비 스타일",
+    "targetPlayer": "Kim Tae Woo",
+    "gamesAnalyzed": 21,
+    "estimatedElo": 1350,
+    "file": "kim_tae_woo_2006.json",
+    "source": "builtin"
+  },
+  {
+    "id": "builtin_kim_vladisan",
+    "name": "Kim Vladisan",
+    "description": "적극적인 기물 교환 · 견고한 캐슬링 수비 스타일",
+    "targetPlayer": "Kim Vladisan",
+    "gamesAnalyzed": 6,
+    "estimatedElo": 1350,
+    "file": "kim_vladisan.json",
+    "source": "builtin"
+  },
+  {
+    "id": "builtin_kim_ye_geon",
+    "name": "Kim Ye Geon",
+    "description": "공격적인 압박 · 퀸을 살려두는 복잡한 싸움 선호 · 적극적인 기물 교환 스타일",
+    "targetPlayer": "Kim Ye Geon",
+    "gamesAnalyzed": 219,
+    "estimatedElo": 1782,
+    "file": "kim_ye_geon.json",
+    "source": "builtin"
+  },
+  {
+    "id": "builtin_kim_ye_jun",
+    "name": "Kim Ye Jun",
+    "description": "공격적인 압박 · 적극적인 기물 교환 · 견고한 캐슬링 수비 스타일",
+    "targetPlayer": "Kim Ye Jun",
+    "gamesAnalyzed": 187,
+    "estimatedElo": 1615,
+    "file": "kim_ye_jun.json",
+    "source": "builtin"
+  },
+  {
+    "id": "builtin_kim_yong_tae",
+    "name": "Kim Yong Tae",
+    "description": "퀸을 살려두는 복잡한 싸움 선호 · 적극적인 기물 교환 · 견고한 캐슬링 수비 스타일",
+    "targetPlayer": "Kim Yong Tae",
+    "gamesAnalyzed": 124,
+    "estimatedElo": 1822,
+    "file": "kim_yong_tae.json",
+    "source": "builtin"
+  },
+  {
+    "id": "builtin_kim_yu_bin",
+    "name": "Kim Yu Bin",
+    "description": "공격적인 압박 · 적극적인 기물 교환 · 견고한 캐슬링 수비 스타일",
+    "targetPlayer": "Kim Yu Bin",
+    "gamesAnalyzed": 191,
+    "estimatedElo": 2023,
+    "file": "kim_yu_bin.json",
+    "source": "builtin"
+  },
+  {
+    "id": "builtin_kim_yu_bin_2004",
+    "name": "Kim Yu Bin 2004",
+    "description": "공격적인 압박 · 적극적인 기물 교환 · 견고한 캐슬링 수비 스타일",
+    "targetPlayer": "Kim Yu Bin",
+    "gamesAnalyzed": 282,
+    "estimatedElo": 1680,
+    "file": "kim_yu_bin_2004.json",
+    "source": "builtin"
+  },
+  {
+    "id": "builtin_kim_yun_seo",
+    "name": "Kim Yun Seo",
+    "description": "공격적인 압박 · 퀸을 살려두는 복잡한 싸움 선호 · 적극적인 기물 교환 스타일",
+    "targetPlayer": "Kim Yun Seo",
+    "gamesAnalyzed": 126,
+    "estimatedElo": 1930,
+    "file": "kim_yun_seo.json",
+    "source": "builtin"
+  },
+  {
+    "id": "builtin_koo_jae_cheon",
+    "name": "Koo Jae Cheon",
+    "description": "공격적인 압박 · 적극적인 기물 교환 · 견고한 캐슬링 수비 스타일",
+    "targetPlayer": "Koo Jae Cheon",
+    "gamesAnalyzed": 20,
+    "estimatedElo": 1350,
+    "file": "koo_jae_cheon.json",
+    "source": "builtin"
+  },
+  {
+    "id": "builtin_koo_min_jun",
+    "name": "Koo Min Jun",
+    "description": "공격적인 압박 · 적극적인 기물 교환 · 견고한 캐슬링 수비 스타일",
+    "targetPlayer": "Koo Min Jun",
+    "gamesAnalyzed": 348,
+    "estimatedElo": 1960,
+    "file": "koo_min_jun.json",
+    "source": "builtin"
+  },
+  {
+    "id": "builtin_ku_ja_yun",
+    "name": "Ku Ja Yun",
+    "description": "공격적인 압박 · 적극적인 기물 교환 스타일",
+    "targetPlayer": "Ku Ja Yun",
+    "gamesAnalyzed": 19,
+    "estimatedElo": 1350,
+    "file": "ku_ja_yun.json",
+    "source": "builtin"
+  },
+  {
+    "id": "builtin_kwak_jeong_hwan",
+    "name": "Kwak Jeong Hwan",
+    "description": "공격적인 압박 · 적극적인 기물 교환 · 견고한 캐슬링 수비 스타일",
+    "targetPlayer": "Kwak Jeong Hwan",
+    "gamesAnalyzed": 22,
+    "estimatedElo": 1350,
+    "file": "kwak_jeong_hwan.json",
+    "source": "builtin"
+  },
+  {
+    "id": "builtin_kwak_joo_hwan",
+    "name": "Kwak Joo Hwan",
+    "description": "공격적인 압박 · 퀸을 살려두는 복잡한 싸움 선호 · 적극적인 기물 교환 스타일",
+    "targetPlayer": "Kwak Joo Hwan",
+    "gamesAnalyzed": 90,
+    "estimatedElo": 1755,
+    "file": "kwak_joo_hwan.json",
+    "source": "builtin"
+  },
+  {
+    "id": "builtin_kwon_se_hyun",
+    "name": "Kwon Se Hyun",
+    "description": "공격적인 압박 · 퀸을 살려두는 복잡한 싸움 선호 · 적극적인 기물 교환 스타일",
+    "targetPlayer": "Kwon Se Hyun",
+    "gamesAnalyzed": 706,
+    "estimatedElo": 2196,
+    "file": "kwon_se_hyun.json",
+    "source": "builtin"
+  },
+  {
+    "id": "builtin_kwun_min_hyeok",
+    "name": "Kwun Min Hyeok",
+    "description": "공격적인 압박 · 적극적인 기물 교환 · 견고한 캐슬링 수비 스타일",
+    "targetPlayer": "Kwun Min Hyeok",
+    "gamesAnalyzed": 21,
+    "estimatedElo": 1350,
+    "file": "kwun_min_hyeok.json",
+    "source": "builtin"
+  },
+  {
+    "id": "builtin_kyun_sung_min",
+    "name": "Kyun Sung Min",
+    "description": "공격적인 압박 · 적극적인 기물 교환 · 견고한 캐슬링 수비 스타일",
+    "targetPlayer": "Kyun Sung Min",
+    "gamesAnalyzed": 35,
+    "estimatedElo": 1645,
+    "file": "kyun_sung_min.json",
+    "source": "builtin"
+  },
+  {
+    "id": "builtin_le_minh_nhat",
+    "name": "Le Minh Nhat",
+    "description": "공격적인 압박 · 퀸을 살려두는 복잡한 싸움 선호 · 적극적인 기물 교환 스타일",
+    "targetPlayer": "Le Minh Nhat",
+    "gamesAnalyzed": 34,
+    "estimatedElo": 1970,
+    "file": "le_minh_nhat.json",
+    "source": "builtin"
+  },
+  {
+    "id": "builtin_lee_ain",
+    "name": "Lee Ain",
+    "description": "공격적인 압박 · 퀸을 살려두는 복잡한 싸움 선호 · 적극적인 기물 교환 스타일",
+    "targetPlayer": "Lee Ain",
+    "gamesAnalyzed": 81,
+    "estimatedElo": 1767,
+    "file": "lee_ain.json",
+    "source": "builtin"
+  },
+  {
+    "id": "builtin_lee_chan",
+    "name": "Lee Chan",
+    "description": "공격적인 압박 · 적극적인 기물 교환 · 견고한 캐슬링 수비 스타일",
+    "targetPlayer": "Lee Chan",
+    "gamesAnalyzed": 18,
+    "estimatedElo": 1350,
+    "file": "lee_chan.json",
+    "source": "builtin"
+  },
+  {
+    "id": "builtin_lee_chase",
+    "name": "Lee Chase",
+    "description": "공격적인 압박 · 적극적인 기물 교환 · 견고한 캐슬링 수비 스타일",
+    "targetPlayer": "Lee Chase",
+    "gamesAnalyzed": 59,
+    "estimatedElo": 1350,
+    "file": "lee_chase.json",
+    "source": "builtin"
+  },
+  {
+    "id": "builtin_lee_david",
+    "name": "Lee David",
+    "description": "공격적인 압박 · 적극적인 기물 교환 · 견고한 캐슬링 수비 스타일",
+    "targetPlayer": "Lee David",
+    "gamesAnalyzed": 47,
+    "estimatedElo": 1644,
+    "file": "lee_david.json",
+    "source": "builtin"
+  },
+  {
+    "id": "builtin_lee_do_yun",
+    "name": "Lee Do Yun",
+    "description": "공격적인 압박 · 적극적인 기물 교환 · 견고한 캐슬링 수비 스타일",
+    "targetPlayer": "Lee Do Yun",
+    "gamesAnalyzed": 34,
+    "estimatedElo": 1350,
+    "file": "lee_do_yun.json",
+    "source": "builtin"
+  },
+  {
+    "id": "builtin_lee_dong_hoon",
+    "name": "Lee Dong Hoon",
+    "description": "퀸을 살려두는 복잡한 싸움 선호 · 적극적인 기물 교환 · 견고한 캐슬링 수비 스타일",
+    "targetPlayer": "Lee Dong Hoon",
+    "gamesAnalyzed": 71,
+    "estimatedElo": 1350,
+    "file": "lee_dong_hoon.json",
+    "source": "builtin"
+  },
+  {
+    "id": "builtin_lee_dong_hyun",
+    "name": "Lee Dong Hyun",
+    "description": "공격적인 압박 · 퀸을 살려두는 복잡한 싸움 선호 · 적극적인 기물 교환 스타일",
+    "targetPlayer": "Lee Dong Hyun",
+    "gamesAnalyzed": 77,
+    "estimatedElo": 1665,
+    "file": "lee_dong_hyun.json",
+    "source": "builtin"
+  },
+  {
+    "id": "builtin_lee_dong_seob",
+    "name": "Lee Dong Seob",
+    "description": "공격적인 압박 · 퀸을 살려두는 복잡한 싸움 선호 · 적극적인 기물 교환 스타일",
+    "targetPlayer": "Lee Dong Seob",
+    "gamesAnalyzed": 85,
+    "estimatedElo": 1720,
+    "file": "lee_dong_seob.json",
+    "source": "builtin"
+  },
+  {
+    "id": "builtin_lee_eo_ram",
+    "name": "Lee Eo Ram",
+    "description": "공격적인 압박 · 퀸을 살려두는 복잡한 싸움 선호 · 적극적인 기물 교환 스타일",
+    "targetPlayer": "Lee Eo Ram",
+    "gamesAnalyzed": 163,
+    "estimatedElo": 1835,
+    "file": "lee_eo_ram.json",
+    "source": "builtin"
+  },
+  {
+    "id": "builtin_lee_gyu_yeon",
+    "name": "Lee Gyu Yeon",
+    "description": "공격적인 압박 · 적극적인 기물 교환 · 견고한 캐슬링 수비 스타일",
+    "targetPlayer": "Lee Gyu Yeon",
+    "gamesAnalyzed": 57,
+    "estimatedElo": 1737,
+    "file": "lee_gyu_yeon.json",
+    "source": "builtin"
+  },
+  {
+    "id": "builtin_lee_jae_myung",
+    "name": "Lee Jae Myung",
+    "description": "공격적인 압박 · 적극적인 기물 교환 · 견고한 캐슬링 수비 스타일",
+    "targetPlayer": "Lee Jae Myung",
+    "gamesAnalyzed": 30,
+    "estimatedElo": 1350,
+    "file": "lee_jae_myung.json",
+    "source": "builtin"
+  },
+  {
+    "id": "builtin_lee_ji_woo",
+    "name": "Lee Ji Woo",
+    "description": "공격적인 압박 · 적극적인 기물 교환 · 견고한 캐슬링 수비 스타일",
+    "targetPlayer": "Lee Ji Woo",
+    "gamesAnalyzed": 266,
+    "estimatedElo": 1964,
+    "file": "lee_ji_woo.json",
+    "source": "builtin"
+  },
+  {
+    "id": "builtin_lee_jian",
+    "name": "Lee Jian",
+    "description": "공격적인 압박 · 적극적인 기물 교환 · 견고한 캐슬링 수비 스타일",
+    "targetPlayer": "Lee Jian",
+    "gamesAnalyzed": 64,
+    "estimatedElo": 1350,
+    "file": "lee_jian.json",
+    "source": "builtin"
+  },
+  {
+    "id": "builtin_lee_jin_woo",
+    "name": "Lee Jin Woo",
+    "description": "공격적인 압박 · 적극적인 기물 교환 · 견고한 캐슬링 수비 스타일",
+    "targetPlayer": "Lee Jin Woo",
+    "gamesAnalyzed": 191,
+    "estimatedElo": 1666,
+    "file": "lee_jin_woo.json",
+    "source": "builtin"
+  },
+  {
+    "id": "builtin_lee_jun_hyeok",
+    "name": "Lee Jun Hyeok",
+    "description": "공격적인 압박 · 퀸을 살려두는 복잡한 싸움 선호 · 적극적인 기물 교환 스타일",
+    "targetPlayer": "Lee Jun Hyeok",
+    "gamesAnalyzed": 719,
+    "estimatedElo": 2347,
+    "file": "lee_jun_hyeok.json",
+    "source": "builtin"
+  },
+  {
+    "id": "builtin_lee_kang_gun",
+    "name": "Lee Kang Gun",
+    "description": "공격적인 압박 · 적극적인 기물 교환 · 견고한 캐슬링 수비 스타일",
+    "targetPlayer": "Lee Kang Gun",
+    "gamesAnalyzed": 27,
+    "estimatedElo": 1350,
+    "file": "lee_kang_gun.json",
+    "source": "builtin"
+  },
+  {
+    "id": "builtin_lee_kyung_seok",
+    "name": "Lee Kyung Seok",
+    "description": "공격적인 압박 · 적극적인 기물 교환 · 견고한 캐슬링 수비 스타일",
+    "targetPlayer": "Lee Kyung Seok",
+    "gamesAnalyzed": 150,
+    "estimatedElo": 2004,
+    "file": "lee_kyung_seok.json",
+    "source": "builtin"
+  },
+  {
+    "id": "builtin_lee_min_seong",
+    "name": "Lee Min Seong",
+    "description": "공격적인 압박 · 적극적인 기물 교환 · 견고한 캐슬링 수비 스타일",
+    "targetPlayer": "Lee Min Seong",
+    "gamesAnalyzed": 37,
+    "estimatedElo": 1810,
+    "file": "lee_min_seong.json",
+    "source": "builtin"
+  },
+  {
+    "id": "builtin_lee_min_su",
+    "name": "Lee Min Su",
+    "description": "퀸을 살려두는 복잡한 싸움 선호 · 적극적인 기물 교환 · 견고한 캐슬링 수비 스타일",
+    "targetPlayer": "Lee Min Su",
+    "gamesAnalyzed": 25,
+    "estimatedElo": 1350,
+    "file": "lee_min_su.json",
+    "source": "builtin"
+  },
+  {
+    "id": "builtin_lee_ruk",
+    "name": "Lee Ruk",
+    "description": "공격적인 압박 · 적극적인 기물 교환 · 견고한 캐슬링 수비 스타일",
+    "targetPlayer": "Lee Ruk",
+    "gamesAnalyzed": 33,
+    "estimatedElo": 1350,
+    "file": "lee_ruk.json",
+    "source": "builtin"
+  },
+  {
+    "id": "builtin_lee_sang_hoon",
+    "name": "Lee Sang Hoon",
+    "description": "공격적인 압박 · 퀸을 살려두는 복잡한 싸움 선호 · 적극적인 기물 교환 스타일",
+    "targetPlayer": "Lee Sang Hoon",
+    "gamesAnalyzed": 236,
+    "estimatedElo": 2102,
+    "file": "lee_sang_hoon.json",
+    "source": "builtin"
+  },
+  {
+    "id": "builtin_lee_se_yeon",
+    "name": "Lee Se Yeon",
+    "description": "공격적인 압박 · 적극적인 기물 교환 · 견고한 캐슬링 수비 스타일",
+    "targetPlayer": "Lee Se Yeon",
+    "gamesAnalyzed": 125,
+    "estimatedElo": 1716,
+    "file": "lee_se_yeon.json",
+    "source": "builtin"
+  },
+  {
+    "id": "builtin_lee_si_hu",
+    "name": "Lee Si Hu",
+    "description": "공격적인 압박 · 적극적인 기물 교환 · 견고한 캐슬링 수비 스타일",
+    "targetPlayer": "Lee Si Hu",
+    "gamesAnalyzed": 173,
+    "estimatedElo": 1350,
+    "file": "lee_si_hu.json",
+    "source": "builtin"
+  },
+  {
+    "id": "builtin_lee_sung_jun",
+    "name": "Lee Sung Jun",
+    "description": "공격적인 압박 · 퀸을 살려두는 복잡한 싸움 선호 · 적극적인 기물 교환 스타일",
+    "targetPlayer": "Lee Sung Jun",
+    "gamesAnalyzed": 54,
+    "estimatedElo": 1708,
+    "file": "lee_sung_jun.json",
+    "source": "builtin"
+  },
+  {
+    "id": "builtin_lee_tae_hee",
+    "name": "Lee Tae Hee",
+    "description": "공격적인 압박 · 적극적인 기물 교환 · 견고한 캐슬링 수비 스타일",
+    "targetPlayer": "Lee Tae Hee",
+    "gamesAnalyzed": 21,
+    "estimatedElo": 1350,
+    "file": "lee_tae_hee.json",
+    "source": "builtin"
+  },
+  {
+    "id": "builtin_lee_young_gyu",
+    "name": "Lee Young Gyu",
+    "description": "공격적인 압박 · 퀸을 살려두는 복잡한 싸움 선호 · 적극적인 기물 교환 스타일",
+    "targetPlayer": "Lee Young Gyu",
+    "gamesAnalyzed": 25,
+    "estimatedElo": 1916,
+    "file": "lee_young_gyu.json",
+    "source": "builtin"
+  },
+  {
+    "id": "builtin_lee_yu_geon",
+    "name": "Lee Yu Geon",
+    "description": "공격적인 압박 · 퀸을 살려두는 복잡한 싸움 선호 · 적극적인 기물 교환 스타일",
+    "targetPlayer": "Lee Yu Geon",
+    "gamesAnalyzed": 80,
+    "estimatedElo": 1752,
+    "file": "lee_yu_geon.json",
+    "source": "builtin"
+  },
+  {
+    "id": "builtin_lee_yun_seo",
+    "name": "Lee Yun Seo",
+    "description": "적극적인 기물 교환 · 견고한 캐슬링 수비 스타일",
+    "targetPlayer": "Lee Yun Seo",
+    "gamesAnalyzed": 7,
+    "estimatedElo": 1350,
+    "file": "lee_yun_seo.json",
+    "source": "builtin"
+  },
+  {
+    "id": "builtin_leidig",
+    "name": "Leidig",
+    "description": "퀸을 살려두는 복잡한 싸움 선호 · 적극적인 기물 교환 · 견고한 캐슬링 수비 스타일",
+    "targetPlayer": "Leidig",
+    "gamesAnalyzed": 38,
+    "estimatedElo": 1694,
+    "file": "leidig.json",
+    "source": "builtin"
+  },
+  {
+    "id": "builtin_li_anna",
+    "name": "Li Anna",
+    "description": "공격적인 압박 · 적극적인 기물 교환 · 견고한 캐슬링 수비 스타일",
+    "targetPlayer": "Li Anna",
+    "gamesAnalyzed": 61,
+    "estimatedElo": 1350,
+    "file": "li_anna.json",
+    "source": "builtin"
+  },
+  {
+    "id": "builtin_li_artem",
+    "name": "Li Artem",
+    "description": "공격적인 압박 · 적극적인 기물 교환 · 견고한 캐슬링 수비 스타일",
+    "targetPlayer": "Li Artem",
+    "gamesAnalyzed": 152,
+    "estimatedElo": 1350,
+    "file": "li_artem.json",
+    "source": "builtin"
+  },
+  {
+    "id": "builtin_li_darina",
+    "name": "Li Darina",
+    "description": "공격적인 압박 · 적극적인 기물 교환 · 견고한 캐슬링 수비 스타일",
+    "targetPlayer": "Li Darina",
+    "gamesAnalyzed": 6,
+    "estimatedElo": 1350,
+    "file": "li_darina.json",
+    "source": "builtin"
+  },
+  {
+    "id": "builtin_li_georgiy",
+    "name": "Li Georgiy",
+    "description": "적극적인 기물 교환 · 견고한 캐슬링 수비 스타일",
+    "targetPlayer": "Li Georgiy",
+    "gamesAnalyzed": 14,
+    "estimatedElo": 1350,
+    "file": "li_georgiy.json",
+    "source": "builtin"
+  },
+  {
+    "id": "builtin_lim_ha_kyung",
+    "name": "Lim Ha Kyung",
+    "description": "공격적인 압박 · 적극적인 기물 교환 · 견고한 캐슬링 수비 스타일",
+    "targetPlayer": "Lim Ha Kyung",
+    "gamesAnalyzed": 86,
+    "estimatedElo": 1350,
+    "file": "lim_ha_kyung.json",
+    "source": "builtin"
+  },
+  {
+    "id": "builtin_lim_ji_hyuk",
+    "name": "Lim Ji Hyuk",
+    "description": "공격적인 압박 · 적극적인 기물 교환 · 견고한 캐슬링 수비 스타일",
+    "targetPlayer": "Lim Ji Hyuk",
+    "gamesAnalyzed": 68,
+    "estimatedElo": 1350,
+    "file": "lim_ji_hyuk.json",
+    "source": "builtin"
+  },
+  {
+    "id": "builtin_lkhagvasuren",
+    "name": "Lkhagvasuren",
+    "description": "공격적인 압박 · 퀸을 살려두는 복잡한 싸움 선호 · 적극적인 기물 교환 스타일",
+    "targetPlayer": "Lkhagvasuren",
+    "gamesAnalyzed": 28,
+    "estimatedElo": 1350,
+    "file": "lkhagvasuren.json",
+    "source": "builtin"
+  },
+  {
+    "id": "builtin_meiyazhagan",
+    "name": "Meiyazhagan",
+    "description": "공격적인 압박 · 적극적인 기물 교환 · 견고한 캐슬링 수비 스타일",
+    "targetPlayer": "Meiyazhagan",
+    "gamesAnalyzed": 227,
+    "estimatedElo": 1871,
+    "file": "meiyazhagan.json",
+    "source": "builtin"
+  },
+  {
+    "id": "builtin_michid",
+    "name": "Michid",
+    "description": "공격적인 압박 · 적극적인 기물 교환 · 견고한 캐슬링 수비 스타일",
+    "targetPlayer": "Michid",
+    "gamesAnalyzed": 43,
+    "estimatedElo": 1902,
+    "file": "michid.json",
+    "source": "builtin"
+  },
+  {
+    "id": "builtin_mirzaiev",
+    "name": "Mirzaiev",
+    "description": "공격적인 압박 · 적극적인 기물 교환 스타일",
+    "targetPlayer": "Mirzaiev",
+    "gamesAnalyzed": 20,
+    "estimatedElo": 1350,
+    "file": "mirzaiev.json",
+    "source": "builtin"
+  },
+  {
+    "id": "builtin_moon_hee_sung",
+    "name": "Moon Hee Sung",
+    "description": "공격적인 압박 · 퀸을 살려두는 복잡한 싸움 선호 · 적극적인 기물 교환 스타일",
+    "targetPlayer": "Moon Hee Sung",
+    "gamesAnalyzed": 49,
+    "estimatedElo": 1350,
+    "file": "moon_hee_sung.json",
+    "source": "builtin"
+  },
+  {
+    "id": "builtin_moon_sun_woong",
+    "name": "Moon Sun Woong",
+    "description": "공격적인 압박 · 퀸을 살려두는 복잡한 싸움 선호 · 적극적인 기물 교환 스타일",
+    "targetPlayer": "Moon Sun Woong",
+    "gamesAnalyzed": 39,
+    "estimatedElo": 1350,
+    "file": "moon_sun_woong.json",
+    "source": "builtin"
+  },
+  {
+    "id": "builtin_nam_ju_won",
+    "name": "Nam Ju Won",
+    "description": "공격적인 압박 · 적극적인 기물 교환 · 견고한 캐슬링 수비 스타일",
+    "targetPlayer": "Nam Ju Won",
+    "gamesAnalyzed": 120,
+    "estimatedElo": 1673,
+    "file": "nam_ju_won.json",
+    "source": "builtin"
+  },
+  {
+    "id": "builtin_nam_kang_hyeon",
+    "name": "Nam Kang Hyeon",
+    "description": "공격적인 압박 · 적극적인 기물 교환 · 견고한 캐슬링 수비 스타일",
+    "targetPlayer": "Nam Kang Hyeon",
+    "gamesAnalyzed": 107,
+    "estimatedElo": 1613,
+    "file": "nam_kang_hyeon.json",
+    "source": "builtin"
+  },
+  {
+    "id": "builtin_nam_ye_hyeok",
+    "name": "Nam Ye Hyeok",
+    "description": "공격적인 압박 · 적극적인 기물 교환 · 견고한 캐슬링 수비 스타일",
+    "targetPlayer": "Nam Ye Hyeok",
+    "gamesAnalyzed": 24,
+    "estimatedElo": 1350,
+    "file": "nam_ye_hyeok.json",
+    "source": "builtin"
+  },
+  {
+    "id": "builtin_noh_jin_woo",
+    "name": "Noh Jin Woo",
+    "description": "공격적인 압박 · 적극적인 기물 교환 · 견고한 캐슬링 수비 스타일",
+    "targetPlayer": "Noh Jin Woo",
+    "gamesAnalyzed": 241,
+    "estimatedElo": 1865,
+    "file": "noh_jin_woo.json",
+    "source": "builtin"
+  },
+  {
+    "id": "builtin_noh_yun_ha",
+    "name": "Noh Yun Ha",
+    "description": "적극적인 기물 교환 · 견고한 캐슬링 수비 스타일",
+    "targetPlayer": "Noh Yun Ha",
+    "gamesAnalyzed": 66,
+    "estimatedElo": 1350,
+    "file": "noh_yun_ha.json",
+    "source": "builtin"
+  },
+  {
+    "id": "builtin_ogay",
+    "name": "Ogay",
+    "description": "공격적인 압박 · 적극적인 기물 교환 · 견고한 캐슬링 수비 스타일",
+    "targetPlayer": "Ogay",
+    "gamesAnalyzed": 87,
+    "estimatedElo": 1685,
+    "file": "ogay.json",
+    "source": "builtin"
+  },
+  {
+    "id": "builtin_oh_jeong_min",
+    "name": "Oh Jeong Min",
+    "description": "공격적인 압박 · 퀸을 살려두는 복잡한 싸움 선호 · 적극적인 기물 교환 스타일",
+    "targetPlayer": "Oh Jeong Min",
+    "gamesAnalyzed": 48,
+    "estimatedElo": 1669,
+    "file": "oh_jeong_min.json",
+    "source": "builtin"
+  },
+  {
+    "id": "builtin_oh_min_ah",
+    "name": "Oh Min Ah",
+    "description": "공격적인 압박 · 퀸을 살려두는 복잡한 싸움 선호 · 적극적인 기물 교환 스타일",
+    "targetPlayer": "Oh Min Ah",
+    "gamesAnalyzed": 63,
+    "estimatedElo": 1350,
+    "file": "oh_min_ah.json",
+    "source": "builtin"
+  },
+  {
+    "id": "builtin_oh_se_jun",
+    "name": "Oh Se Jun",
+    "description": "공격적인 압박 · 적극적인 기물 교환 · 견고한 캐슬링 수비 스타일",
+    "targetPlayer": "Oh Se Jun",
+    "gamesAnalyzed": 25,
+    "estimatedElo": 1350,
+    "file": "oh_se_jun.json",
+    "source": "builtin"
+  },
+  {
+    "id": "builtin_pak_daniil",
+    "name": "Pak Daniil",
+    "description": "공격적인 압박 · 퀸을 살려두는 복잡한 싸움 선호 · 적극적인 기물 교환 스타일",
+    "targetPlayer": "Pak Daniil",
+    "gamesAnalyzed": 38,
+    "estimatedElo": 1350,
+    "file": "pak_daniil.json",
+    "source": "builtin"
+  },
+  {
+    "id": "builtin_pak_maksim",
+    "name": "Pak Maksim",
+    "description": "공격적인 압박 · 적극적인 기물 교환 · 견고한 캐슬링 수비 스타일",
+    "targetPlayer": "Pak Maksim",
+    "gamesAnalyzed": 23,
+    "estimatedElo": 1350,
+    "file": "pak_maksim.json",
+    "source": "builtin"
+  },
+  {
+    "id": "builtin_pak_vadim",
+    "name": "Pak Vadim",
+    "description": "공격과 수비가 고르게 균형 잡힌 올라운더 스타일",
+    "targetPlayer": "Pak Vadim",
+    "gamesAnalyzed": 7,
+    "estimatedElo": 1350,
+    "file": "pak_vadim.json",
+    "source": "builtin"
+  },
+  {
+    "id": "builtin_palamar",
+    "name": "Palamar",
+    "description": "공격적인 압박 · 적극적인 기물 교환 · 견고한 캐슬링 수비 스타일",
+    "targetPlayer": "Palamar",
+    "gamesAnalyzed": 23,
+    "estimatedElo": 1350,
+    "file": "palamar.json",
+    "source": "builtin"
+  },
+  {
+    "id": "builtin_park_cha_been",
+    "name": "Park Cha Been",
+    "description": "공격적인 압박 · 퀸을 살려두는 복잡한 싸움 선호 · 적극적인 기물 교환 스타일",
+    "targetPlayer": "Park Cha Been",
+    "gamesAnalyzed": 49,
+    "estimatedElo": 1350,
+    "file": "park_cha_been.json",
+    "source": "builtin"
+  },
+  {
+    "id": "builtin_park_ha_neul",
+    "name": "Park Ha Neul",
+    "description": "공격적인 압박 · 퀸을 살려두는 복잡한 싸움 선호 · 적극적인 기물 교환 스타일",
+    "targetPlayer": "Park Ha Neul",
+    "gamesAnalyzed": 119,
+    "estimatedElo": 1817,
+    "file": "park_ha_neul.json",
+    "source": "builtin"
+  },
+  {
+    "id": "builtin_park_in_chan",
+    "name": "Park In Chan",
+    "description": "공격적인 압박 · 퀸을 살려두는 복잡한 싸움 선호 · 적극적인 기물 교환 스타일",
+    "targetPlayer": "Park In Chan",
+    "gamesAnalyzed": 104,
+    "estimatedElo": 1884,
+    "file": "park_in_chan.json",
+    "source": "builtin"
+  },
+  {
+    "id": "builtin_park_jin_ho",
+    "name": "Park Jin Ho",
+    "description": "공격적인 압박 · 적극적인 기물 교환 · 견고한 캐슬링 수비 스타일",
+    "targetPlayer": "Park Jin Ho",
+    "gamesAnalyzed": 14,
+    "estimatedElo": 1350,
+    "file": "park_jin_ho.json",
+    "source": "builtin"
+  },
+  {
+    "id": "builtin_park_kang_min",
+    "name": "Park Kang Min",
+    "description": "공격적인 압박 · 적극적인 기물 교환 · 견고한 캐슬링 수비 스타일",
+    "targetPlayer": "Park Kang Min",
+    "gamesAnalyzed": 37,
+    "estimatedElo": 1350,
+    "file": "park_kang_min.json",
+    "source": "builtin"
+  },
+  {
+    "id": "builtin_park_kun",
+    "name": "Park Kun",
+    "description": "공격적인 압박 · 적극적인 기물 교환 · 견고한 캐슬링 수비 스타일",
+    "targetPlayer": "Park Kun",
+    "gamesAnalyzed": 61,
+    "estimatedElo": 1847,
+    "file": "park_kun.json",
+    "source": "builtin"
+  },
+  {
+    "id": "builtin_park_on_yoo",
+    "name": "Park On Yoo",
+    "description": "공격적인 압박 · 적극적인 기물 교환 · 견고한 캐슬링 수비 스타일",
+    "targetPlayer": "Park On Yoo",
+    "gamesAnalyzed": 121,
+    "estimatedElo": 1715,
+    "file": "park_on_yoo.json",
+    "source": "builtin"
+  },
+  {
+    "id": "builtin_park_si_hoo",
+    "name": "Park Si Hoo",
+    "description": "공격적인 압박 · 퀸을 살려두는 복잡한 싸움 선호 · 적극적인 기물 교환 스타일",
+    "targetPlayer": "Park Si Hoo",
+    "gamesAnalyzed": 177,
+    "estimatedElo": 1891,
+    "file": "park_si_hoo.json",
+    "source": "builtin"
+  },
+  {
+    "id": "builtin_park_si_hyeon",
+    "name": "Park Si Hyeon",
+    "description": "공격적인 압박 · 퀸을 살려두는 복잡한 싸움 선호 · 적극적인 기물 교환 스타일",
+    "targetPlayer": "Park Si Hyeon",
+    "gamesAnalyzed": 36,
+    "estimatedElo": 1350,
+    "file": "park_si_hyeon.json",
+    "source": "builtin"
+  },
+  {
+    "id": "builtin_park_sun_woo",
+    "name": "Park Sun Woo",
+    "description": "공격적인 압박 · 퀸을 살려두는 복잡한 싸움 선호 · 적극적인 기물 교환 스타일",
+    "targetPlayer": "Park Sun Woo",
+    "gamesAnalyzed": 247,
+    "estimatedElo": 1797,
+    "file": "park_sun_woo.json",
+    "source": "builtin"
+  },
+  {
+    "id": "builtin_pickering",
+    "name": "Pickering",
+    "description": "공격적인 압박 · 퀸을 살려두는 복잡한 싸움 선호 · 적극적인 기물 교환 스타일",
+    "targetPlayer": "Pickering",
+    "gamesAnalyzed": 12,
+    "estimatedElo": 1350,
+    "file": "pickering.json",
+    "source": "builtin"
+  },
+  {
+    "id": "builtin_ra_dong_woo",
+    "name": "Ra Dong Woo",
+    "description": "공격적인 압박 · 적극적인 기물 교환 · 견고한 캐슬링 수비 스타일",
+    "targetPlayer": "Ra Dong Woo",
+    "gamesAnalyzed": 127,
+    "estimatedElo": 1350,
+    "file": "ra_dong_woo.json",
+    "source": "builtin"
+  },
+  {
+    "id": "builtin_ra_sang_hyuk",
+    "name": "Ra Sang Hyuk",
+    "description": "공격적인 압박 · 빠른 퀸 교환·엔드게임 지향 · 적극적인 기물 교환 스타일",
+    "targetPlayer": "Ra Sang Hyuk",
+    "gamesAnalyzed": 89,
+    "estimatedElo": 1350,
+    "file": "ra_sang_hyuk.json",
+    "source": "builtin"
+  },
+  {
+    "id": "builtin_rentsen",
+    "name": "Rentsen",
+    "description": "공격적인 압박 · 퀸을 살려두는 복잡한 싸움 선호 · 적극적인 기물 교환 스타일",
+    "targetPlayer": "Rentsen",
+    "gamesAnalyzed": 32,
+    "estimatedElo": 2175,
+    "file": "rentsen.json",
+    "source": "builtin"
+  },
+  {
+    "id": "builtin_reypaqueo",
+    "name": "Reypaqueo",
+    "description": "적극적인 기물 교환 · 견고한 캐슬링 수비 스타일",
+    "targetPlayer": "Reypaqueo",
+    "gamesAnalyzed": 18,
+    "estimatedElo": 1350,
+    "file": "reypaqueo.json",
+    "source": "builtin"
+  },
+  {
+    "id": "builtin_robson",
+    "name": "Robson",
+    "description": "공격적인 압박 · 적극적인 기물 교환 · 견고한 캐슬링 수비 스타일",
+    "targetPlayer": "Robson",
+    "gamesAnalyzed": 65,
+    "estimatedElo": 1784,
+    "file": "robson.json",
+    "source": "builtin"
+  },
+  {
+    "id": "builtin_roy",
+    "name": "Roy",
+    "description": "공격적인 압박 · 빠른 퀸 교환·엔드게임 지향 · 적극적인 기물 교환 스타일",
+    "targetPlayer": "Roy",
+    "gamesAnalyzed": 89,
+    "estimatedElo": 1350,
+    "file": "roy.json",
+    "source": "builtin"
+  },
+  {
+    "id": "builtin_rv_adith",
+    "name": "RV Adith",
+    "description": "공격적인 압박 · 퀸을 살려두는 복잡한 싸움 선호 · 적극적인 기물 교환 스타일",
+    "targetPlayer": "RV Adith",
+    "gamesAnalyzed": 95,
+    "estimatedElo": 1820,
+    "file": "rv_adith.json",
+    "source": "builtin"
+  },
+  {
+    "id": "builtin_seo_eun_bin",
+    "name": "Seo Eun Bin",
+    "description": "공격적인 압박 · 적극적인 기물 교환 · 견고한 캐슬링 수비 스타일",
+    "targetPlayer": "Seo Eun Bin",
+    "gamesAnalyzed": 77,
+    "estimatedElo": 1350,
+    "file": "seo_eun_bin.json",
+    "source": "builtin"
+  },
+  {
+    "id": "builtin_seo_ji_won",
+    "name": "Seo Ji Won",
+    "description": "공격적인 압박 · 퀸을 살려두는 복잡한 싸움 선호 · 적극적인 기물 교환 스타일",
+    "targetPlayer": "Seo Ji Won",
+    "gamesAnalyzed": 200,
+    "estimatedElo": 1684,
+    "file": "seo_ji_won.json",
+    "source": "builtin"
+  },
+  {
+    "id": "builtin_seo_jong_hyun",
+    "name": "Seo Jong Hyun",
+    "description": "공격적인 압박 · 적극적인 기물 교환 · 견고한 캐슬링 수비 스타일",
+    "targetPlayer": "Seo Jong Hyun",
+    "gamesAnalyzed": 130,
+    "estimatedElo": 1350,
+    "file": "seo_jong_hyun.json",
+    "source": "builtin"
+  },
+  {
+    "id": "builtin_seo_ju_won",
+    "name": "Seo Ju Won",
+    "description": "공격적인 압박 · 퀸을 살려두는 복잡한 싸움 선호 · 적극적인 기물 교환 스타일",
+    "targetPlayer": "Seo Ju Won",
+    "gamesAnalyzed": 131,
+    "estimatedElo": 1839,
+    "file": "seo_ju_won.json",
+    "source": "builtin"
+  },
+  {
+    "id": "builtin_seo_min_wook",
+    "name": "Seo Min Wook",
+    "description": "공격적인 압박 · 퀸을 살려두는 복잡한 싸움 선호 · 적극적인 기물 교환 스타일",
+    "targetPlayer": "Seo Min Wook",
+    "gamesAnalyzed": 44,
+    "estimatedElo": 1350,
+    "file": "seo_min_wook.json",
+    "source": "builtin"
+  },
+  {
+    "id": "builtin_seo_ye_rin",
+    "name": "Seo Ye Rin",
+    "description": "공격적인 압박 · 적극적인 기물 교환 · 견고한 캐슬링 수비 스타일",
+    "targetPlayer": "Seo Ye Rin",
+    "gamesAnalyzed": 132,
+    "estimatedElo": 1350,
+    "file": "seo_ye_rin.json",
+    "source": "builtin"
+  },
+  {
+    "id": "builtin_seol_young_jun",
+    "name": "Seol Young Jun",
+    "description": "공격적인 압박 · 빠른 퀸 교환·엔드게임 지향 · 적극적인 기물 교환 스타일",
+    "targetPlayer": "Seol Young Jun",
+    "gamesAnalyzed": 9,
+    "estimatedElo": 1350,
+    "file": "seol_young_jun.json",
+    "source": "builtin"
+  },
+  {
+    "id": "builtin_shim_alina",
+    "name": "Shim Alina",
+    "description": "공격적인 압박 · 적극적인 기물 교환 · 견고한 캐슬링 수비 스타일",
+    "targetPlayer": "Shim Alina",
+    "gamesAnalyzed": 87,
+    "estimatedElo": 1350,
+    "file": "shim_alina.json",
+    "source": "builtin"
+  },
+  {
+    "id": "builtin_shim_young_chan",
+    "name": "Shim Young Chan",
+    "description": "공격적인 압박 · 적극적인 기물 교환 · 견고한 캐슬링 수비 스타일",
+    "targetPlayer": "Shim Young Chan",
+    "gamesAnalyzed": 53,
+    "estimatedElo": 1350,
+    "file": "shim_young_chan.json",
+    "source": "builtin"
+  },
+  {
+    "id": "builtin_shin_hyeon_seo",
+    "name": "Shin Hyeon Seo",
+    "description": "공격적인 압박 · 적극적인 기물 교환 · 견고한 캐슬링 수비 스타일",
+    "targetPlayer": "Shin Hyeon Seo",
+    "gamesAnalyzed": 43,
+    "estimatedElo": 1350,
+    "file": "shin_hyeon_seo.json",
+    "source": "builtin"
+  },
+  {
+    "id": "builtin_shin_lee_jun",
+    "name": "Shin Lee Jun",
+    "description": "공격적인 압박 · 적극적인 기물 교환 · 견고한 캐슬링 수비 스타일",
+    "targetPlayer": "Shin Lee Jun",
+    "gamesAnalyzed": 21,
+    "estimatedElo": 1350,
+    "file": "shin_lee_jun.json",
+    "source": "builtin"
+  },
+  {
+    "id": "builtin_shin_yi_soo",
+    "name": "Shin Yi Soo",
+    "description": "공격적인 압박 · 적극적인 기물 교환 · 견고한 캐슬링 수비 스타일",
+    "targetPlayer": "Shin Yi Soo",
+    "gamesAnalyzed": 47,
+    "estimatedElo": 1350,
+    "file": "shin_yi_soo.json",
+    "source": "builtin"
+  },
+  {
+    "id": "builtin_shinn_jung_min",
+    "name": "Shinn Jung Min",
+    "description": "공격적인 압박 · 적극적인 기물 교환 · 견고한 캐슬링 수비 스타일",
+    "targetPlayer": "Shinn Jung Min",
+    "gamesAnalyzed": 107,
+    "estimatedElo": 1800,
+    "file": "shinn_jung_min.json",
+    "source": "builtin"
+  },
+  {
+    "id": "builtin_son_ha_seong",
+    "name": "Son Ha Seong",
+    "description": "공격적인 압박 · 퀸을 살려두는 복잡한 싸움 선호 · 적극적인 기물 교환 스타일",
+    "targetPlayer": "Son Ha Seong",
+    "gamesAnalyzed": 14,
+    "estimatedElo": 1350,
+    "file": "son_ha_seong.json",
+    "source": "builtin"
+  },
+  {
+    "id": "builtin_son_ju_won",
+    "name": "Son Ju Won",
+    "description": "공격적인 압박 · 적극적인 기물 교환 · 견고한 캐슬링 수비 스타일",
+    "targetPlayer": "Son Ju Won",
+    "gamesAnalyzed": 86,
+    "estimatedElo": 1350,
+    "file": "son_ju_won.json",
+    "source": "builtin"
+  },
+  {
+    "id": "builtin_song_ho_seong",
+    "name": "Song Ho Seong",
+    "description": "공격적인 압박 · 적극적인 기물 교환 · 견고한 캐슬링 수비 스타일",
+    "targetPlayer": "Song Ho Seong",
+    "gamesAnalyzed": 184,
+    "estimatedElo": 1350,
+    "file": "song_ho_seong.json",
+    "source": "builtin"
+  },
+  {
+    "id": "builtin_song_ji_hu",
+    "name": "Song Ji Hu",
+    "description": "공격적인 압박 · 적극적인 기물 교환 · 견고한 캐슬링 수비 스타일",
+    "targetPlayer": "Song Ji Hu",
+    "gamesAnalyzed": 120,
+    "estimatedElo": 1921,
+    "file": "song_ji_hu.json",
+    "source": "builtin"
+  },
+  {
+    "id": "builtin_song_rina",
+    "name": "Song Rina",
+    "description": "공격적인 압박 · 적극적인 기물 교환 · 견고한 캐슬링 수비 스타일",
+    "targetPlayer": "Song Rina",
+    "gamesAnalyzed": 62,
+    "estimatedElo": 1350,
+    "file": "song_rina.json",
+    "source": "builtin"
+  },
+  {
+    "id": "builtin_ten_polina",
+    "name": "Ten Polina",
+    "description": "공격적인 압박 · 적극적인 기물 교환 · 견고한 캐슬링 수비 스타일",
+    "targetPlayer": "Ten Polina",
+    "gamesAnalyzed": 133,
+    "estimatedElo": 1765,
+    "file": "ten_polina.json",
+    "source": "builtin"
+  },
+  {
+    "id": "builtin_tyan",
+    "name": "Tyan",
+    "description": "공격적인 압박 · 적극적인 기물 교환 · 견고한 캐슬링 수비 스타일",
+    "targetPlayer": "Tyan",
+    "gamesAnalyzed": 20,
+    "estimatedElo": 1350,
+    "file": "tyan.json",
+    "source": "builtin"
+  },
+  {
+    "id": "builtin_walker",
+    "name": "Walker",
+    "description": "공격적인 압박 · 적극적인 기물 교환 · 견고한 캐슬링 수비 스타일",
+    "targetPlayer": "Walker",
+    "gamesAnalyzed": 149,
+    "estimatedElo": 2174,
+    "file": "walker.json",
+    "source": "builtin"
+  },
+  {
+    "id": "builtin_wang_chengjia",
+    "name": "Wang Chengjia",
+    "description": "공격적인 압박 · 퀸을 살려두는 복잡한 싸움 선호 · 적극적인 기물 교환 스타일",
+    "targetPlayer": "Wang Chengjia",
+    "gamesAnalyzed": 79,
+    "estimatedElo": 2007,
+    "file": "wang_chengjia.json",
+    "source": "builtin"
+  },
+  {
+    "id": "builtin_wang_yoo",
+    "name": "Wang Yoo",
+    "description": "공격적인 압박 · 적극적인 기물 교환 · 견고한 캐슬링 수비 스타일",
+    "targetPlayer": "Wang Yoo",
+    "gamesAnalyzed": 21,
+    "estimatedElo": 1350,
+    "file": "wang_yoo.json",
+    "source": "builtin"
+  },
+  {
+    "id": "builtin_yan_nikita",
+    "name": "Yan Nikita",
+    "description": "공격적인 압박 · 빠른 퀸 교환·엔드게임 지향 · 적극적인 기물 교환 스타일",
+    "targetPlayer": "Yan Nikita",
+    "gamesAnalyzed": 31,
+    "estimatedElo": 1350,
+    "file": "yan_nikita.json",
+    "source": "builtin"
+  },
+  {
+    "id": "builtin_yang_dong_woo",
+    "name": "Yang Dong Woo",
+    "description": "공격적인 압박 · 적극적인 기물 교환 · 견고한 캐슬링 수비 스타일",
+    "targetPlayer": "Yang Dong Woo",
+    "gamesAnalyzed": 49,
+    "estimatedElo": 1805,
+    "file": "yang_dong_woo.json",
+    "source": "builtin"
+  },
+  {
+    "id": "builtin_yang_ha_eun",
+    "name": "Yang Ha Eun",
+    "description": "공격적인 압박 · 적극적인 기물 교환 · 견고한 캐슬링 수비 스타일",
+    "targetPlayer": "Yang Ha Eun",
+    "gamesAnalyzed": 58,
+    "estimatedElo": 1350,
+    "file": "yang_ha_eun.json",
+    "source": "builtin"
+  },
+  {
+    "id": "builtin_yang_ha_yeon",
+    "name": "Yang Ha Yeon",
+    "description": "공격적인 압박 · 적극적인 기물 교환 · 견고한 캐슬링 수비 스타일",
+    "targetPlayer": "Yang Ha Yeon",
+    "gamesAnalyzed": 59,
+    "estimatedElo": 1350,
+    "file": "yang_ha_yeon.json",
+    "source": "builtin"
+  },
+  {
+    "id": "builtin_yang_ha_yoon",
+    "name": "Yang Ha Yoon",
+    "description": "적극적인 기물 교환 · 견고한 캐슬링 수비 스타일",
+    "targetPlayer": "Yang Ha Yoon",
+    "gamesAnalyzed": 28,
+    "estimatedElo": 1350,
+    "file": "yang_ha_yoon.json",
+    "source": "builtin"
+  },
+  {
+    "id": "builtin_yang_hyun_seung",
+    "name": "Yang Hyun Seung",
+    "description": "공격적인 압박 · 적극적인 기물 교환 · 견고한 캐슬링 수비 스타일",
+    "targetPlayer": "Yang Hyun Seung",
+    "gamesAnalyzed": 27,
+    "estimatedElo": 1630,
+    "file": "yang_hyun_seung.json",
+    "source": "builtin"
+  },
+  {
+    "id": "builtin_yang_jin",
+    "name": "Yang Jin",
+    "description": "적극적인 기물 교환 · 견고한 캐슬링 수비 스타일",
+    "targetPlayer": "Yang Jin",
+    "gamesAnalyzed": 18,
+    "estimatedElo": 1350,
+    "file": "yang_jin.json",
+    "source": "builtin"
+  },
+  {
+    "id": "builtin_yang_mun_seok",
+    "name": "Yang Mun Seok",
+    "description": "공격적인 압박 · 퀸을 살려두는 복잡한 싸움 선호 · 적극적인 기물 교환 스타일",
+    "targetPlayer": "Yang Mun Seok",
+    "gamesAnalyzed": 32,
+    "estimatedElo": 1798,
+    "file": "yang_mun_seok.json",
+    "source": "builtin"
+  },
+  {
+    "id": "builtin_yim_jay",
+    "name": "Yim Jay",
+    "description": "공격적인 압박 · 적극적인 기물 교환 · 견고한 캐슬링 수비 스타일",
+    "targetPlayer": "Yim Jay",
+    "gamesAnalyzed": 73,
+    "estimatedElo": 1350,
+    "file": "yim_jay.json",
+    "source": "builtin"
+  },
+  {
+    "id": "builtin_yim_sun_ho",
+    "name": "Yim Sun Ho",
+    "description": "공격적인 압박 · 적극적인 기물 교환 · 견고한 캐슬링 수비 스타일",
+    "targetPlayer": "Yim Sun Ho",
+    "gamesAnalyzed": 15,
+    "estimatedElo": 1350,
+    "file": "yim_sun_ho.json",
+    "source": "builtin"
+  },
+  {
+    "id": "builtin_yoon_suk_bae",
+    "name": "Yoon Suk Bae",
+    "description": "공격적인 압박 · 적극적인 기물 교환 · 견고한 캐슬링 수비 스타일",
+    "targetPlayer": "Yoon Suk Bae",
+    "gamesAnalyzed": 37,
+    "estimatedElo": 1350,
+    "file": "yoon_suk_bae.json",
+    "source": "builtin"
+  },
+  {
+    "id": "builtin_you_ga_ram",
+    "name": "You Ga Ram",
+    "description": "공격적인 압박 · 적극적인 기물 교환 · 견고한 캐슬링 수비 스타일",
+    "targetPlayer": "You Ga Ram",
+    "gamesAnalyzed": 324,
+    "estimatedElo": 1618,
+    "file": "you_ga_ram.json",
+    "source": "builtin"
+  },
+  {
+    "id": "builtin_you_ha_neul",
+    "name": "You Ha Neul",
+    "description": "공격적인 압박 · 적극적인 기물 교환 · 견고한 캐슬링 수비 스타일",
+    "targetPlayer": "You Ha Neul",
+    "gamesAnalyzed": 212,
+    "estimatedElo": 1779,
+    "file": "you_ha_neul.json",
+    "source": "builtin"
+  },
+  {
+    "id": "builtin_yugay_denis",
+    "name": "Yugay Denis",
+    "description": "공격적인 압박 · 적극적인 기물 교환 · 견고한 캐슬링 수비 스타일",
+    "targetPlayer": "Yugay Denis",
+    "gamesAnalyzed": 51,
+    "estimatedElo": 1350,
+    "file": "yugay_denis.json",
+    "source": "builtin"
+  },
+  {
+    "id": "builtin_yun_hun_gi",
+    "name": "Yun Hun Gi",
+    "description": "공격적인 압박 · 퀸을 살려두는 복잡한 싸움 선호 · 적극적인 기물 교환 스타일",
+    "targetPlayer": "Yun Hun Gi",
+    "gamesAnalyzed": 281,
+    "estimatedElo": 2054,
+    "file": "yun_hun_gi.json",
+    "source": "builtin"
+  },
+  {
+    "id": "builtin_zee_hyeon_jeong",
+    "name": "Zee Hyeon Jeong",
+    "description": "공격적인 압박 · 적극적인 기물 교환 · 견고한 캐슬링 수비 스타일",
+    "targetPlayer": "Zee Hyeon Jeong",
+    "gamesAnalyzed": 126,
+    "estimatedElo": 1350,
+    "file": "zee_hyeon_jeong.json",
+    "source": "builtin"
+  }
+]

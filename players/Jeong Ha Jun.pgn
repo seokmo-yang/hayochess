@@ -1,0 +1,562 @@
+[Event "Korea Youth(Ch)"]
+[Site "?"]
+[Date "2026.??.??"]
+[Round "?"]
+[White "Jeong Ha Jun"]
+[Black "Han Seung Hyeon"]
+[Result "1-0"]
+[ECO "C11"]
+[PlyCount "105"]
+[EventDate "2026.??.??"]
+[WhiteCountry "HON"]
+[BlackCountry "KOR"]
+[WhiteTeam "Legend"]
+[BlackTeam "Anamkara"]
+
+1. e4 Nf6 2. Nc3 d5 3. e5 Nfd7 4. d4 c5 5. Nf3 e6 6. Bf4 Nc6 7. Bb5 a6 8. Bxc6
+bxc6 9. O-O cxd4 10. Nxd4 c5 11. Nf3 Be7 12. Qd2 O-O 13. Rfe1 Rb8 14. Rab1 Bb7
+15. b3 Qa5 16. Nxd5 Qxd2 17. Nxe7+ Kh8 18. Nxd2 Rfe8 19. Bg5 h6 20. Ng6+ fxg6
+21. Bf4 g5 22. Bg3 Nb6 23. c4 Red8 24. Nf1 Bc6 25. f3 Nd7 26. Red1 Rf8 27. Rd6
+Rbc8 28. Rbd1 Rf7 29. Rxe6 Nf8 30. Red6 Re7 31. Ne3 Kh7 32. Nf5 Ree8 33. R6d2
+Re6 34. Nd6 Rc7 35. a3 a5 36. b4 axb4 37. axb4 cxb4 38. Rb1 Ng6 39. Kh1 Rce7
+40. Nf5 Rc7 41. Nd4 Ree7 42. e6 Rc8 43. Bd6 Ree8 44. Kg1 Nh4 45. Rxb4 Ng6 46.
+c5 Ne7 47. Rb6 Bd5 48. Bxe7 Rxe7 49. Nf5 Rxe6 50. Rxd5 Re2 51. Rd7 Ra8 52.
+Rxg7+ Kh8 53. Rxh6# 1-0
+
+[Event "Korea Youth(Ch)"]
+[Site "?"]
+[Date "2026.??.??"]
+[Round "?"]
+[White "Jun Sang Hui"]
+[Black "Jeong Ha Jun"]
+[Result "0-1"]
+[ECO "C55"]
+[PlyCount "80"]
+[EventDate "2026.??.??"]
+[WhiteCountry "HON"]
+[BlackCountry "KOR"]
+[WhiteTeam "Legend"]
+[BlackTeam "Anamkara"]
+
+1. e4 e5 2. Nf3 Nc6 3. Bc4 Nf6 4. d3 h6 5. Nc3 d6 6. h3 Be7 7. a3 Be6 8. Bxe6
+fxe6 9. Be3 d5 10. exd5 exd5 11. d4 e4 12. Ne5 Bd6 13. Ng6 Rg8 14. Nb5 a6 15.
+Nxd6+ Qxd6 16. Bf4 Qe6 17. Qd2 Nh5 18. Ne5 Nxf4 19. Nxc6 Nxg2+ 20. Kf1 Qxc6 21.
+Kxg2 Rf8 22. Rae1 Rf3 23. Kf1 O-O-O 24. Re3 Re8 25. Rg1 g5 26. Rg3 Rf7 27. Ke1
+Ref8 28. Re2 Qd6 29. Kd1 Rf3 30. Rxf3 Rxf3 31. Re3 Qf4 32. Rxf3 Qxf3+ 33. Ke1
+Qh1+ 34. Ke2 Qxh3 35. Qb4 Qf3+ 36. Ke1 e3 37. fxe3 Qxe3+ 38. Kf1 Qf3+ 39. Ke1
+g4 40. Qe7 Qe4+ 0-1
+
+[Event "Korea Youth(Ch)"]
+[Site "?"]
+[Date "2026.??.??"]
+[Round "?"]
+[White "Jeong Ha Jun"]
+[Black "Park Hyun Jun"]
+[Result "1-0"]
+[ECO "A04"]
+[PlyCount "61"]
+[EventDate "2026.??.??"]
+[WhiteCountry "HON"]
+[BlackCountry "KOR"]
+[WhiteTeam "Legend"]
+[BlackTeam "Anamkara"]
+
+1. e4 c5 2. Nf3 e6 3. d3 Nc6 4. g3 Nge7 5. Bg2 g6 6. O-O Bg7 7. Re1 O-O 8. c3
+d5 9. e5 d4 10. Na3 dxc3 11. bxc3 f6 12. Be3 b6 13. d4 Nd5 14. dxc5 fxe5 15.
+Bg5 Bf6 16. c4 e4 17. cxd5 exf3 18. dxc6 Qxd1 19. Raxd1 Bxg5 20. Bh3 Be7 21.
+Nb5 Bxc5 22. Nc7 Rb8 23. Nxe6 Bxe6 24. Bxe6+ Kh8 25. c7 Ra8 26. Kf1 Rae8 27.
+Bd7 Ra8 28. Re4 Kg7 29. Rd5 h5 30. h4 Kh6 31. Rf4 1-0
+
+[Event "Korea Youth(Ch)"]
+[Site "?"]
+[Date "2026.??.??"]
+[Round "?"]
+[White "Lee Eo Ram"]
+[Black "Jeong Ha Jun"]
+[Result "1-0"]
+[ECO "C28"]
+[PlyCount "133"]
+[EventDate "2026.??.??"]
+[WhiteCountry "HON"]
+[BlackCountry "KOR"]
+[WhiteTeam "Legend"]
+[BlackTeam "Anamkara"]
+
+1. e4 e5 2. Bc4 Nc6 3. Nc3 Nf6 4. d3 h6 5. f4 d6 6. Nf3 Be7 7. Be3 Ng4 8. Bd2
+exf4 9. Bxf4 Na5 10. Bb3 Nxb3 11. axb3 Nf6 12. Qd2 Bg4 13. O-O Bh5 14. Kh1 Bg6
+15. Qf2 a6 16. Rae1 O-O 17. Bd2 c6 18. Qg1 b5 19. Nd4 Qd7 20. Nf5 Kh7 21. Qf2
+Ng8 22. Qg3 Rae8 23. Be3 d5 24. Nxe7 Nxe7 25. Bc5 Rg8 26. Bxe7 Rxe7 27. exd5
+Rxe1 28. Rxe1 cxd5 29. Qe5 Rc8 30. Re2 d4 31. Ne4 Qg4 32. h3 Qd7 33. Qd6 Qxd6
+34. Nxd6 Rc6 35. Nb7 Rb6 36. Na5 Bf5 37. Re5 Be6 38. Rc5 Rb8 39. Nc6 Rc8 40. b4
+Ba2 41. Nxd4 Rd8 42. Nf3 Re8 43. Kg1 Re6 44. Kf2 Rd6 45. b3 Bxb3 46. cxb3 Rxd3
+47. Ne1 Rxb3 48. Nc2 Rb2 49. Rc6 a5 50. bxa5 b4 51. Kf3 Ra2 52. Nxb4 Rxa5 53.
+Nc2 f6 54. Ne3 Kg6 55. Rc4 Kg5 56. Rd4 Ra3 57. Rd5+ Kg6 58. Rc5 Rb3 59. Rc4 Kg5
+60. Rg4+ Kh5 61. Rxg7 f5 62. Rf7 Kg6 63. Rf8 Ra3 64. Rc8 Kg5 65. Rc5 Kg6 66. h4
+Rb3 67. g3 1-0
+
+[Event "Korea Youth(Ch)"]
+[Site "?"]
+[Date "2026.??.??"]
+[Round "?"]
+[White "Song Hae Seong"]
+[Black "Jeong Ha Jun"]
+[Result "0-1"]
+[ECO "C47"]
+[PlyCount "96"]
+[EventDate "2026.??.??"]
+[WhiteCountry "HON"]
+[BlackCountry "KOR"]
+[WhiteTeam "Legend"]
+[BlackTeam "Anamkara"]
+
+1. e4 e5 2. Nf3 Nc6 3. Nc3 Nf6 4. d4 exd4 5. Nxd4 Be7 6. Nf5 O-O 7. Nxe7+ Qxe7
+8. f3 h6 9. Bd3 d5 10. O-O dxe4 11. Nxe4 Be6 12. Qe1 Rad8 13. Qc3 Nd5 14. Qe1
+Ndb4 15. Qg3 f5 16. Nf2 Nxd3 17. Nxd3 Kh7 18. Nf4 Bf7 19. b3 Qe5 20. Rb1 g5 21.
+Nd3 Qxg3 22. hxg3 Rfe8 23. Kf2 Nd4 24. Ne1 Re2+ 25. Kg1 Nxc2 26. Rb2 Nd4 27.
+Nd3 Rxb2 28. Nxb2 Ne2+ 29. Kh2 c6 30. Be3 b6 31. Na4 Rd3 32. Bc1 Kg6 33. Re1
+Nxc1 34. Rxc1 c5 35. Rc2 h5 36. Nc3 Kf6 37. Nb5 Rd7 38. Kg1 a6 39. Nc3 b5 40.
+Ne2 c4 41. b4 Rd1+ 42. Kf2 Bg6 43. f4 gxf4 44. gxf4 h4 45. Rc3 Bh5 46. Rc2 Bxe2
+47. Kxe2 Rb1 48. a3 Rb3 0-1
+
+[Event "Korea Youth(Ch)"]
+[Site "?"]
+[Date "2026.??.??"]
+[Round "?"]
+[White "Jeong Ha Jun"]
+[Black "Huh Isaak"]
+[Result "1/2-1/2"]
+[ECO "A04"]
+[PlyCount "42"]
+[EventDate "2026.??.??"]
+[WhiteCountry "HON"]
+[BlackCountry "KOR"]
+[WhiteTeam "Legend"]
+[BlackTeam "Anamkara"]
+
+1. e4 c5 2. Nf3 d6 3. d3 Nc6 4. g3 g6 5. Bg2 Bg7 6. O-O e5 7. Re1 Nge7 8. c3
+O-O 9. Na3 d5 10. exd5 Nxd5 11. Qb3 Nb6 12. Be3 Be6 13. Qc2 Qe7 14. Ng5 Bd5 15.
+Ne4 Bxe4 16. dxe4 Rfd8 17. Rad1 Bf8 18. Bh3 Rxd1 19. Rxd1 Rd8 20. Rxd8 Qxd8 21.
+Bf1 a6 1/2-1/2
+
+[Event "Korea Youth(Ch)"]
+[Site "?"]
+[Date "2026.??.??"]
+[Round "?"]
+[White "Kwak Jeong Hwan"]
+[Black "Jeong Ha Jun"]
+[Result "0-1"]
+[ECO "E10"]
+[PlyCount "118"]
+[EventDate "2026.??.??"]
+[WhiteCountry "HON"]
+[BlackCountry "KOR"]
+[WhiteTeam "Legend"]
+[BlackTeam "Anamkara"]
+
+1. d4 a6 2. c4 e6 3. Nf3 Nf6 4. g3 b5 5. Bg2 bxc4 6. Ne5 Ra7 7. Nxc4 d5 8. Ne5
+Bb4+ 9. Nd2 O-O 10. O-O Nfd7 11. Nd3 Bd6 12. Nb3 h6 13. Bf4 Bxf4 14. gxf4 Nc6
+15. Rc1 Ne7 16. Nbc5 Nf5 17. e3 Qf6 18. Qg4 Nxc5 19. Rxc5 Bd7 20. Ne5 Bb5 21.
+Rfc1 Rc8 22. b3 Be8 23. Bf1 g6 24. Bd3 Ne7 25. a4 Rb8 26. Bc2 Rb6 27. Kf1 Kf8
+28. Ke2 Nc8 29. Rg1 Nd6 30. f3 Nf5 31. Rb1 Rab7 32. Rd1 Rb4 33. Nd3 R4b6 34. b4
+Nd6 35. Rb1 Nc4 36. a5 Rd6 37. Ne5 h5 38. Qg3 Na3 39. Rb2 Rd8 40. Bd3 Rdb8 41.
+Rb3 Nb5 42. Bxb5 Rxb5 43. Nd3 Rxc5 44. Nxc5 Bb5+ 45. Kd2 Qf5 46. Qg5 Qh3 47.
+Qg3 Qf1 48. h4 Re8 49. Nd3 Qa1 50. Qe1 Qa2+ 51. Rb2 Qa3 52. Qb1 Bxd3 53. Rb3
+Bxb1 54. Rxa3 Bf5 55. b5 Rb8 56. Rb3 axb5 57. a6 b4 58. Rb2 b3 59. Kc3 Bc2 0-1
+
+[Event "Korean League"]
+[Site "?"]
+[Date "2026.??.??"]
+[Round "?"]
+[White "Jeong Ha Jun"]
+[Black "Kim Ji Min"]
+[Result "1-0"]
+[ECO "A04"]
+[PlyCount "59"]
+[EventDate "2026.??.??"]
+
+1. e4 c5 2. Nf3 e6 3. d3 Nc6 4. g3 g6 5. Bg2 Bg7 6. O-O Nge7 7. Re1 d6 8. c3 e5
+9. Be3 O-O 10. d4 cxd4 11. cxd4 exd4 12. Nxd4 Ne5 13. Nc3 a6 14. h3 Rb8 15. Qe2
+b5 16. b3 N7c6 17. Rad1 Be6 18. Nd5 Bxd5 19. exd5 Nxd4 20. Bxd4 Re8 21. Qb2 f6
+22. f4 Nd7 23. Re6 Nf8 24. Rxe8 Qxe8 25. Bxf6 Qe3+ 26. Kh2 Bxf6 27. Qxf6 Rc8
+28. Qxd6 Rc3 29. f5 gxf5 30. Rf1 1-0
+
+[Event "Korean League"]
+[Site "?"]
+[Date "2026.??.??"]
+[Round "?"]
+[White "Seok Hyun Dong"]
+[Black "Jeong Ha Jun"]
+[Result "0-1"]
+[ECO "C07"]
+[PlyCount "68"]
+[EventDate "2026.??.??"]
+
+1. e4 a6 2. Nf3 e6 3. d4 d5 4. Nbd2 c5 5. c3 Nc6 6. Bd3 dxe4 7. Nxe4 cxd4 8.
+cxd4 Bb4+ 9. Nc3 Nf6 10. O-O h6 11. a3 Be7 12. Re1 O-O 13. Bf4 Bd6 14. Qd2 Bxf4
+15. Qxf4 Ne7 16. Rad1 Nfd5 17. Qd2 Nxc3 18. bxc3 b5 19. Bc2 Ra7 20. Ne5 Rc7 21.
+Re3 f5 22. Rg3 Kh7 23. h4 Nd5 24. h5 Qd6 25. Re1 Qxa3 26. Ng6 Rd8 27. c4 Qb4
+28. Qxb4 Nxb4 29. Bxf5 exf5 30. Rge3 Bd7 31. Re7 bxc4 32. Rf7 Nd5 33. Re5 c3
+34. Rxd7 Rcxd7 0-1
+
+[Event "Korean League"]
+[Site "?"]
+[Date "2026.??.??"]
+[Round "?"]
+[White "Jeong Ha Jun"]
+[Black "Kang Hyun Jung"]
+[Result "1-0"]
+[ECO "C53"]
+[PlyCount "59"]
+[EventDate "2026.??.??"]
+
+1. e4 e5 2. Nf3 Nc6 3. Bc4 Bc5 4. c3 d6 5. d4 Bb6 6. dxe5 Nxe5 7. Nxe5 dxe5 8.
+Bxf7+ Ke7 9. Qxd8+ Kxd8 10. Na3 c6 11. Bd2 Nf6 12. f3 Rf8 13. Bb3 Bc7 14. O-O-O
+Bd7 15. Be3 b6 16. g4 Re8 17. g5 Ng8 18. Bf7 Re7 19. Bxg8 Ke8 20. Bxh7 Kf8 21.
+h4 Kf7 22. h5 Rh8 23. Bg6+ Kf8 24. Rd2 Be6 25. Rhd1 Bf7 26. Bxf7 Kxf7 27. g6+
+Ke6 28. Nc4 Rxh5 29. Rd6+ Bxd6 30. Rxd6# 1-0
+
+[Event "Korean League"]
+[Site "?"]
+[Date "2026.??.??"]
+[Round "?"]
+[White "Oh Jeong Min"]
+[Black "Jeong Ha Jun"]
+[Result "0-1"]
+[ECO "D31"]
+[PlyCount "136"]
+[EventDate "2026.??.??"]
+
+1. c4 a6 2. Nc3 e6 3. d4 d5 4. cxd5 exd5 5. Nf3 Nf6 6. Bg5 Be7 7. e3 O-O 8. Bd3
+Be6 9. Qc2 h6 10. Bh4 Nc6 11. a3 Re8 12. O-O Nh5 13. Bxe7 Qxe7 14. Ne5 Nxe5 15.
+dxe5 g6 16. f4 Ng7 17. h3 c5 18. g4 c4 19. Be2 Rad8 20. Rad1 f5 21. exf6 Qxf6
+22. Rd4 Bf7 23. Qc1 b5 24. Bf3 Qe7 25. Nxd5 Bxd5 26. Bxd5+ Kh8 27. Re4 Qc5 28.
+Rxe8+ Rxe8 29. Bf3 Rxe3 30. Kg2 Qd4 31. Kh1 Qxf4 32. Bg2 Qe5 33. Qd2 Qg5 34.
+Qd6 h5 35. Qxa6 hxg4 36. Qc8+ Re8 37. Qxg4 Qxg4 38. hxg4 Re2 39. Rb1 Ne6 40.
+Kg1 Kg7 41. Kf1 Rd2 42. Be4 Kf6 43. b3 Nc5 44. Bc6 c3 45. Bxb5 c2 46. Rc1 Rd1+
+47. Ke2 Rxc1 48. Kd2 Nxb3+ 49. Kc3 Na1 50. Bd3 Rg1 51. Bxc2 Nxc2 52. Kxc2 Rxg4
+53. Kb3 Ke6 54. a4 Kd6 55. a5 Kc6 56. Kc3 Rf4 57. a6 g5 58. a7 Kb7 59. a8=Q+
+Kxa8 60. Kd3 g4 61. Ke3 Rf8 62. Ke4 g3 63. Ke3 g2 64. Ke4 g1=Q 65. Kd3 Rf4 66.
+Ke2 Qg3 67. Kd2 Rf2+ 68. Ke1 Qg1# 0-1
+
+[Event "Korean League"]
+[Site "?"]
+[Date "2026.??.??"]
+[Round "?"]
+[White "Park Sun Woo"]
+[Black "Jeong Ha Jun"]
+[Result "0-1"]
+[ECO "C01"]
+[PlyCount "136"]
+[EventDate "2026.??.??"]
+
+1. e4 a6 2. d4 e6 3. c4 d5 4. exd5 exd5 5. Nc3 Nf6 6. Bg5 Bb4 7. Nf3 O-O 8.
+cxd5 Qe8+ 9. Be2 Nxd5 10. Bd2 Be6 11. O-O Nc6 12. Ng5 Rd8 13. Bf3 h6 14. Nxe6
+fxe6 15. Re1 Bxc3 16. bxc3 Qf7 17. Qe2 Rd6 18. Bg4 Nd8 19. g3 b5 20. a4 c6 21.
+f4 Kh8 22. Qe5 Qc7 23. Qe2 Nf6 24. Bh3 Qb7 25. Rab1 Qd7 26. Bc1 Nd5 27. Qc2 Ne7
+28. Ba3 Rd5 29. f5 Re8 30. fxe6 Qc7 31. Rf1 Rg5 32. Rbe1 Kg8 33. Rf3 a5 34.
+Ref1 b4 35. cxb4 Qd6 36. Qf2 axb4 37. Bc1 Rg6 38. Bf4 Qd5 39. Be5 Nxe6 40. Bg2
+Qd8 41. Re3 Rf8 42. Qa2 Rxf1+ 43. Bxf1 Nd5 44. Re1 Qa5 45. Qb3 Qa7 46. Qc4 Ng5
+47. Bg2 Qxa4 48. h4 Nf7 49. Bxd5 cxd5 50. Qxd5 Qc6 51. Qb3 Qc3 52. Qxc3 bxc3
+53. Bf4 Rc6 54. d5 Rc5 55. Re8+ Kh7 56. d6 c2 57. Re1 Nxd6 58. Kg2 Nc4 59. Rc1
+Nb2 60. Be3 Rc4 61. Rf1 Nd3 62. Bc1 Rb4 63. Bd2 Rb1 64. Rf7 c1=Q 65. Bxc1 Rxc1
+66. Kh3 Rc2 67. h5 Nf2+ 68. Kh4 Rc4+ 0-1
+
+[Event "Korean League"]
+[Site "?"]
+[Date "2026.??.??"]
+[Round "?"]
+[White "Jeong Ha Jun"]
+[Black "Jung In Je"]
+[Result "0-1"]
+[ECO "A04"]
+[PlyCount "108"]
+[EventDate "2026.??.??"]
+
+1. e4 c5 2. Nf3 Nc6 3. d3 g6 4. g3 Bg7 5. Bg2 e5 6. O-O Nge7 7. Re1 O-O 8. c3
+b6 9. Na3 h6 10. Be3 d5 11. exd5 Nxd5 12. Qd2 Nxe3 13. Qxe3 Rb8 14. Rad1 Be6
+15. b3 Qc7 16. Nb5 Qd7 17. d4 exd4 18. cxd4 Nb4 19. Qe2 a6 20. Nc3 cxd4 21.
+Nxd4 Bxd4 22. Ne4 Kg7 23. Qd2 Nc6 24. Nc3 Rbd8 25. Qe2 Bg4 26. Qc4 Na5 27. Qxa6
+Bxd1 28. Nxd1 Rfe8 29. Rf1 Qd6 30. Bf3 Nc6 31. a4 Ne5 32. Be2 Qd5 33. Qb5 Nf3+
+34. Kh1 Qxb5 35. Bxb5 Re1 36. Rxe1 Nxe1 37. Kg1 Nf3+ 38. Kg2 Ng5 39. b4 Ne6 40.
+h3 g5 41. Bc6 Rc8 42. b5 Nc5 43. Kf3 Nxa4 44. Ke4 Nc3+ 45. Kxd4 Nxd1 46. f4
+gxf4 47. gxf4 Kf6 48. h4 Nf2 49. Ke3 Nd1+ 50. Kf3 Nb2 51. Ke4 Nc4 52. Kd5 Na5
+53. Bd7 Rc5+ 54. Kd4 Nb7 0-1
+
+[Event "Korean League"]
+[Site "?"]
+[Date "2026.??.??"]
+[Round "?"]
+[White "Jeong Ha Jun"]
+[Black "Kim So Hee"]
+[Result "1-0"]
+[ECO "B35"]
+[PlyCount "51"]
+[EventDate "2026.??.??"]
+
+1. e4 c5 2. Nf3 Nc6 3. d4 cxd4 4. Nxd4 g6 5. Nc3 Bg7 6. Be3 Nf6 7. Bc4 O-O 8.
+O-O Nxe4 9. Nxe4 d5 10. Bxd5 Qxd5 11. Nc3 Qd7 12. Nxc6 Qxc6 13. Nd5 Re8 14. Nb4
+Qc4 15. c3 Be6 16. Re1 Rad8 17. Qa4 a6 18. Rad1 Qg4 19. f3 Qf5 20. Bb6 Bd7 21.
+Qa5 Rc8 22. Nd5 e5 23. Bc5 Qg5 24. Be3 Qd8 25. Qxd8 Rexd8 26. Ne7+ 1-0
+
+[Event "Korean League"]
+[Site "?"]
+[Date "2026.??.??"]
+[Round "?"]
+[White "Han Gi Uk"]
+[Black "Jeong Ha Jun"]
+[Result "1-0"]
+[ECO "B28"]
+[PlyCount "83"]
+[EventDate "2026.??.??"]
+
+1. e4 c5 2. Nf3 a6 3. c3 d5 4. exd5 Qxd5 5. d4 Nf6 6. Be3 cxd4 7. cxd4 Qd8 8.
+Bc4 e6 9. O-O Be7 10. Nc3 b5 11. Bb3 Bb7 12. Qe2 O-O 13. Rfd1 Re8 14. Bf4 Nd5
+15. Bg3 Nd7 16. Rac1 Rc8 17. Ne4 Qb6 18. Rxc8 Rxc8 19. h4 N7f6 20. Nxf6+ Bxf6
+21. Ne5 Bxe5 22. dxe5 Ne7 23. Rd6 Qc7 24. Bc2 g6 25. Bd3 Bd5 26. b3 Qb7 27. f3
+Re8 28. Bf2 Nc8 29. Rxa6 Bc6 30. Ra5 Qc7 31. b4 Rd8 32. Bxb5 Bb7 33. Bc5 Rd5
+34. Ra3 Rxc5 35. bxc5 Qxc5+ 36. Re3 Ne7 37. Kh2 Nd5 38. Rb3 Nc3 39. Qc4 Qxe5+
+40. f4 Qe4 41. Qxe4 Nxe4 42. Bd3 1-0
+
+[Event "Korean League"]
+[Site "?"]
+[Date "2026.??.??"]
+[Round "?"]
+[White "Kim Do Yeon"]
+[Black "Jeong Ha Jun"]
+[Result "1/2-1/2"]
+[ECO "D02"]
+[PlyCount "102"]
+[EventDate "2026.??.??"]
+
+1. d4 a6 2. Nf3 e6 3. Bf4 d5 4. e3 Nf6 5. c3 Bd6 6. Bd3 Nc6 7. O-O h6 8. Ne5
+Bxe5 9. Bxe5 Nxe5 10. dxe5 Nd7 11. f4 c5 12. Na3 b5 13. Nc2 O-O 14. Qg4 f5 15.
+Qg3 Bb7 16. Be2 Qe7 17. Bf3 Kh7 18. a3 g5 19. Qf2 g4 20. Be2 c4 21. Nd4 Nc5 22.
+g3 Ne4 23. Qe1 h5 24. Bd1 h4 25. Kg2 Rh8 26. Bc2 Kg7 27. Bxe4 dxe4 28. Qe2 Bd5
+29. Rh1 h3+ 30. Kf2 Rhd8 31. Rad1 Rab8 32. Rd2 a5 33. Rhd1 Kg6 34. Nc2 Rd7 35.
+Rd4 Rbb7 36. R1d2 Qc5 37. Qd1 Qc6 38. Qc1 Rd8 39. Rd1 Rbd7 40. R4d2 Qb7 41. Rd4
+Qb6 42. R1d2 Qb7 43. Qd1 Qb6 44. Qe2 Qc5 45. Qd1 Kf7 46. Qe1 Ke7 47. Rd1 Ra8
+48. Qd2 Raa7 49. Qc1 Rd8 50. R4d2 Rad7 51. Rd4 Ra7 1/2-1/2
+
+[Event "Korean League"]
+[Site "?"]
+[Date "2026.??.??"]
+[Round "?"]
+[White "Jeong Ha Jun"]
+[Black "Park Ha Neul"]
+[Result "0-1"]
+[ECO "C00"]
+[PlyCount "114"]
+[EventDate "2026.??.??"]
+
+1. e4 e6 2. h4 d5 3. e5 c5 4. c3 Nc6 5. Nf3 Nge7 6. h5 Bd7 7. d3 f6 8. h6 Nxe5
+9. Nxe5 fxe5 10. hxg7 Bxg7 11. Qg4 Ng6 12. Rxh7 Qf6 13. Bg5 Qf7 14. Rxh8+ Bxh8
+15. Be2 Bf6 16. Nd2 O-O-O 17. Nf3 Rh8 18. O-O-O Rg8 19. Bxf6 Qxf6 20. g3 Qf7
+21. Kd2 e4 22. dxe4 e5 23. Qh5 dxe4 24. Ng5 Qf5 25. Ke1 Rh8 26. Nh7 e3 27. fxe3
+Qxh5 28. Bxh5 Rxh7 29. Bxg6 Rh1+ 30. Kd2 Rh2+ 31. Kd3 Rg2 32. Rf1 Rxg3 33. Bf5
+Rg2 34. Bxd7+ Kxd7 35. Rf7+ Kc6 36. Ke4 Rxb2 37. c4 Rxa2 38. Rf6+ Kc7 39. Kd5
+Rd2+ 40. Kxe5 a5 41. Rf1 Kc6 42. Rf6+ Kc7 43. Rf1 Kb6 44. e4 Rd4 45. Kf5 Rxc4
+46. e5 Rc2 47. Re1 Rf2+ 48. Kg6 Kc7 49. Rd1 c4 50. e6 c3 51. e7 c2 52. e8=N+
+Kc6 53. Rc1 b5 54. Nf6 b4 55. Ng4 Re2 56. Kf5 b3 57. Ne5+ Kb5 0-1
+
+[Event "Via Hangeul (2K)"]
+[Site "?"]
+[Date "2026.??.??"]
+[Round "?"]
+[White "Jeong Ha Jun"]
+[Black "Kim Joo Yeon"]
+[Result "1/2-1/2"]
+[ECO "C56"]
+[PlyCount "135"]
+[EventDate "2026.??.??"]
+
+1. e4 e5 2. Bc4 Nf6 3. d4 exd4 4. Nf3 Nc6 5. O-O Nxe4 6. Re1 d5 7. Bxd5 Qxd5 8.
+Nc3 Qh5 9. Nxe4 Be6 10. Bg5 Be7 11. Ng3 Qg6 12. Bxe7 Nxe7 13. Qxd4 Nc6 14. Qc3
+O-O-O 15. Ne4 Bd5 16. Nfd2 f5 17. Ng3 h5 18. f3 h4 19. Ne2 Qh6 20. Rad1 Rhe8
+21. Nf1 f4 22. Qc5 b6 23. Qb5 Re5 24. Nc3 Rxe1 25. Rxe1 Qg5 26. Rd1 h3 27. g3
+fxg3 28. hxg3 h2+ 29. Kxh2 Qh5+ 30. Kg1 Bxf3 31. Rxd8+ Nxd8 32. Qxh5 Bxh5 33.
+Kf2 Ne6 34. Ke3 Bg6 35. Ne4 Bxe4 36. Kxe4 Nc5+ 37. Kd4 Ne6+ 38. Ke5 Nc5 39. Kf5
+Kd7 40. Kg6 Ne6 41. Ne3 Ke7 42. c3 Kf8 43. b4 a6 44. a4 Kg8 45. Nd5 b5 46. axb5
+axb5 47. Kf5 Kf7 48. Ke5 g5 49. Ne3 Ke7 50. Kf5 Kf7 51. Ng4 c5 52. Ne5+ Ke7 53.
+Nc6+ Kd7 54. Ne5+ Ke7 55. Nd3 cxb4 56. Nxb4 Nc5 57. Ke5 Na4 58. Kd4 Kd6 59. Nd3
+g4 60. Ne5 Nxc3 61. Nxg4 Ne2+ 62. Kd3 Nxg3 63. Kc3 Kc5 64. Ne3 b4+ 65. Kb3 Ne4
+66. Nc2 Nd2+ 67. Kb2 b3 68. Na1 1/2-1/2
+
+[Event "Via Hangeul (2K)"]
+[Site "?"]
+[Date "2026.??.??"]
+[Round "?"]
+[White "Park Si Hoo"]
+[Black "Jeong Ha Jun"]
+[Result "1-0"]
+[ECO "C81"]
+[PlyCount "67"]
+[EventDate "2026.??.??"]
+
+1. e4 e5 2. Nf3 Nc6 3. Bb5 a6 4. Ba4 Nf6 5. O-O Nxe4 6. d4 b5 7. Bb3 d5 8. dxe5
+Be6 9. Qe2 Bc5 10. Nbd2 Nxd2 11. Bxd2 O-O 12. Rad1 Qe7 13. h3 Nd4 14. Nxd4 Bxd4
+15. c3 Bb6 16. Be3 Bxe3 17. Qxe3 c6 18. Bc2 Rfe8 19. f4 Bd7 20. Rde1 f6 21. e6
+Bc8 22. Kh1 c5 23. Qd3 g6 24. f5 g5 25. Qxd5 Bb7 26. Qd2 Rad8 27. Qe2 Qc7 28.
+Rd1 Qg3 29. Kg1 c4 30. Qf2 Qc7 31. Rd4 Rxd4 32. Qxd4 Kg7 33. Rd1 Re7 34. Be4
+1-0
+
+[Event "Via Hangeul (2K)"]
+[Site "?"]
+[Date "2026.??.??"]
+[Round "?"]
+[White "Jeong Ha Jun"]
+[Black "Yun Hun Gi"]
+[Result "1/2-1/2"]
+[ECO "D37"]
+[PlyCount "71"]
+[EventDate "2026.??.??"]
+
+1. d4 d5 2. c4 e6 3. Nf3 Nf6 4. Nc3 Nbd7 5. e3 a6 6. cxd5 exd5 7. Ne5 Bd6 8.
+Nxd7 Bxd7 9. Be2 h5 10. Qb3 c6 11. Qxb7 O-O 12. a3 Qe7 13. Qb3 Bf5 14. Qd1 h4
+15. Bd3 Bg4 16. Be2 Bd7 17. h3 a5 18. Bd3 g6 19. O-O Rae8 20. Re1 Ne4 21. Nxe4
+dxe4 22. Bc4 Bc7 23. f4 exf3 24. Qxf3 Qd6 25. Bd2 Bf5 26. Qf4 Qd8 27. Qh6 Qd6
+28. Qf4 Qd8 29. Qh6 Re4 30. Rf1 Qd6 31. Rf4 Qe7 32. Rxf5 gxf5 33. Qg6+ Kh8 34.
+Qh6+ Kg8 35. Qg6+ Kh8 36. Qh6+ 1/2-1/2
+
+[Event "Via Hangeul (2K)"]
+[Site "?"]
+[Date "2026.??.??"]
+[Round "?"]
+[White "Lee Ji Woo"]
+[Black "Jeong Ha Jun"]
+[Result "1-0"]
+[ECO "C24"]
+[PlyCount "67"]
+[EventDate "2026.??.??"]
+
+1. e4 e5 2. Nf3 Nc6 3. Bc4 Nf6 4. d3 d5 5. exd5 Nxd5 6. c3 Nb6 7. Bb3 Be7 8.
+Qe2 O-O 9. Be3 Bf5 10. Bc2 Nd5 11. O-O Bf6 12. Nbd2 Qe7 13. Ne4 Bxe4 14. dxe4
+Nxe3 15. Qxe3 Rfd8 16. b4 a6 17. Bb3 Rd6 18. Bd5 Nd8 19. Rfd1 c6 20. Bb3 Ne6
+21. Rxd6 Qxd6 22. Rd1 Qe7 23. Bxe6 Qxe6 24. Qb6 Qc8 25. h3 g6 26. a4 Kg7 27. a5
+h5 28. Ne1 g5 29. Nc2 Bd8 30. Qc5 Bf6 31. Ne3 Qf8 32. Nf5+ Kg6 33. Qb6 Rb8 34.
+Rd7 1-0
+
+[Event "Via Hangeul (2K)"]
+[Site "?"]
+[Date "2026.??.??"]
+[Round "?"]
+[White "Jeong Ha Jun"]
+[Black "Ban Ji Ho"]
+[Result "1-0"]
+[ECO "D85"]
+[PlyCount "33"]
+[EventDate "2026.??.??"]
+
+1. d4 Nf6 2. c4 g6 3. Nc3 d5 4. cxd5 Nxd5 5. e4 Nxc3 6. bxc3 c5 7. Bb5+ Nc6 8.
+d5 Qa5 9. Qa4 Qxc3+ 10. Ke2 Qxa1 11. dxc6 Kd8 12. Nf3 bxc6 13. Rd1+ Bd7 14.
+Bxc6 Bg7 15. Rxd7+ Ke8 16. Rxa7+ Kd8 17. Qa5+ 1-0
+
+[Event "Via Hangeul (2K)"]
+[Site "?"]
+[Date "2026.??.??"]
+[Round "?"]
+[White "Kim Ye Geon"]
+[Black "Jeong Ha Jun"]
+[Result "0-1"]
+[ECO "C80"]
+[PlyCount "102"]
+[EventDate "2026.??.??"]
+
+1. e4 e5 2. Nf3 Nc6 3. Bb5 a6 4. Ba4 Nf6 5. O-O Nxe4 6. d4 b5 7. Bb3 d5 8. Nxe5
+Nxe5 9. dxe5 Be6 10. Be3 Nc5 11. Nd2 d4 12. Bf4 Nxb3 13. axb3 Be7 14. Ne4 O-O
+15. Qd2 Qd5 16. Rfe1 Rfd8 17. Bg5 Bxg5 18. Qxg5 Kf8 19. Rad1 h6 20. Qh5 c5 21.
+f4 Bd7 22. Rd3 c4 23. Rg3 d3 24. cxd3 cxd3 25. Qd1 Be6 26. Nd6 Qd4+ 27. Kh1 d2
+28. Re2 Qxb2 29. Rxd2 Qa3 30. f5 Bxf5 31. Rf3 Be6 32. Qf1 Kg8 33. Rdf2 Rd7 34.
+Rg3 Qc5 35. Qe2 Kh8 36. h3 Rad8 37. Rgf3 Rxd6 38. exd6 Qxd6 39. Rf1 Bd5 40.
+R3f2 Bxb3 41. Qh5 Bc4 42. Re1 a5 43. Rf3 a4 44. Rfe3 Kh7 45. Qf3 Qg6 46. h4 Rd4
+47. Re4 Rxe4 48. Qxe4 Qxe4 49. Rxe4 a3 50. Kg1 a2 51. Re1 b4 0-1
+
+[Event "Via Hangeul (2K)"]
+[Site "?"]
+[Date "2026.??.??"]
+[Round "?"]
+[White "Jeong Ha Jun"]
+[Black "Kim Yu Bin"]
+[Result "1-0"]
+[ECO "D37"]
+[PlyCount "111"]
+[EventDate "2026.??.??"]
+
+1. d4 Nf6 2. c4 e6 3. Nc3 d5 4. Nf3 Be7 5. e3 O-O 6. cxd5 exd5 7. Be2 c6 8. O-O
+Bd6 9. h3 Nbd7 10. Bd3 Re8 11. Qc2 Ne4 12. Nxe4 dxe4 13. Bxe4 Nf6 14. Bd3 h6
+15. e4 Bc7 16. Bd2 a5 17. a4 Be6 18. Bc3 Nh5 19. e5 Nf4 20. Bf5 Qd5 21. Kh2 f6
+22. Rae1 Rf8 23. Bxe6+ Qxe6 24. Qe4 fxe5 25. dxe5 Rae8 26. Ng1 Ng6 27. f4 Qf7
+28. Ne2 Ne7 29. Rf3 Nd5 30. Bd2 Qe6 31. Nd4 Qe7 32. Qg6 Qf7 33. Qxf7+ Rxf7 34.
+g3 c5 35. Nb5 Rxe5 36. Rxe5 Bxe5 37. Rd3 Nxf4 38. gxf4 Bxf4+ 39. Bxf4 Rxf4 40.
+b3 Rb4 41. Na3 Kf7 42. Kg3 Ke6 43. h4 g5 44. hxg5 hxg5 45. Nc2 c4 46. Re3+ Kd5
+47. Nxb4+ axb4 48. bxc4+ Kxc4 49. Re7 Kb3 50. a5 Ka4 51. Rxb7 Kxa5 52. Kf2 g4
+53. Ke2 Ka4 54. Kd2 Kb3 55. Kc1 g3 56. Kb1 1-0
+
+[Event "Korean League"]
+[Site "?"]
+[Date "2026.??.??"]
+[Round "?"]
+[White "Pak Daniil"]
+[Black "Jeong Ha Jun"]
+[Result "0-1"]
+[ECO "E06"]
+[PlyCount "74"]
+[EventDate "2026.??.??"]
+
+1. d4 Nc6 2. Nf3 d5 3. c4 e6 4. g3 Nf6 5. Bg2 Be7 6. O-O O-O 7. Nbd2 Re8 8. Qc2
+Bf8 9. Rd1 Bd7 10. e4 dxe4 11. Nxe4 Nxe4 12. Qxe4 f6 13. Bf4 Qc8 14. Qc2 e5 15.
+dxe5 fxe5 16. Ng5 g6 17. Bd5+ Kg7 18. Be3 Nb4 19. Qe4 Bf5 20. Qh4 h5 21. Ne4
+Nxd5 22. Rxd5 Be7 23. Bg5 Bxe4 24. Bxe7 Bxd5 25. Qf6+ Kh7 26. cxd5 Qf5 27. Qh4
+Qf7 28. d6 cxd6 29. Bxd6 Rac8 30. g4 Rc4 31. h3 Re6 32. Rd1 Qd7 33. b3 Rxd6 34.
+Rxd6 Rc1+ 35. Kg2 Qxd6 36. gxh5 Qd5+ 37. f3 Qd2+ 0-1
+
+[Event "Korean League"]
+[Site "?"]
+[Date "2026.??.??"]
+[Round "?"]
+[White "Jeong Ha Jun"]
+[Black "Jang Jun Young"]
+[Result "1/2-1/2"]
+[ECO "B21"]
+[PlyCount "34"]
+[EventDate "2026.??.??"]
+
+1. e4 c5 2. f4 d5 3. exd5 Qxd5 4. Nc3 Qd8 5. Nf3 Nf6 6. Be2 g6 7. d3 a6 8. O-O
+Bg7 9. Be3 Qc7 10. Ne5 O-O 11. Bf3 Nbd7 12. Nxd7 Bxd7 13. Qe2 Bc6 14. Rfe1 Bxf3
+15. Qxf3 b5 16. Rab1 Rac8 17. Bf2 e6 1/2-1/2
+
+[Event "Korean League"]
+[Site "?"]
+[Date "2026.??.??"]
+[Round "?"]
+[White "Jeong Ha Jun"]
+[Black "Lee On Bin"]
+[Result "0-1"]
+[ECO "C56"]
+[PlyCount "63"]
+[EventDate "2026.??.??"]
+
+1. e4 e5 2. Bc4 Nf6 3. d4 exd4 4. Nf3 Nc6 5. O-O Nxe4 6. Re1 d5 7. Bxd5 Qxd5 8.
+Nc3 Qd7 9. Rxe4+ Be7 10. Nxd4 f5 11. Rf4 O-O 12. Nxc6 Qxc6 13. Nd5 Bd6 14. Rd4
+Be6 15. Bf4 Bxd5 16. Bxd6 Bxg2 17. Bxf8 Bf3 18. Qd3 Qg6+ 19. Kf1 Qg2+ 20. Ke1
+Re8+ 21. Kd2 Qxf2+ 22. Kc3 Re3 23. Bc5 Rxd3+ 24. cxd3 Qxh2 25. Re1 Be2 26. Rd8+
+Kf7 27. Rd7+ Kf6 28. Re7 Bh5 29. Bd4+ Kg5 30. Rxg7+ Bg6 31. Rg1+ Kh6 32. Bf6
+0-1
+
+[Event "Korean League"]
+[Site "?"]
+[Date "2026.??.??"]
+[Round "?"]
+[White "Han Gi Uk"]
+[Black "Jeong Ha Jun"]
+[Result "0-1"]
+[ECO "C80"]
+[PlyCount "78"]
+[EventDate "2026.??.??"]
+
+1. e4 e5 2. Nf3 Nc6 3. Bb5 a6 4. Ba4 Nf6 5. O-O Nxe4 6. d4 b5 7. Bb3 d5 8. dxe5
+Be6 9. Nbd2 Bc5 10. Nxe4 dxe4 11. Bxe6 Qxd1 12. Rxd1 fxe6 13. Ng5 O-O 14. Nxe4
+Bb6 15. a4 h6 16. c3 Rfd8 17. Bf4 Kf7 18. Kf1 g5 19. Bg3 Kg6 20. Nf6 bxa4 21.
+Ke2 h5 22. h3 h4 23. Bh2 Kf5 24. Ng4 a5 25. Rxa4 Rxd1 26. Kxd1 Ne7 27. f4 Rd8+
+28. Ke2 Nd5 29. Nh6+ Kg6 30. fxg5 Rf8 31. Ng4 Kxg5 32. Rc4 Rb8 33. Rc6 Kf5 34.
+Nh6+ Kg5 35. Rxe6 Bg1 36. c4 Rxb2+ 37. Kd3 Nb4+ 38. Ke4 Re2+ 39. Kf3 Re3# 0-1
+

@@ -1,0 +1,771 @@
+[Event "Seoul"]
+[Site "?"]
+[Date "2017.??.??"]
+[Round "?"]
+[White "Jeong Yeon Woo"]
+[Black "Park Min Woo"]
+[Result "1/2-1/2"]
+[ECO "B95"]
+[PlyCount "167"]
+[EventDate "2017.??.??"]
+
+1. e4 c5 2. Nc3 d6 3. Nf3 a6 4. d4 cxd4 5. Nxd4 Nf6 6. Bd3 e6 7. Bg5 Be7 8.
+Bxf6 Bxf6 9. Nf3 Nc6 10. O-O O-O 11. Re1 Be7 12. e5 d5 13. a3 Bd7 14. Nd2 Qc7
+15. Qh5 g6 16. Qe2 Bg5 17. Nf3 Be7 18. Rad1 Qb6 19. Na4 Qc7 20. Qe3 Nd4 21.
+Qxd4 b5 22. Qb6 Bd8 23. Qxc7 Bxc7 24. Nc3 Rad8 25. h3 Bc6 26. Be2 Ba5 27. b4
+Bb6 28. Nd4 Bb7 29. a4 bxa4 30. Nxa4 Bc7 31. b5 axb5 32. Bxb5 f6 33. Nxe6 Bxe5
+34. Nxf8 Rxf8 35. Nc5 Bc3 36. Re3 Bc8 37. Re8 Rxe8 38. Bxe8 Bf5 39. Rxd5 Bxc2
+40. Ba4 Bb1 41. Ne4 Bxe4 42. Rc5 Be5 43. Bc6 Bf5 44. Bf3 Be6 45. Bg4 Bf7 46.
+Rc8+ Kg7 47. g3 h5 48. Be2 Be6 49. Rc2 Bxh3 50. Kh2 Bf5 51. f4 Bxc2 52. fxe5
+fxe5 53. Kg2 e4 54. Kf2 Kf6 55. Ke3 Ke5 56. Bb5 g5 57. Bd7 Bb3 58. Bh3 Bf7 59.
+Bg2 Bg6 60. Bh1 Bh7 61. Bg2 Bf5 62. Bf1 Be6 63. Be2 g4 64. Bd1 Bd5 65. Be2 Kf5
+66. Bf1 Kg5 67. Be2 h4 68. Kf2 hxg3+ 69. Kxg3 e3 70. Bxg4 Bc4 71. Bf3 Kf5 72.
+Bg2 Ke5 73. Kf3 Kd4 74. Bh3 Bd5+ 75. Ke2 Bh1 76. Bf5 Be4 77. Bg4 Bd3+ 78. Ke1
+Ke4 79. Bd1 Bc4 80. Bc2+ Bd3 81. Bd1 Bc4 82. Bc2+ Kf3 83. Bd1+ e2 84. Bxe2+
+1/2-1/2
+
+[Event "Seoul"]
+[Site "?"]
+[Date "2017.??.??"]
+[Round "?"]
+[White "Kim Ji Hwan"]
+[Black "Jeong Yeon Woo"]
+[Result "0-1"]
+[ECO "C54"]
+[PlyCount "72"]
+[EventDate "2017.??.??"]
+
+1. e4 e5 2. Nf3 Nc6 3. Bc4 Bc5 4. c3 Nf6 5. d4 exd4 6. cxd4 Be7 7. Nc3 Bb4 8.
+O-O Bxc3 9. e5 Ne4 10. bxc3 d5 11. Qd3 Nxf2 12. Rxf2 dxc4 13. Qxc4 O-O 14. Ba3
+Be6 15. Qd3 Re8 16. c4 Bg4 17. Rd1 Qd7 18. Qe3 Bxf3 19. Rxf3 Nxe5 20. Rff1 Nxc4
+21. Qf3 f6 22. Rc1 Nd2 23. Qg3 Nxf1 24. Rxf1 Qxd4+ 25. Kh1 Rad8 26. Re1 Qd1 27.
+Bb4 Qd4 28. Ba3 Rxe1+ 29. Qxe1 Qe5 30. Qf1 c5 31. g3 Qd5+ 32. Kg1 Qd1 33. Qxd1
+Rxd1+ 34. Kg2 b5 35. Bxc5 Rd2+ 36. Kh3 Rxa2 0-1
+
+[Event "Seoul"]
+[Site "?"]
+[Date "2017.??.??"]
+[Round "?"]
+[White "Jeong Yeon Woo"]
+[Black "Lee You Hwan"]
+[Result "0-1"]
+[ECO "B10"]
+[PlyCount "64"]
+[EventDate "2017.??.??"]
+
+1. e4 c6 2. Nc3 Qc7 3. Qf3 Nf6 4. Nh3 d5 5. exd5 cxd5 6. Bb5+ Nc6 7. Nxd5 Nxd5
+8. Qxd5 Bxh3 9. gxh3 Rd8 10. Qb3 a6 11. Bxc6+ Qxc6 12. Rf1 Qg2 13. d3 Qxh2 14.
+Qxb7 Qxh3 15. Qxa6 Rd6 16. Qc4 Re6+ 17. Be3 Rg6 18. O-O-O Qd7 19. f4 Rc6 20.
+Qb3 e6 21. Qb8+ Rc8 22. Qe5 Qc6 23. c3 f6 24. Qh5+ g6 25. Qh4 Ba3 26. Bd4 Bxb2+
+27. Kxb2 Ra8 28. Ka1 Qg2 29. Qf2 Qb7 30. Rd2 O-O 31. Rb1 Qd5 32. c4 Qa5 0-1
+
+[Event "Seoul"]
+[Site "?"]
+[Date "2017.??.??"]
+[Round "?"]
+[White "Jeong Yeon Woo"]
+[Black "Huh Eun Hong"]
+[Result "0-1"]
+[ECO "C55"]
+[PlyCount "44"]
+[EventDate "2017.??.??"]
+
+1. e4 e5 2. Nf3 Nc6 3. Bc4 Nf6 4. Nc3 Nxe4 5. Nxe4 d5 6. Bxd5 Qxd5 7. Nc3 Qd8
+8. O-O Bd6 9. d4 exd4 10. Nxd4 Nxd4 11. Qxd4 Bxh2+ 12. Kxh2 Qxd4 13. Be3 Qh4+
+14. Kg1 O-O 15. Rad1 Re8 16. Nd5 Re5 17. Nxc7 Rh5 18. f3 Bh3 19. Rd4 Qg3 20.
+Rf2 Bxg2 21. Rh4 Rxh4 22. Rxg2 Qe1# 0-1
+
+[Event "Seoul"]
+[Site "?"]
+[Date "2017.??.??"]
+[Round "?"]
+[White "Cho Yong Woo"]
+[Black "Jeong Yeon Woo"]
+[Result "0-1"]
+[ECO "C57"]
+[PlyCount "30"]
+[EventDate "2017.??.??"]
+
+1. e4 e5 2. Nf3 Nc6 3. Bc4 Nf6 4. Ng5 d5 5. exd5 Nxd5 6. d4 Be6 7. Nxe6 fxe6 8.
+dxe5 Nxe5 9. Bb5+ c6 10. Ba4 Qh4 11. Bb3 Rd8 12. Qe2 Bb4+ 13. c3 Bd6 14. O-O
+Nf3+ 15. Qxf3 Qxh2# 0-1
+
+[Event "Seoul"]
+[Site "?"]
+[Date "2017.??.??"]
+[Round "?"]
+[White "Kim Joon"]
+[Black "Jeong Yeon Woo"]
+[Result "1-0"]
+[ECO "C65"]
+[PlyCount "148"]
+[EventDate "2017.??.??"]
+
+1. e4 e5 2. Nf3 Nc6 3. Bb5 Nf6 4. O-O Bd6 5. Re1 O-O 6. c3 a6 7. Ba4 Bc5 8. d4
+Bd6 9. Bxc6 exd4 10. e5 dxc6 11. exd6 cxd6 12. Nxd4 c5 13. Nf3 Bg4 14. Nbd2 Re8
+15. h3 Bxf3 16. Nxf3 h6 17. Bf4 Ne4 18. Qd3 d5 19. Nd2 Qf6 20. Bg3 Qf5 21. Nxe4
+dxe4 22. Qe3 c4 23. Re2 Qb5 24. Qf4 Qd5 25. Rae1 f5 26. Rd2 Qf7 27. Rde2 Re6
+28. f3 Rae8 29. fxe4 fxe4 30. Qxf7+ Kxf7 31. Rf1+ Ke7 32. Rf4 Kd7 33. Rf7+ R8e7
+34. Rxe7+ Rxe7 35. Kf2 Kc6 36. Ke3 b5 37. Kd4 Rd7+ 38. Kxe4 Kb6 39. Kf5 Ka5 40.
+Kg6 b4 41. cxb4+ Kxb4 42. Be1+ Kb5 43. Bc3 a5 44. Bxg7 a4 45. Bxh6 Rd6+ 46. Kg5
+Rd5+ 47. Kf4 Rd6 48. Re5+ Kc6 49. Bf8 Rd2 50. Rc5+ Kb6 51. Be7 Rxb2 52. Rxc4
+Rf2+ 53. Ke3 Rxa2 54. g4 Rh2 55. h4 Kb5 56. Rb4+ Ka5 57. g5 a3 58. Kd3 a2 59.
+Rb8 Rh3+ 60. Kc2 Rc3+ 61. Kd2 Rc6 62. Ra8+ Kb5 63. Rxa2 Re6 64. Bf6 Rd6+ 65.
+Ke3 Re6+ 66. Kf4 Kc5 67. Rd2 Re1 68. h5 Rh1 69. h6 Rh3 70. g6 Rxh6 71. Kg5
+Rxg6+ 72. Kxg6 Kc4 73. Rd4+ Kb3 74. Kf7 Kc2 1-0
+
+[Event "Korean League"]
+[Site "?"]
+[Date "2017.??.??"]
+[Round "?"]
+[White "Choi Gyung Sook"]
+[Black "Jeong Yeon Woo"]
+[Result "1-0"]
+[ECO "C50"]
+[PlyCount "72"]
+[EventDate "2017.??.??"]
+
+1. e4 e5 2. Nf3 Nc6 3. Bc4 Bc5 4. O-O d6 5. c3 Bg4 6. d4 exd4 7. cxd4 Bb6 8. h3
+Bh5 9. Bb5 Nf6 10. d5 a6 11. Ba4 O-O 12. dxc6 bxc6 13. Bxc6 Rb8 14. Bg5 Bc5 15.
+b3 h6 16. Bxf6 Qxf6 17. Nbd2 Bd4 18. Rc1 Bc5 19. Re1 Ba3 20. e5 dxe5 21. Ne4
+Qe6 22. Bd7 Qb6 23. Rc6 Qa7 24. Qd3 Rb6 25. Nxe5 Bg6 26. Nxg6 fxg6 27. Qd5+ Kh8
+28. Qe6 Rxc6 29. Bxc6 Qd4 30. Qxg6 Bc5 31. Nxc5 Qxf2+ 32. Kh2 Qxe1 33. Be4 Kg8
+34. Qh7+ Kf7 35. Qg6+ Kg8 36. Ne6 Qc3 1-0
+
+[Event "Korean League"]
+[Site "?"]
+[Date "2017.??.??"]
+[Round "?"]
+[White "Jeong Yeon Woo"]
+[Black "Lim Tae Hwan"]
+[Result "1-0"]
+[ECO "B01"]
+[PlyCount "139"]
+[EventDate "2017.??.??"]
+
+1. e4 d5 2. exd5 Qxd5 3. Nc3 Qa5 4. Nf3 Nf6 5. d4 Bf5 6. Bc4 e6 7. a3 c6 8. O-O
+Nbd7 9. Bf4 Be7 10. b4 Qd8 11. b5 O-O 12. Bd3 c5 13. dxc5 Bxc5 14. Bxf5 exf5
+15. Qd3 Qa5 16. Nd5 Rfe8 17. Nxf6+ Nxf6 18. Qxf5 Qxb5 19. Nd4 Qb6 20. Rfb1 Qd8
+21. Nb5 Rc8 22. Rd1 Qe7 23. g3 a6 24. Nc3 Bxa3 25. Bg5 Rxc3 26. Bxf6 Qxf6 27.
+Qd7 h6 28. Qxe8+ Kh7 29. Qa4 Bc5 30. Rf1 b5 31. Qxa6 Qxa6 32. Rxa6 Rxc2 33. Ra5
+b4 34. Kg2 b3 35. Rb5 b2 36. Rb1 Bd4 37. Kf3 Rc1 38. R1xb2 Bxb2 39. Rxb2 Rc4
+40. h4 g5 41. h5 g4+ 42. Ke3 Rc5 43. Kf4 Rg5 44. Rb6 f5 45. Rb7+ Kg8 46. Ke5
+f4+ 47. Kxf4 Rxh5 48. Kxg4 Rh2 49. f4 h5+ 50. Kg5 Rh3 51. g4 h4 52. f5 Rh1 53.
+Kg6 Kf8 54. f6 Ke8 55. Kg7 Rf1 56. f7+ Kd8 57. f8=Q+ Rxf8 58. Kxf8 Kc8 59. Rh7
+Kd8 60. g5 Kc8 61. g6 h3 62. g7 h2 63. Rxh2 Kd7 64. g8=Q Kd6 65. Rh6+ Ke5 66.
+Qg5+ Kd4 67. Rh4+ Kd3 68. Qg3+ Ke2 69. Rh2+ Kf1 70. Qf2# 1-0
+
+[Event "Korean League"]
+[Site "?"]
+[Date "2017.??.??"]
+[Round "?"]
+[White "Lee Ga Hyeon"]
+[Black "Jeong Yeon Woo"]
+[Result "0-1"]
+[ECO "C55"]
+[PlyCount "72"]
+[EventDate "2017.??.??"]
+
+1. e4 e5 2. Nf3 Nc6 3. Bc4 Bc5 4. c3 Nf6 5. d4 Bb6 6. O-O exd4 7. cxd4 O-O 8.
+Bg5 d6 9. Nc3 Bg4 10. Qd3 Nb4 11. Qe3 Nc2 12. Qe2 Nxa1 13. Rxa1 Bxd4 14. Qd3
+Bxc3 15. bxc3 c5 16. Nd2 Qb6 17. Rb1 Qc6 18. Bd5 Nxd5 19. exd5 Qe8 20. Be3 b6
+21. Ne4 Bf5 22. Bf4 Bxe4 23. Qe3 Bxb1 24. Qxe8 Rfxe8 25. h3 Bxa2 26. g4 Bxd5
+27. Bxd6 a5 28. c4 Bxc4 29. h4 a4 30. h5 a3 31. Be5 Rxe5 32. f3 a2 33. Kh2 a1=Q
+34. f4 Re2+ 35. Kh3 Qh1+ 36. Kg3 Ra3# 0-1
+
+[Event "Korean League"]
+[Site "?"]
+[Date "2017.??.??"]
+[Round "?"]
+[White "Jeong Yeon Woo"]
+[Black "Nam Ki Seung"]
+[Result "1-0"]
+[ECO "C41"]
+[PlyCount "51"]
+[EventDate "2017.??.??"]
+
+1. e4 e5 2. Nf3 d6 3. Bc4 Nf6 4. O-O Be7 5. d4 Nc6 6. d5 Nxe4 7. dxc6 bxc6 8.
+Re1 Nc5 9. b4 Ne6 10. b5 O-O 11. bxc6 f6 12. Nfd2 Qe8 13. Qg4 d5 14. Bb5 Nd4
+15. Qg3 Nxb5 16. Nf3 Qxc6 17. Bh6 Rf7 18. Re2 Ba6 19. Rd2 Qc4 20. Nh4 Na3 21.
+Nxa3 Bxa3 22. Nf5 Kf8 23. Bxg7+ Ke8 24. Qxa3 Qf4 25. Bxf6 Rxf6 26. Qe7# 1-0
+
+[Event "Korean League"]
+[Site "?"]
+[Date "2017.??.??"]
+[Round "?"]
+[White "Jeong Yeon Woo"]
+[Black "Winklehner"]
+[Result "1-0"]
+[ECO "B00"]
+[PlyCount "9"]
+[EventDate "2017.??.??"]
+
+1. e4 Nc6 2. Bc4 b5 3. Bb3 Bb7 4. Qh5 Nd4 5. Qxf7# 1-0
+
+[Event "Korean League"]
+[Site "?"]
+[Date "2017.??.??"]
+[Round "?"]
+[White "Lee Eun Jae"]
+[Black "Jeong Yeon Woo"]
+[Result "1-0"]
+[ECO "C50"]
+[PlyCount "63"]
+[EventDate "2017.??.??"]
+
+1. e4 e5 2. Nf3 Nc6 3. Nc3 Nf6 4. Bc4 h6 5. d3 Bc5 6. a3 Ng4 7. O-O d6 8. b4
+Bd4 9. Nxd4 Nxd4 10. Be3 Nxe3 11. fxe3 Ne6 12. d4 f6 13. Qg4 Qe7 14. Nd5 Nxd4
+15. Qg6+ Kd7 16. Nxe7 Kxe7 17. exd4 Re8 18. Qf7+ Kd8 19. Qxg7 Re7 20. Qf8+ Kd7
+21. Rxf6 exd4 22. Raf1 b6 23. Bb5+ c6 24. Bxc6+ Kxc6 25. Qxe7 Kb5 26. Qxd6 Bg4
+27. Qc6+ Ka6 28. Qxa8 h5 29. b5+ Kxb5 30. Qxa7 d3 31. Qxb6+ Ka4 32. Qb4# 1-0
+
+[Event "Korean League"]
+[Site "?"]
+[Date "2017.??.??"]
+[Round "?"]
+[White "Jeong Yeon Woo"]
+[Black "Hwang Si Hyeon"]
+[Result "1-0"]
+[ECO "B23"]
+[PlyCount "97"]
+[EventDate "2017.??.??"]
+
+1. e4 c5 2. Bc4 d6 3. Nc3 Nc6 4. d3 Nf6 5. Nd5 e6 6. Nxf6+ Qxf6 7. Nf3 g6 8.
+Bb5 Bg7 9. c3 O-O 10. Bg5 Qxc3+ 11. bxc3 Bxc3+ 12. Bd2 Bxa1 13. Qxa1 a6 14.
+Bxc6 bxc6 15. Bh6 e5 16. Bxf8 Kxf8 17. O-O Rb8 18. Rb1 Bb7 19. Ng5 Kg7 20. f4
+f6 21. Nh3 Kf7 22. fxe5 fxe5 23. Ng5+ Kg7 24. Ne6+ Kf7 25. Nc7 Ke7 26. Nxa6
+Bxa6 27. Rxb8 Bxd3 28. Rb6 Bxe4 29. Qe1 Bd5 30. a4 Kd7 31. Rb2 c4 32. a5 c5 33.
+a6 Bc6 34. Qc3 Bd5 35. g4 Ke6 36. h4 h5 37. gxh5 gxh5 38. Qh3+ Ke7 39. Qf5 c3
+40. Rc2 Be6 41. Qxe6+ Kxe6 42. Rxc3 e4 43. a7 d5 44. Rxc5 d4 45. a8=Q e3 46.
+Qa6+ Kd7 47. Rd5+ Ke7 48. Rxh5 Kf7 49. Rb5 1-0
+
+[Event "Korean League"]
+[Site "?"]
+[Date "2017.??.??"]
+[Round "?"]
+[White "Oh Si Youn"]
+[Black "Jeong Yeon Woo"]
+[Result "1-0"]
+[ECO "D02"]
+[PlyCount "39"]
+[EventDate "2017.??.??"]
+
+1. d4 d5 2. Bf4 Nc6 3. Nf3 Nf6 4. e3 Bg4 5. c4 e6 6. Qb3 Bb4+ 7. Nc3 Bxf3 8.
+gxf3 dxc4 9. Bxc4 b6 10. Bb5 O-O 11. Bxc6 Bxc3+ 12. Qxc3 Rc8 13. Rg1 Nd5 14.
+Bxd5 exd5 15. e4 c6 16. Bh6 Re8 17. Bxg7 Qd7 18. Qe3 Re6 19. Bf6+ Kf8 20. Qh6+
+1-0
+
+[Event "Korean League"]
+[Site "?"]
+[Date "2017.??.??"]
+[Round "?"]
+[White "Jeong Yeon Woo"]
+[Black "Yoon Min Young"]
+[Result "1-0"]
+[ECO "B50"]
+[PlyCount "81"]
+[EventDate "2017.??.??"]
+
+1. e4 c5 2. Nf3 d6 3. Bc4 h6 4. c3 a6 5. d4 cxd4 6. cxd4 Nc6 7. Nc3 e6 8. O-O
+b5 9. Bd3 Nf6 10. Re1 Qb6 11. Bf1 Be7 12. Be3 Qc7 13. a3 Ng4 14. Bf4 g5 15. Bg3
+Nf6 16. Qd3 Rg8 17. h3 h5 18. e5 h4 19. Bh2 Nd7 20. Ne4 d5 21. Nc3 g4 22. hxg4
+Rxg4 23. Rad1 Nb6 24. Qh7 Nc4 25. Re2 b4 26. Nb1 Rb8 27. b3 Nxa3 28. Red2 Qb6
+29. Kh1 Nxb1 30. Qxb1 a5 31. Be2 Ba6 32. Bxa6 Qxa6 33. Ra2 Qb6 34. Qd3 Qb5 35.
+Qd2 Ra8 36. Qh6 Bf8 37. Qh5 Re4 38. Ng5 Rxd4 39. Qxf7+ Kd8 40. Nxe6+ Kc8 41.
+Qc7# 1-0
+
+[Event "Korean League"]
+[Site "?"]
+[Date "2017.??.??"]
+[Round "?"]
+[White "Park Seong Hyeon"]
+[Black "Jeong Yeon Woo"]
+[Result "0-1"]
+[ECO "C53"]
+[PlyCount "76"]
+[EventDate "2017.??.??"]
+
+1. e4 e5 2. Nf3 Nc6 3. Bc4 Bc5 4. c3 d6 5. d4 Bb6 6. dxe5 Nxe5 7. Nxe5 dxe5 8.
+Qxd8+ Kxd8 9. O-O f6 10. Re1 Ne7 11. Be3 Bxe3 12. Rxe3 Nc6 13. Nd2 Na5 14. h3
+Nxc4 15. Nxc4 b5 16. Na3 c6 17. Rd1+ Ke7 18. Red3 Be6 19. Rd6 Rac8 20. b3 a5
+21. R6d3 Rhd8 22. c4 a4 23. cxb5 axb3 24. axb3 Rxd3 25. Rxd3 cxb5 26. Nxb5 Rc1+
+27. Kh2 Rb1 28. Rc3 Rxb3 29. Rxb3 Bxb3 30. g4 g5 31. Kg3 Bc4 32. Nc3 Kd6 33. h4
+h6 34. f3 Kc5 35. hxg5 hxg5 36. Kf2 Kd4 37. Ne2+ Kd3 38. Nc1+ Kd2 0-1
+
+[Event "Seoul"]
+[Site "?"]
+[Date "2018.??.??"]
+[Round "?"]
+[White "Jeong Yeon Woo"]
+[Black "Kim Chang Hyung"]
+[Result "0-1"]
+[ECO "B07"]
+[PlyCount "90"]
+[EventDate "2018.??.??"]
+
+1. e4 d6 2. Bc4 Nf6 3. Nc3 Nbd7 4. d4 e5 5. Nge2 Be7 6. f4 exd4 7. Qxd4 Nb6 8.
+Bd3 c5 9. Bb5+ Bd7 10. Qd3 a6 11. Bxd7+ Qxd7 12. h3 O-O 13. b3 Ne8 14. Bb2 Bf6
+15. O-O-O Qc6 16. Ng3 c4 17. Qf3 cxb3 18. axb3 Rc8 19. Rd3 Nc7 20. Qe2 Nb5 21.
+Nxb5 Bxb2+ 22. Kxb2 Qxb5 23. Rd4 Qc5 24. Rd3 Qb4 25. Kc1 Qa3+ 26. Kd2 Qa5+ 27.
+Ke3 Qc5+ 28. Kf3 Rfe8 29. Nf5 Rcd8 30. Rhd1 Re6 31. Qd2 Nc8 32. Qc3 Qxc3 33.
+Rxc3 Rde8 34. Rd4 g6 35. Ne3 Nb6 36. g4 Kg7 37. Nc4 Rc8 38. Rcd3 Nxc4 39. bxc4
+a5 40. Rb3 Re7 41. Ke3 Rec7 42. Kd3 a4 43. Ra3 b5 44. cxb5 Rxc2 45. Raxa4 R8c3#
+0-1
+
+[Event "Seoul"]
+[Site "?"]
+[Date "2018.??.??"]
+[Round "?"]
+[White "Kang Tae Hyung"]
+[Black "Jeong Yeon Woo"]
+[Result "1-0"]
+[ECO "C47"]
+[PlyCount "61"]
+[EventDate "2018.??.??"]
+
+1. e4 e5 2. Nf3 Nc6 3. Nc3 Nf6 4. d4 exd4 5. Nxd4 Bc5 6. Be3 Bxd4 7. Bxd4 O-O
+8. Be3 h6 9. Bc4 d6 10. f3 Re8 11. Qd2 Ne5 12. Bb3 Bd7 13. O-O-O a5 14. a3 Qe7
+15. Rdf1 Be6 16. Nd5 Nxd5 17. exd5 Bd7 18. Re1 Qd8 19. Bd4 f6 20. f4 Nf7 21. h3
+c6 22. dxc6 Bxc6 23. Rxe8+ Bxe8 24. g4 Bc6 25. Re1 Qc7 26. g5 fxg5 27. fxg5 Kh7
+28. g6+ Kxg6 29. Qd3+ Kg5 30. Qg3+ Kf5 31. Be6# 1-0
+
+[Event "Seoul"]
+[Site "?"]
+[Date "2018.??.??"]
+[Round "?"]
+[White "Jeong Yeon Woo"]
+[Black "Ryn Joon"]
+[Result "1-0"]
+[ECO "C59"]
+[PlyCount "51"]
+[EventDate "2018.??.??"]
+
+1. e4 e5 2. Nf3 Nc6 3. Bc4 Nf6 4. Ng5 d5 5. exd5 Na5 6. Bb5+ c6 7. dxc6 bxc6 8.
+Be2 h6 9. Nf3 e4 10. Ne5 Qd4 11. Ng4 Nh5 12. c3 Qd5 13. Ne3 Qg5 14. Bxh5 g6 15.
+Bg4 f5 16. h4 Qf6 17. Be2 Bc5 18. b4 Bxb4 19. Qa4 f4 20. Nd5 Qe5 21. cxb4 Qxa1
+22. bxa5 Qxb1 23. Qxc6+ Kf7 24. Qf6+ Kg8 25. Ne7+ Kh7 26. Qf7# 1-0
+
+[Event "Seoul"]
+[Site "?"]
+[Date "2018.??.??"]
+[Round "?"]
+[White "Park Seong Bin"]
+[Black "Jeong Yeon Woo"]
+[Result "1-0"]
+[ECO "C42"]
+[PlyCount "135"]
+[EventDate "2018.??.??"]
+
+1. e4 e5 2. Nf3 Nf6 3. Nxe5 d6 4. Nf3 Qe7 5. d3 Bg4 6. Be2 d5 7. O-O Nc6 8.
+exd5 Nxd5 9. c4 Nf6 10. Re1 O-O-O 11. Nc3 Re8 12. Bg5 h6 13. Nd5 Qd8 14. Bh4 g5
+15. Nxf6 Qxf6 16. Bg3 Bb4 17. Rf1 Re6 18. d4 Re4 19. d5 Ne7 20. Be5 Rxe5 21.
+Nxe5 Qxe5 22. Bxg4+ Kb8 23. Qb3 Bd6 24. g3 h5 25. Rae1 Qd4 26. Bf3 Qg7 27. c5
+Be5 28. d6 c6 29. dxe7 f6 30. Bxc6 Qxe7 31. Rd1 Qc7 32. Bd7 Qxc5 33. Rc1 Qe7
+34. Qe6 Qxe6 35. Bxe6 a6 36. b3 Ka7 37. Rc8 Rh7 38. Rd1 Re7 39. Bf5 Bb2 40. Rh8
+Re5 41. Bc8 g4 42. Rh7 Rb5 43. Rdd7 Kb6 44. Rxb7+ Ka5 45. Rxb5+ axb5 46. Rxh5
+Kb4 47. Bd7 Ka3 48. Rxb5 Kxa2 49. Bxg4 Bc3 50. h4 Ka3 51. h5 Bb4 52. Rxb4 Kxb4
+53. h6 Kxb3 54. h7 f5 55. h8=Q fxg4 56. Qd4 Kc2 57. f3 gxf3 58. Kf2 Kb3 59. Qc5
+Kb2 60. Kxf3 Kb3 61. Qd4 Kc2 62. Qe3 Kb2 63. g4 Kc2 64. g5 Kb2 65. g6 Kc2 66.
+g7 Kb2 67. g8=Q Kc2 68. Qgb3# 1-0
+
+[Event "Seoul"]
+[Site "?"]
+[Date "2018.??.??"]
+[Round "?"]
+[White "Jeong Yeon Woo"]
+[Black "Kim Ji Hwan"]
+[Result "1-0"]
+[ECO "C27"]
+[PlyCount "111"]
+[EventDate "2018.??.??"]
+
+1. e4 e5 2. Bc4 Nf6 3. Nc3 Nxe4 4. Nxe4 d5 5. Bd3 dxe4 6. Bxe4 Bc5 7. Nf3 Qd6
+8. c3 Nc6 9. b4 Bb6 10. O-O f5 11. Bc2 e4 12. Re1 O-O 13. Bb3+ Be6 14. Ng5 Nd8
+15. a4 a6 16. Ba3 Qd7 17. a5 Ba7 18. b5 Re8 19. bxa6 bxa6 20. Ba4 c6 21. Nxe6
+Nxe6 22. Bb3 Kh8 23. Bb2 Nc5 24. Bc4 Nd3 25. Bxd3 Qxd3 26. Re2 Red8 27. Kh1 f4
+28. Qe1 Re8 29. Bc1 Rab8 30. h3 Rb5 31. Ra4 f3 32. Rexe4 fxg2+ 33. Kg1 Rf8 34.
+Rf4 Qf1+ 35. Qxf1 gxf1=Q+ 36. Kxf1 Rbf5 37. Rxf5 Rxf5 38. d4 c5 39. Be3 Kg8 40.
+Kg2 Kf7 41. Rc4 cxd4 42. cxd4 Kg6 43. Rc6+ Rf6 44. Rxf6+ Kxf6 45. f4 Ke6 46.
+Kf3 Kd5 47. f5 Bxd4 48. Bxd4 Kxd4 49. Kf4 Kc5 50. Ke5 Kb5 51. Ke6 Kxa5 52. Kf7
+Kb5 53. Kxg7 a5 54. f6 a4 55. f7 a3 56. f8=Q 1-0
+
+[Event "Korean League"]
+[Site "?"]
+[Date "2018.??.??"]
+[Round "?"]
+[White "Jeong Yeon Woo"]
+[Black "Kim Min Jung"]
+[Result "1-0"]
+[ECO "C42"]
+[PlyCount "25"]
+[EventDate "2018.??.??"]
+
+1. e4 e5 2. Nf3 Nf6 3. Nc3 Bb4 4. d3 Nc6 5. Bd2 O-O 6. a3 Bc5 7. Bg5 a6 8. Nd5
+h6 9. Nxf6+ gxf6 10. Bxh6 Re8 11. Nh4 Nd4 12. Qg4+ Kh7 13. Qg7# 1-0
+
+[Event "Korean League"]
+[Site "?"]
+[Date "2018.??.??"]
+[Round "?"]
+[White "Hyung Nam Jung"]
+[Black "Jeong Yeon Woo"]
+[Result "0-1"]
+[ECO "B12"]
+[PlyCount "44"]
+[EventDate "2018.??.??"]
+
+1. e4 c6 2. d4 d5 3. e5 f6 4. Nf3 e6 5. Bf4 c5 6. Be2 Qe7 7. c4 cxd4 8. Qxd4
+Qb4+ 9. Nbd2 Bc5 10. Qc3 Qb6 11. exf6 Bxf2+ 12. Kd1 Nxf6 13. Be5 Nbd7 14. Bd4
+Bxd4 15. Nxd4 Nc5 16. cxd5 Nxd5 17. Bh5+ g6 18. Qf3 Qxb2 19. Rb1 Nc3+ 20. Ke1
+Nxb1 21. Bxg6+ hxg6 22. Rf1 Qxd2# 0-1
+
+[Event "Korean League"]
+[Site "?"]
+[Date "2018.??.??"]
+[Round "?"]
+[White "Jeong Yeon Woo"]
+[Black "Choi Ik Jun"]
+[Result "0-1"]
+[ECO "C53"]
+[PlyCount "58"]
+[EventDate "2018.??.??"]
+
+1. e4 e5 2. Nf3 Nc6 3. Bc4 Bc5 4. c3 Qe7 5. d4 Bb6 6. Ng5 Nh6 7. Qf3 O-O 8. Nh3
+exd4 9. Bxh6 gxh6 10. Qg4+ Kh8 11. O-O d5 12. Qf4 Bxh3 13. Bxd5 Be6 14. Bxc6
+bxc6 15. Qe5+ f6 16. Qf4 Qg7 17. Re1 d3 18. Qf3 Rad8 19. Nd2 f5 20. exf5 Rxf5
+21. Qxc6 Bxf2+ 22. Kh1 Bxe1 23. Qxe6 Re5 24. Rxe1 Rxe6 25. Rxe6 Qf7 26. Ra6 c5
+27. h3 Qf4 28. Nf3 d2 29. Nxd2 Rxd2 0-1
+
+[Event "Korean League"]
+[Site "?"]
+[Date "2018.??.??"]
+[Round "?"]
+[White "Lee Eun Jae"]
+[Black "Jeong Yeon Woo"]
+[Result "0-1"]
+[ECO "C50"]
+[PlyCount "104"]
+[EventDate "2018.??.??"]
+
+1. e4 e5 2. Nf3 Nf6 3. Nc3 Nc6 4. Bc4 Bc5 5. d3 d6 6. Bg5 h6 7. Bxf6 Qxf6 8.
+Qd2 Bg4 9. Rg1 g6 10. h3 Bxf3 11. gxf3 Qxf3 12. Rg3 Qh1+ 13. Ke2 Nd4+ 14. Ke3
+Qxa1 15. f4 Nb3+ 16. Ke2 Nxd2 17. Kxd2 Qxb2 18. Na4 Qb4+ 19. Nc3 Bd4 20. f5
+Qxc3+ 21. Kc1 Qa1+ 22. Kd2 Bc3+ 23. Ke2 Qe1+ 24. Kf3 Qd1+ 25. Kg2 Qe2+ 26. Kh1
+gxf5 27. exf5 O-O-O 28. Bxf7 Rdf8 29. Be6+ Kb8 30. Rg2 Qf3 31. Kh2 Qf4+ 32. Kh1
+c5 33. Rg4 Qxg4 34. hxg4 Rhg8 35. Bxg8 Rxg8 36. f6 Rf8 37. g5 hxg5 38. Kg2 Rxf6
+39. Kg3 Rf4 40. Kh3 c4 41. a3 cxd3 42. cxd3 e4 43. dxe4 Rxe4 44. Kg3 Rf4 45.
+Kh3 d5 46. Kg3 d4 47. a4 d3 48. Kh3 d2 49. Kg3 d1=Q 50. Kh2 Rg4 51. a5 Qg1+ 52.
+Kh3 Rh4# 0-1
+
+[Event "Korean League"]
+[Site "?"]
+[Date "2018.??.??"]
+[Round "?"]
+[White "Lee Seo Jun"]
+[Black "Jeong Yeon Woo"]
+[Result "0-1"]
+[ECO "C42"]
+[PlyCount "114"]
+[EventDate "2018.??.??"]
+
+1. e4 e5 2. Nf3 Nc6 3. Nc3 Nf6 4. Bc4 Bb4 5. a3 Bxc3 6. dxc3 Nxe4 7. Qd5 Nd6 8.
+Nxe5 Qe7 9. Bf4 Nxc4 10. Qxc4 Nxe5 11. Qe2 d6 12. O-O O-O 13. Rfe1 Re8 14. Qe3
+Kf8 15. Qe4 Ng6 16. Qxe7+ Rxe7 17. Rxe7 Nxe7 18. Re1 Bf5 19. Re2 Re8 20. Kf1
+Nd5 21. Rxe8+ Kxe8 22. Be3 Nxe3+ 23. fxe3 Bxc2 24. Ke2 f5 25. Kf3 g5 26. h3 h5
+27. g4 Be4+ 28. Kg3 hxg4 29. hxg4 Kf7 30. gxf5 Bxf5 31. Kf3 Ke6 32. e4 Bg6 33.
+Kg4 Bxe4 34. Kxg5 c5 35. Kf4 Kd5 36. Ke3 b5 37. b4 cxb4 38. axb4 Bc2 39. Kd2
+Bb3 40. Kd3 Bc4+ 41. Ke3 Kc6 42. Kd4 d5 43. Ke3 Kb6 44. Kd2 a5 45. bxa5+ Kxa5
+46. Kc2 Ka4 47. Kb2 b4 48. cxb4 Kxb4 49. Kc2 Kc5 50. Kc3 d4+ 51. Kc2 Kb4 52.
+Kd2 Kb3 53. Kc1 Kc3 54. Kd1 d3 55. Kc1 Bb3 56. Kb1 d2 57. Ka1 d1=R# 0-1
+
+[Event "Korean League"]
+[Site "?"]
+[Date "2018.??.??"]
+[Round "?"]
+[White "Jeong Yeon Woo"]
+[Black "Jung So Eun"]
+[Result "1-0"]
+[ECO "C29"]
+[PlyCount "31"]
+[EventDate "2018.??.??"]
+
+1. e4 e5 2. Nc3 Nf6 3. f4 exf4 4. d4 d6 5. Bxf4 Ng4 6. Nf3 Bd7 7. h3 Nh6 8. Bc4
+Nc6 9. a3 Qe7 10. Qd3 g6 11. Nd5 Qd8 12. Bg5 Ne7 13. Nxe7 Bxe7 14. Bxh6 c6 15.
+Qb3 b6 16. Bxf7# 1-0
+
+[Event "Korean League"]
+[Site "?"]
+[Date "2018.??.??"]
+[Round "?"]
+[White "Jeong Yeon Woo"]
+[Black "Choi Hyo Mook"]
+[Result "1-0"]
+[ECO "C29"]
+[PlyCount "87"]
+[EventDate "2018.??.??"]
+
+1. e4 e5 2. Nc3 Nf6 3. f4 exf4 4. d4 d5 5. e5 Qe7 6. Be2 Ne4 7. Nxe4 dxe4 8.
+Bxf4 g5 9. Bd2 Nc6 10. c3 Bh6 11. Bg4 f5 12. Bh5+ Kf8 13. Be2 Bg7 14. Qb3 b6
+15. O-O-O Na5 16. Qb4 Bb7 17. Qxe7+ Kxe7 18. Bxg5+ Kf7 19. Nh3 h6 20. Be3 Rhe8
+21. Bh5+ Ke7 22. Bxe8 Kxe8 23. Rhf1 Nc4 24. Bd2 e3 25. Rg1 exd2+ 26. Kb1 Be4+
+27. Ka1 Bc2 28. b3 Bxd1 29. Rxd1 Ne3 30. Rxd2 Nf1 31. Rf2 Ne3 32. Rf3 Nc2+ 33.
+Kb2 Ne1 34. Re3 Nxg2 35. Rg3 Bxe5 36. Rg8+ Kd7 37. Rxa8 Bxh2 38. Rh8 f4 39.
+Rxh6 f3 40. Rh7+ Ke6 41. Ng5+ Kf5 42. Nxf3 Bf4 43. Nh4+ Kg5 44. Nxg2 1-0
+
+[Event "Korean League"]
+[Site "?"]
+[Date "2018.??.??"]
+[Round "?"]
+[White "Yoo Dong Hun"]
+[Black "Jeong Yeon Woo"]
+[Result "0-1"]
+[ECO "D10"]
+[PlyCount "80"]
+[EventDate "2018.??.??"]
+
+1. d4 d5 2. c4 c6 3. Nc3 Nf6 4. Bg5 Nbd7 5. f3 h6 6. Bxf6 Nxf6 7. e4 e6 8. e5
+Nd7 9. c5 b6 10. b4 a5 11. a3 axb4 12. axb4 Rxa1 13. Qxa1 Qh4+ 14. g3 Qxd4 15.
+Nge2 Qxb4 16. Qa8 Kd8 17. Qxc6 Bxc5 18. Kd2 d4 19. Nxd4 Qxd4+ 20. Bd3 Nxe5 21.
+Qb5 Nxf3+ 22. Kc2 Qf2+ 23. Kb3 Nd4+ 24. Kc4 Nxb5 25. Nxb5 Qa2+ 26. Kc3 Qa5+ 27.
+Kc2 Ba6 28. Na7 Bxd3+ 29. Kxd3 Qxa7 30. h4 Qa2 31. Kc3 b5 32. Rd1+ Ke7 33. Rd2
+b4+ 34. Kd3 Rd8+ 35. Ke4 Qxd2 36. h5 b3 37. g4 b2 38. g5 b1=R 39. gxh6 Rc8 40.
+h7 Qe3# 0-1
+
+[Event "Korean League"]
+[Site "?"]
+[Date "2018.??.??"]
+[Round "?"]
+[White "Kim Do Young"]
+[Black "Jeong Yeon Woo"]
+[Result "0-1"]
+[ECO "B00"]
+[PlyCount "92"]
+[EventDate "2018.??.??"]
+
+1. e4 b6 2. d4 Bb7 3. Nc3 e6 4. Bc4 Bb4 5. Qg4 g6 6. Bd2 Nf6 7. Qe2 Bxc3 8.
+Bxc3 Bxe4 9. f3 Bb7 10. d5 O-O 11. dxe6 fxe6 12. O-O-O Bd5 13. Bxf6 Qxf6 14.
+Rxd5 c6 15. Rd2 d5 16. Bb3 Nd7 17. Qe3 Rac8 18. Ne2 c5 19. a3 Rfe8 20. Re1 Qh4
+21. Rh1 b5 22. c4 dxc4 23. Rxd7 cxb3 24. Qxb3 a6 25. Qc3 Qh6+ 26. Kb1 Rf8 27.
+Qe5 Rc6 28. Rd6 Rxd6 29. Qxd6 Qe3 30. Re1 a5 31. Qa6 Qd3+ 32. Ka1 Qd2 33. Qxe6+
+Rf7 34. Nc3 b4 35. Nd5 bxa3 36. bxa3 Qd4+ 37. Ka2 Qd2+ 38. Kb3 Qd3+ 39. Ka4
+Qc2+ 40. Kxa5 Qd2+ 41. Ka6 Qd3+ 42. Kb6 Qb3+ 43. Kxc5 Qxa3+ 44. Kc4 Qa2+ 45.
+Kd4 Qd2+ 46. Ke4 Qxe1+ 0-1
+
+[Event "Korean League"]
+[Site "?"]
+[Date "2018.??.??"]
+[Round "?"]
+[White "Jeong Yeon Woo"]
+[Black "Lee Tae Hee"]
+[Result "0-1"]
+[ECO "D52"]
+[PlyCount "76"]
+[EventDate "2018.??.??"]
+
+1. d4 Nf6 2. c4 e6 3. Nc3 d5 4. Bg5 c6 5. e3 Nbd7 6. Nf3 Qa5 7. a3 Be7 8. Qc2
+h6 9. Bh4 g5 10. Bg3 Ne4 11. b4 Bxb4 12. axb4 Qxa1+ 13. Nd1 a5 14. cxd5 exd5
+15. Be5 Rg8 16. h4 g4 17. Nd2 Nxd2 18. Qxd2 Nxe5 19. dxe5 axb4 20. Qxb4 Qxe5
+21. Bd3 Ra1 22. O-O f5 23. g3 h5 24. Re1 Kd7 25. Kg2 Re8 26. Bc2 Kc7 27. Re2
+Qe7 28. Qf4+ Qd6 29. Qg5 d4 30. Qxh5 Re7 31. Nb2 Ra2 32. Bb3 Ra6 33. Bc4 b5 34.
+Bd3 dxe3 35. fxe3 Ra3 36. Bxf5 Raxe3 37. Rxe3 Rxe3 38. Bxg4 Qxg3+ 0-1
+
+[Event "Korean League"]
+[Site "?"]
+[Date "2018.??.??"]
+[Round "?"]
+[White "Jeong Yeon Woo"]
+[Black "Cho Yong Woo"]
+[Result "0-1"]
+[ECO "D53"]
+[PlyCount "82"]
+[EventDate "2018.??.??"]
+
+1. d4 d5 2. Nf3 Nf6 3. c4 c6 4. Nc3 Nbd7 5. Bg5 h6 6. Bh4 e6 7. e3 Be7 8. cxd5
+cxd5 9. Bb5 a6 10. Ba4 b5 11. Bb3 O-O 12. a3 Bb7 13. Bg3 b4 14. axb4 Bxb4 15.
+O-O a5 16. Nb5 Ba6 17. Ba4 Qb6 18. Qe2 Rab8 19. Bxb8 Rxb8 20. Qc2 Bxb5 21. Bxb5
+Qxb5 22. Rfc1 Bd6 23. Ra2 Ra8 24. Nd2 Qb8 25. Nb3 Ng4 26. g3 a4 27. Nd2 a3 28.
+bxa3 Rxa3 29. Rb1 Qa8 30. Rxa3 Qxa3 31. Qc8+ Nf8 32. Rf1 Qb2 33. Nf3 Qe2 34.
+Kg2 Nxe3+ 35. Kh3 Qxf1+ 36. Kh4 Nf5+ 37. Kg4 Qxf2 38. Ne5 Qxd4+ 39. Kh3 Qxe5
+40. Qc2 Nxg3 41. hxg3 Qxg3# 0-1
+
+[Event "Korean League"]
+[Site "?"]
+[Date "2018.??.??"]
+[Round "?"]
+[White "Jeong Yeon Woo"]
+[Black "Jin Seo Hee"]
+[Result "1-0"]
+[ECO "A01"]
+[PlyCount "43"]
+[EventDate "2018.??.??"]
+
+1. b3 e5 2. Bb2 Nc6 3. e3 a6 4. c4 g6 5. f4 Bg7 6. Nf3 d6 7. h3 Bf5 8. d3 Qe7
+9. Qe2 Nb4 10. e4 Nh6 11. exf5 Nxf5 12. Kf2 O-O-O 13. a3 Nxd3+ 14. Qxd3 e4 15.
+Qe2 Bxb2 16. Qxb2 exf3 17. Qc3 Qh4+ 18. Kg1 Qg3 19. Qxf3 Qe1 20. Qf2 Qe4 21.
+Nd2 Qc2 22. Nf3 1-0
+
+[Event "Korean League"]
+[Site "?"]
+[Date "2018.??.??"]
+[Round "?"]
+[White "Lee You Jip"]
+[Black "Jeong Yeon Woo"]
+[Result "0-1"]
+[ECO "B02"]
+[PlyCount "74"]
+[EventDate "2018.??.??"]
+
+1. e4 Nf6 2. Nc3 d5 3. e5 d4 4. Bb5+ c6 5. Ba4 dxc3 6. exf6 cxd2+ 7. Bxd2 gxf6
+8. Nf3 e5 9. h3 Bc5 10. O-O Rg8 11. Nh4 Qd4 12. Nf5 Bxf5 13. Bg5 Rxg5 14. Qxd4
+Bxd4 15. g3 Rxg3+ 16. Kh2 Rxh3+ 17. Kg2 Nd7 18. Rh1 Rxh1 19. Rxh1 Be4+ 20. f3
+Bd5 21. c3 Bb6 22. Bb3 O-O-O 23. Bxd5 Rg8+ 24. Kh3 cxd5 25. Rh2 d4 26. cxd4
+exd4 27. b4 Ne5 28. Rc2+ Kd7 29. f4 Nf3 30. Rf2 Ng1+ 31. Kh4 d3 32. Rd2 Nf3+
+33. Kh3 Nxd2 34. b5 Nf1 35. Kh4 d2 36. Kh3 d1=Q 37. Kh4 Qg4# 0-1
+
+[Event "Korean League"]
+[Site "?"]
+[Date "2018.??.??"]
+[Round "?"]
+[White "Kim Hyung Joon"]
+[Black "Jeong Yeon Woo"]
+[Result "0-1"]
+[ECO "C50"]
+[PlyCount "56"]
+[EventDate "2018.??.??"]
+
+1. e4 e5 2. Nf3 Nc6 3. Bc4 f5 4. d3 Nf6 5. Nc3 Bb4 6. Qe2 d6 7. a3 Bxc3+ 8.
+bxc3 h6 9. O-O Qe7 10. Re1 Bd7 11. Rb1 Na5 12. Ba2 O-O-O 13. Qe3 b6 14. Bd2 g5
+15. c4 Nc6 16. a4 g4 17. Nh4 f4 18. Qe2 Nd4 19. Qd1 Rdg8 20. Qc1 Nxe4 21. dxe4
+Qxh4 22. Qb2 g3 23. fxg3 fxg3 24. hxg3 Qxg3 25. Re2 Nxe2+ 26. Kf1 Qxg2+ 27. Ke1
+Ng3 28. Be3 Qe2# 0-1
+
+[Event "Korean League"]
+[Site "?"]
+[Date "2018.??.??"]
+[Round "?"]
+[White "Jeong Yeon Woo"]
+[Black "Kim Tae Yun"]
+[Result "1-0"]
+[ECO "A00"]
+[PlyCount "97"]
+[EventDate "2018.??.??"]
+
+1. b4 e5 2. Bb2 Nc6 3. b5 Nce7 4. Bxe5 d5 5. e3 f6 6. Bb2 Bd7 7. Nf3 Ng6 8. c4
+N8e7 9. Qb3 Be6 10. Nd4 dxc4 11. Bxc4 Bxc4 12. Qxc4 Qd5 13. Qxd5 Nxd5 14. O-O
+O-O-O 15. Ne6 Re8 16. Nxf8 Rexf8 17. Nc3 Nxc3 18. Bxc3 Rd8 19. Rfd1 Ne5 20.
+Bxe5 fxe5 21. f3 Rhf8 22. d4 Rfe8 23. dxe5 Rxd1+ 24. Rxd1 Rxe5 25. Kf2 Rxb5 26.
+Kg3 Rg5+ 27. Kh3 Re5 28. e4 Ra5 29. Rd2 b6 30. Kg4 b5 31. Kf5 b4+ 32. Ke6 Rh5
+33. h3 Rh6+ 34. Kf7 Rd6 35. Rxd6 cxd6 36. Kxg7 Kb7 37. f4 Kb6 38. f5 Kb5 39. f6
+Ka4 40. f7 Ka3 41. f8=Q Kxa2 42. Qxd6 Ka3 43. e5 Ka4 44. e6 b3 45. e7 b2 46.
+e8=Q+ Kb3 47. Qee6+ Kc2 48. Qc4+ Kb1 49. Qd1# 1-0
+
+[Event "Korean League"]
+[Site "?"]
+[Date "2018.??.??"]
+[Round "?"]
+[White "Jeong Yeon Woo"]
+[Black "Kwak Chang Nam"]
+[Result "1/2-1/2"]
+[ECO "A00"]
+[PlyCount "112"]
+[EventDate "2018.??.??"]
+
+1. g4 e6 2. Nf3 Nc6 3. c4 Bc5 4. Nc3 b6 5. Bg2 Bb7 6. d4 Bb4 7. Bd2 Nge7 8. e3
+O-O 9. Qc2 Ng6 10. h4 d5 11. h5 Nge7 12. Ng5 g6 13. hxg6 Nxg6 14. Nxh7 Re8 15.
+cxd5 exd5 16. Nxd5 Bxd2+ 17. Kxd2 Re6 18. f4 Nxd4 19. exd4 Bxd5 20. Rh6 Bxg2
+21. Rxg6+ fxg6 22. Qc4 Qd5 23. Qxd5 Bxd5 24. f5 Kxh7 25. fxe6 Bxe6 26. g5 Rf8
+27. Re1 Re8 28. d5 Rd8 29. Rxe6 Rxd5+ 30. Kc3 Rd7 31. b4 c5 32. bxc5 bxc5 33.
+Kc4 Rc7 34. Re5 Kg7 35. Rxc5 Rxc5+ 36. Kxc5 Kf7 37. Kc6 Ke6 38. a4 Kf5 39. a5
+Kxg5 40. Kb7 Kf4 41. Kxa7 g5 42. Kb8 g4 43. a6 g3 44. a7 g2 45. a8=Q g1=Q 46.
+Qa4+ Ke5 47. Qe8+ Kd5 48. Qf7+ Kd6 49. Qc7+ Ke6 50. Qc4+ Kd6 51. Qa6+ Ke5 52.
+Qb5+ Ke6 53. Qc6+ Ke5 54. Qe8+ Kd5 55. Qd8+ Ke5 56. Qc7+ Ke6 1/2-1/2
+
+[Event "Korean League"]
+[Site "?"]
+[Date "2018.??.??"]
+[Round "?"]
+[White "Chae Han Yun"]
+[Black "Jeong Yeon Woo"]
+[Result "1-0"]
+[ECO "A40"]
+[PlyCount "70"]
+[EventDate "2018.??.??"]
+
+1. d4 b5 2. Nf3 e6 3. Bg5 Nf6 4. e3 a6 5. Bd3 Bb7 6. a3 h6 7. Bh4 Be7 8. O-O d6
+9. c4 bxc4 10. Bxc4 Nbd7 11. Nc3 Nb6 12. Bd3 Nfd7 13. Bxe7 Qxe7 14. Be4 Bxe4
+15. Nxe4 f5 16. Ng3 g5 17. Nd2 Nf6 18. f4 g4 19. e4 fxe4 20. Ndxe4 h5 21. Ng5
+Rh6 22. Re1 Nfd5 23. Nf5 Qf6 24. Nxh6 Nxf4 25. Nhf7 Nd7 26. g3 Nh3+ 27. Nxh3
+Qxf7 28. Nf4 e5 29. dxe5 Nxe5 30. Nd3 Qf6 31. Nxe5 dxe5 32. Qe2 Qb6+ 33. Qe3
+Qxb2 34. Qxe5+ Qxe5 35. Rxe5+ Kf7 1-0
+
+[Event "Korean League"]
+[Site "?"]
+[Date "2018.??.??"]
+[Round "?"]
+[White "Jeong Yeon Woo"]
+[Black "Lee Ji An"]
+[Result "1-0"]
+[ECO "A25"]
+[PlyCount "67"]
+[EventDate "2018.??.??"]
+
+1. c4 e5 2. Nc3 Nc6 3. g3 d6 4. Bg2 Bd7 5. d3 Nf6 6. e3 Be6 7. Nge2 d5 8. cxd5
+Nxd5 9. O-O Nxc3 10. Nxc3 Bb4 11. Ne2 O-O 12. Qc2 Bd5 13. e4 Be6 14. a3 Ba5 15.
+f4 Bb6+ 16. Kh1 Nd4 17. Nxd4 Bxd4 18. fxe5 Bxe5 19. Bf4 Bxf4 20. Rxf4 Re8 21.
+Rd1 Qg5 22. Qxc7 Rab8 23. d4 Bg4 24. Qxf7+ Kh8 25. Rdf1 h5 26. h3 Be6 27. Qc7
+Qxg3 28. Rf8+ Rxf8 29. Qxg3 Rbc8 30. Qg6 Rxf1+ 31. Bxf1 Bc4 32. Bxc4 Rxc4 33.
+Qxh5+ Kg8 34. Qd5+ 1-0
+
+[Event "Korean League"]
+[Site "?"]
+[Date "2018.??.??"]
+[Round "?"]
+[White "Ra Sang Hyuk"]
+[Black "Jeong Yeon Woo"]
+[Result "1-0"]
+[ECO "B00"]
+[PlyCount "59"]
+[EventDate "2018.??.??"]
+
+1. e4 a6 2. d4 b5 3. g3 Bb7 4. Bg2 f5 5. Nd2 Nf6 6. Qe2 e6 7. Nh3 Nc6 8. O-O
+Nxd4 9. Qd3 Bc5 10. c3 fxe4 11. Nxe4 Bxe4 12. Bxe4 Nc6 13. Bg5 Rb8 14. Bf4 Nxe4
+15. Qxe4 h6 16. Qg6+ Kf8 17. Rfe1 Rb7 18. Be5 Nxe5 19. Rxe5 Bd6 20. Re3 Be7 21.
+Rf3+ Bf6 22. Nf4 Qe8 23. Qe4 d5 24. Qxe6 Qxe6 25. Nxe6+ Ke7 26. Nf4 c6 27. Ng6+
+Ke6 28. Nxh8 g5 29. Re1+ Kd6 30. Rxf6+ 1-0
+
+[Event "Korean League"]
+[Site "?"]
+[Date "2018.??.??"]
+[Round "?"]
+[White "Lee Min Kyung"]
+[Black "Jeong Yeon Woo"]
+[Result "0-1"]
+[ECO "C01"]
+[PlyCount "76"]
+[EventDate "2018.??.??"]
+
+1. e4 e6 2. d4 d5 3. exd5 exd5 4. Qe2+ Qe7 5. Qxe7+ Bxe7 6. Nc3 Nf6 7. Bd3 Nc6
+8. Nf3 Bg4 9. Be3 O-O 10. Ne5 Be6 11. O-O Nxe5 12. dxe5 Nd7 13. Bd2 Nxe5 14.
+Rfe1 Nc6 15. Nb5 Rfc8 16. Bc3 a6 17. Nd4 Nxd4 18. Bxd4 c5 19. Be5 Rc6 20. Re3
+Bd6 21. Rae1 Bxe5 22. Rxe5 g6 23. b3 b5 24. c4 dxc4 25. Be4 Rac8 26. Bxc6 Rxc6
+27. bxc4 Bxc4 28. Re8+ Kg7 29. a4 bxa4 30. Ra1 Bb5 31. g3 c4 32. Rc1 Rd6 33.
+Kg2 Bxe8 34. Rxc4 Bb5 35. Rc2 Bc6+ 36. f3 Bb5 37. Ra2 Rd3 38. Rc2 a3 0-1
+
+[Event "Korean League"]
+[Site "?"]
+[Date "2018.??.??"]
+[Round "?"]
+[White "Jeong Yeon Woo"]
+[Black "Yang Hyun Jik"]
+[Result "0-1"]
+[ECO "C54"]
+[PlyCount "68"]
+[EventDate "2018.??.??"]
+
+1. e4 e5 2. Nf3 Nc6 3. Bc4 Bc5 4. c3 Nf6 5. d4 exd4 6. cxd4 Bb4+ 7. Bd2 Nxe4 8.
+Bxf7+ Kxf7 9. Qb3+ d5 10. Bxb4 a5 11. Bc3 Re8 12. O-O Bg4 13. Nbd2 Kf8 14. Qxb7
+Qd7 15. Qb3 Nxd2 16. Nxd2 Bh5 17. Rae1 Be2 18. Rxe2 Rxe2 19. Qb5 Ree8 20. Qd3
+g6 21. f4 Qf5 22. Qg3 Re2 23. Qh4 h5 24. h3 Rae8 25. g4 hxg4 26. hxg4 Qd3 27.
+f5 Qe3+ 28. Kh1 g5 29. Qh6+ Kf7 30. Qg6+ Ke7 31. Qg7+ Kd8 32. Qh6 Qg3 33. Qxg5+
+Ne7 34. Qxe7+ R8xe7 0-1
+

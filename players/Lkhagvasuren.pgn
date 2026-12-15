@@ -1,0 +1,583 @@
+[Event "Korean League"]
+[Site "?"]
+[Date "2011.??.??"]
+[Round "?"]
+[White "Shin Ji Hun"]
+[Black "Lkhagvasuren"]
+[Result "0-1"]
+[ECO "B13"]
+[PlyCount "72"]
+[EventDate "2011.??.??"]
+
+1. e4 c6 2. Nf3 d5 3. exd5 cxd5 4. d4 Nc6 5. Nc3 Nf6 6. Be2 g6 7. h3 Bg7 8. O-O
+a6 9. Be3 O-O 10. a3 Re8 11. Re1 Ne4 12. Bd3 f5 13. Bxe4 dxe4 14. Nh2 Nxd4 15.
+Bxd4 Bxd4 16. g4 Qd6 17. Re2 Qe5 18. Kh1 Bxc3 19. bxc3 Be6 20. Re3 f4 21. Nf3
+Qd5 22. Qxd5 Bxd5 23. Ree1 exf3 24. Re5 e6 25. Rd1 Rec8 26. Rd3 Rc4 27. Kg1
+Rac8 28. Re1 Rxc3 29. Rxc3 Rxc3 30. Rc1 e5 31. Kf1 e4 32. Rd1 Rxc2 33. Ke1 Bc6
+34. Kf1 e3 35. Ke1 exf2+ 36. Kf1 Bb5+ 0-1
+
+[Event "Korean League"]
+[Site "?"]
+[Date "2011.??.??"]
+[Round "?"]
+[White "Lkhagvasuren"]
+[Black "Kim Dae Il"]
+[Result "1-0"]
+[ECO "D46"]
+[PlyCount "61"]
+[EventDate "2011.??.??"]
+
+1. c4 Nf6 2. Nc3 e6 3. d4 d5 4. Nf3 c6 5. e3 Bd6 6. Bd3 Nbd7 7. O-O O-O 8. b3
+dxc4 9. bxc4 e5 10. Qc2 Re8 11. Bb2 Qe7 12. Ne4 exd4 13. Nxd6 Qxd6 14. exd4 Nf8
+15. Rfe1 Bg4 16. Ne5 h6 17. c5 Qc7 18. Bc4 Be6 19. Bd3 N8d7 20. Nc4 Bxc4 21.
+Bxc4 Qf4 22. Qb3 Ng4 23. Qg3 Rxe1+ 24. Rxe1 Qd2 25. Bc3 Qg5 26. f4 Qh5 27. Be2
+Qxh2+ 28. Qxh2 Nxh2 29. Kxh2 Nf6 30. Bf3 Rd8 31. Re7 1-0
+
+[Event "Korean League"]
+[Site "?"]
+[Date "2013.??.??"]
+[Round "?"]
+[White "Chon Yong Joon"]
+[Black "Lkhagvasuren"]
+[Result "0-1"]
+[ECO "C05"]
+[PlyCount "68"]
+[EventDate "2013.??.??"]
+
+1. e4 e6 2. d4 d5 3. Nd2 c5 4. c3 Nf6 5. e5 Nfd7 6. Bd3 Nc6 7. Ndf3 Qb6 8. Ne2
+h5 9. a4 cxd4 10. cxd4 Na5 11. Bd2 Bb4 12. O-O Bxd2 13. Nxd2 Qxb2 14. Rb1 Qa3
+15. Nf3 Qe7 16. Qc2 Nb6 17. Nd2 O-O 18. Nf4 Qg5 19. g3 Bd7 20. Nf3 Qh6 21. Bb5
+Rac8 22. Qd3 Bxb5 23. Rxb5 Nbc4 24. Nd2 b6 25. Nxc4 Rxc4 26. Qa3 Rfc8 27. Rd1
+g5 28. Nh3 g4 29. Nf4 Qg5 30. Kg2 Nc6 31. Rc1 Nxd4 32. Rxc4 Rxc4 33. Rb2 Qxe5
+34. Qe7 Qe4+ 0-1
+
+[Event "Korean League"]
+[Site "?"]
+[Date "2013.??.??"]
+[Round "?"]
+[White "Lkhagvasuren"]
+[Black "Jung Yeong Seok"]
+[Result "1-0"]
+[ECO "B32"]
+[PlyCount "69"]
+[EventDate "2013.??.??"]
+
+1. e4 c5 2. Nf3 Nc6 3. d4 cxd4 4. c3 dxc3 5. Bc4 cxb2 6. Bxb2 e6 7. O-O d6 8.
+Nc3 Nge7 9. Nb5 Ng6 10. Ba3 Be7 11. Nxd6+ Bxd6 12. Bxd6 Nge7 13. Qd2 O-O 14.
+Rfd1 Qd7 15. Qg5 Qe8 16. Bb5 f6 17. Qc5 Rf7 18. Rd2 a6 19. Ba4 Bd7 20. Rad1 Rc8
+21. Qb6 Ra8 22. Bc7 Nc8 23. Qe3 b5 24. Bb3 Ra7 25. Bg3 Na5 26. e5 Rc7 27. exf6
+Nc4 28. Bxc4 Rxc4 29. Ne5 Bc6 30. Nxc4 Rd7 31. Rxd7 Bxd7 32. Ne5 Bc6 33. f7+
+Qxf7 34. Nxf7 Kxf7 35. Qf4+ 1-0
+
+[Event "Korean League"]
+[Site "?"]
+[Date "2013.??.??"]
+[Round "?"]
+[White "Lkhagvasuren"]
+[Black "Hwang Mi Yeon"]
+[Result "1-0"]
+[ECO "C44"]
+[PlyCount "41"]
+[EventDate "2013.??.??"]
+
+1. e4 e5 2. Nf3 Nc6 3. d4 Bd6 4. Bc4 exd4 5. O-O Bc5 6. c3 dxc3 7. Bxf7+ Kxf7
+8. Qd5+ Ke8 9. Qxc5 d6 10. Qxc3 Qf6 11. Qb3 Nh6 12. Nc3 Nd4 13. Nxd4 Qxd4 14.
+Nd5 Kd7 15. Bxh6 gxh6 16. Qh3+ Kc6 17. Rac1+ Kb5 18. Qb3+ Ka5 19. Rc4 Qxc4 20.
+Qxc4 b6 21. b4+ 1-0
+
+[Event "Korean League"]
+[Site "?"]
+[Date "2013.??.??"]
+[Round "?"]
+[White "Kim Kwan Je"]
+[Black "Lkhagvasuren"]
+[Result "0-1"]
+[ECO "C02"]
+[PlyCount "90"]
+[EventDate "2013.??.??"]
+
+1. e4 e6 2. d4 d5 3. e5 c5 4. c4 cxd4 5. Nf3 Nc6 6. Nxd4 Nxe5 7. Bf4 Ng6 8. Bg3
+Nf6 9. Nb5 Bb4+ 10. N1c3 O-O 11. a3 Bxc3+ 12. bxc3 Bd7 13. Rc1 Bxb5 14. cxb5
+Qa5 15. Bd6 Rfc8 16. Bb4 Qc7 17. Bd3 Nf4 18. O-O h5 19. c4 d4 20. g3 Nxd3 21.
+Qxd3 e5 22. a4 Qd7 23. Rfd1 Qh3 24. Qf1 Qe6 25. Re1 e4 26. Bd2 Rc5 27. Bb4 Rc7
+28. f3 e3 29. Qd3 Rd8 30. c5 h4 31. Kg2 h3+ 32. Kg1 Qd5 33. Ba5 Qxf3 34. Qe2
+Qxe2 35. Rxe2 b6 36. Bb4 bxc5 37. Rxc5 Rxc5 38. Bxc5 d3 39. Rb2 d2 40. Bxe3
+d1=Q+ 41. Kf2 Qh1 42. Rd2 Qg2+ 43. Ke1 Rxd2 44. Bxd2 Ne4 45. Kd1 Qxd2# 0-1
+
+[Event "Korean League"]
+[Site "?"]
+[Date "2013.??.??"]
+[Round "?"]
+[White "Lkhagvasuren"]
+[Black "Kim Yu Bin"]
+[Result "1-0"]
+[ECO "C55"]
+[PlyCount "48"]
+[EventDate "2013.??.??"]
+
+1. e4 e5 2. Nf3 Nc6 3. d4 exd4 4. Bc4 Nf6 5. e5 d5 6. Bb5 Ne4 7. O-O Bc5 8.
+Nxd4 O-O 9. Nxc6 bxc6 10. Bxc6 Rb8 11. Bxd5 Bb7 12. Bxe4 Bxe4 13. Qe2 Qd5 14.
+Nc3 Qxe5 15. Qxe4 Qd6 16. Bf4 Qb6 17. Na4 Qa5 18. Nxc5 Qxc5 19. Qe5 Qxc2 20.
+Qxc7 Rxb2 21. Qxc2 Rxc2 22. Rac1 Rfc8 23. Rxc2 Rxc2 24. h3 h6 1-0
+
+[Event "Korean League"]
+[Site "?"]
+[Date "2013.??.??"]
+[Round "?"]
+[White "Lkhagvasuren"]
+[Black "Kim Yu Bin"]
+[Result "1-0"]
+[ECO "D46"]
+[PlyCount "45"]
+[EventDate "2013.??.??"]
+
+1. d4 d5 2. c4 c6 3. Nc3 e6 4. Nf3 Nf6 5. e3 Bd6 6. Bd3 Nbd7 7. O-O O-O 8. Re1
+Re8 9. e4 e5 10. exd5 exd4 11. Rxe8+ Qxe8 12. Nxd4 Ne5 13. Bf1 Neg4 14. g3 Qe5
+15. Bf4 Qh5 16. h3 Bxf4 17. gxf4 Qh4 18. Qf3 Nh6 19. dxc6 bxc6 20. Nxc6 Kf8 21.
+Ne5 Rb8 22. Qc6 Qxf4 23. Qd6+ 1-0
+
+[Event "Korean League"]
+[Site "?"]
+[Date "2014.??.??"]
+[Round "?"]
+[White "Lkhagvasuren"]
+[Black "Nam Ju Won"]
+[Result "1-0"]
+[ECO "C96"]
+[PlyCount "80"]
+[EventDate "2014.??.??"]
+
+1. e4 e5 2. Nf3 Nc6 3. Bb5 a6 4. Ba4 Nf6 5. O-O Be7 6. Re1 b5 7. Bb3 d6 8. h3
+O-O 9. c3 Na5 10. Bc2 c5 11. d4 Nd7 12. a4 Bb7 13. Nbd2 exd4 14. cxd4 Nc6 15.
+d5 Nce5 16. Nxe5 Nxe5 17. f4 Ng6 18. Nf3 Bh4 19. Nxh4 Qxh4 20. Rf1 Rfe8 21.
+axb5 axb5 22. Rxa8 Rxa8 23. b4 c4 24. Qd4 Ra2 25. Bb2 f6 26. Bb1 Ra4 27. Qd2
+Qg3 28. Rf3 Qh4 29. Kh2 Qh6 30. Bc1 Ne7 31. g4 Qg6 32. f5 Qe8 33. Bb2 Qc8 34.
+g5 fxg5 35. Qxg5 Qf8 36. Rg3 Rxb4 37. Bxg7 Qe8 38. Bc3+ Ng6 39. Bxb4 Bxd5 40.
+fxg6 Bxe4 1-0
+
+[Event "Korean League"]
+[Site "?"]
+[Date "2014.??.??"]
+[Round "?"]
+[White "Lee Young Mi"]
+[Black "Lkhagvasuren"]
+[Result "0-1"]
+[ECO "D35"]
+[PlyCount "64"]
+[EventDate "2014.??.??"]
+
+1. d4 e6 2. c4 d5 3. Nc3 Nf6 4. cxd5 exd5 5. Bg5 Be7 6. e3 O-O 7. Bd3 h6 8.
+Bxf6 Bxf6 9. Qc2 c5 10. Nf3 cxd4 11. Nxd4 Bxd4 12. exd4 Qg5 13. g3 Re8+ 14. Ne2
+Nc6 15. Qc3 Bg4 16. h4 Qh5 17. f3 Bxf3 18. Rh2 Re7 19. Kd2 Bxe2 20. Bxe2 Qg6
+21. Bd3 Qg4 22. Re2 Rxe2+ 23. Bxe2 Qxd4+ 24. Qxd4 Nxd4 25. Re1 Nxe2 26. Rxe2
+Kf8 27. Kd3 Rd8 28. Kd4 f6 29. Rc2 Ke7 30. Rc7+ Rd7 31. Rc8 Ke6 32. g4 f5 0-1
+
+[Event "Korean League"]
+[Site "?"]
+[Date "2014.??.??"]
+[Round "?"]
+[White "Lkhagvasuren"]
+[Black "Oh Si Youn"]
+[Result "1-0"]
+[ECO "C44"]
+[PlyCount "37"]
+[EventDate "2014.??.??"]
+
+1. e4 e5 2. Nf3 Nc6 3. c4 Bc5 4. Nc3 Nf6 5. Be2 Ng4 6. O-O Bxf2+ 7. Rxf2 Nxf2
+8. Kxf2 d6 9. d3 Qf6 10. Kg1 Qg6 11. Be3 Bh3 12. Bf1 O-O-O 13. Nd5 Kb8 14. b4
+a6 15. a4 Rhe8 16. b5 axb5 17. axb5 Ne7 18. Qa4 c6 19. Qa8# 1-0
+
+[Event "Korean League"]
+[Site "?"]
+[Date "2014.??.??"]
+[Round "?"]
+[White "Choi Hyun Hyo"]
+[Black "Lkhagvasuren"]
+[Result "0-1"]
+[ECO "A08"]
+[PlyCount "92"]
+[EventDate "2014.??.??"]
+
+1. e4 e6 2. d3 d5 3. Nd2 c5 4. Ngf3 Nc6 5. g3 Nf6 6. Bg2 Be7 7. O-O O-O 8. Re1
+b6 9. Nf1 Bb7 10. c3 dxe4 11. dxe4 Qc7 12. e5 Rad8 13. Qe2 Nd5 14. a3 Qc8 15.
+h4 Ba6 16. c4 Na5 17. N1d2 Qd7 18. Bf1 Nc7 19. b3 Nc6 20. Bb2 Nd4 21. Nxd4 cxd4
+22. Nf3 d3 23. Qd2 b5 24. cxb5 Bxb5 25. Red1 Ba6 26. Nd4 Bc5 27. Bxd3 Bb7 28.
+Rac1 Qd5 29. f3 Bxd4+ 30. Bxd4 Qxd4+ 31. Kg2 Qxe5 32. Qc2 Nd5 33. Kh2 Ne3 34.
+Qe2 Rxd3 35. f4 Qe4 36. Rxd3 Ng4+ 37. Qxg4 Qxd3 38. Qd1 Qe4 39. Qg1 Rd8 40. Qf2
+h5 41. Rg1 Rd3 42. Qxa7 Rd2+ 43. Kh3 Qf5+ 44. g4 Rd3+ 45. Kh2 Qxf4+ 46. Rg3
+Qxg3# 0-1
+
+[Event "Korean League"]
+[Site "?"]
+[Date "2014.??.??"]
+[Round "?"]
+[White "Lee Jee Ho"]
+[Black "Lkhagvasuren"]
+[Result "0-1"]
+[ECO "C15"]
+[PlyCount "52"]
+[EventDate "2014.??.??"]
+
+1. e4 e6 2. d4 d5 3. Nc3 Bb4 4. Bd3 Ne7 5. a3 Ba5 6. b4 Bb6 7. Be2 dxe4 8. Be3
+f5 9. Bc4 Nd5 10. Bxd5 exd5 11. Nge2 O-O 12. O-O c6 13. Ng3 f4 14. Bxf4 Rxf4
+15. Nh5 Rf7 16. Ng3 Nd7 17. Qh5 Nf6 18. Qg5 Bxd4 19. Qd2 Be5 20. Qe3 Ng4 21.
+Qd2 Qh4 22. h3 Nxf2 23. Rxf2 Rxf2 24. Qxf2 Qxg3 25. Kf1 Qxf2+ 26. Kxf2 Bxc3 0-1
+
+[Event "Korean League"]
+[Site "?"]
+[Date "2014.??.??"]
+[Round "?"]
+[White "Lkhagvasuren"]
+[Black "Jeong Chul Jin"]
+[Result "1-0"]
+[ECO "A29"]
+[PlyCount "79"]
+[EventDate "2014.??.??"]
+
+1. c4 Nf6 2. Nc3 e5 3. g3 Bb4 4. Bg2 O-O 5. Nf3 Re8 6. O-O Nc6 7. a3 Bf8 8. d3
+h6 9. b4 d6 10. b5 Ne7 11. e4 c6 12. a4 a6 13. Ba3 Qc7 14. Qb3 axb5 15. axb5
+Be6 16. d4 exd4 17. Nxd4 Ng6 18. Nxe6 fxe6 19. Kh1 Kh8 20. f4 Qb6 21. h3 Ra5
+22. Na4 Qa7 23. Bb4 cxb5 24. Bxa5 Qxa5 25. Qxb5 Qd2 26. Qb2 Qd3 27. Qc3 Qe2 28.
+Bf3 Nxe4 29. Bxe2 Nxc3 30. Nxc3 Ne7 31. Ra7 Nf5 32. Kh2 e5 33. fxe5 Nd4 34. Bh5
+Rb8 35. exd6 Bxd6 36. Rf7 Nc6 37. Raxb7 Rg8 38. Rb6 Rc8 39. Bg4 Rc7 40. Rxc7
+1-0
+
+[Event "Korean League"]
+[Site "?"]
+[Date "2014.??.??"]
+[Round "?"]
+[White "Kim Yong Tae"]
+[Black "Lkhagrasuren"]
+[Result "0-1"]
+[ECO "A07"]
+[PlyCount "116"]
+[EventDate "2014.??.??"]
+
+1. Nf3 d5 2. g3 c6 3. Bg2 Nf6 4. O-O Qc7 5. d4 e6 6. c4 Nbd7 7. Qc2 Be7 8. Bf4
+Bd6 9. cxd5 exd5 10. Bxd6 Qxd6 11. Nc3 O-O 12. Rab1 Re8 13. Rfd1 Nf8 14. b4 Ng6
+15. b5 Bd7 16. bxc6 Bxc6 17. e3 Rac8 18. Qb2 Rc7 19. Ne1 h5 20. Nd3 Rec8 21.
+Bh3 Ng4 22. Bxg4 hxg4 23. Qe2 Bd7 24. Nb5 Bxb5 25. Rxb5 Qd7 26. Nc5 Qc6 27. Rb2
+f5 28. Qd3 b6 29. Na6 Rf7 30. Nb4 Qd6 31. Qb3 Rc4 32. Nd3 Rfc7 33. Rdd2 Rc3 34.
+Qb5 Qe6 35. Rd1 Qe4 36. Nc5 Qf3 37. Rf1 Nf8 38. Nd3 Nd7 39. Rd2 Nf6 40. Ne5 Qe4
+41. a4 Rc8 42. Re2 Nh7 43. h4 Nf6 44. a5 bxa5 45. Qxa5 R8c7 46. Qa6 Kh7 47. Rb2
+Rc1 48. Ra2 Qb1 49. Ra1 Rxf1+ 50. Qxf1 Qxf1+ 51. Kxf1 Ne4 52. Ra2 Rc1+ 53. Kg2
+Rc7 54. f3 Nf6 55. fxg4 fxg4 56. Kf2 Kg8 57. Ke2 Ne4 58. Nxg4 Nc3+ 0-1
+
+[Event "Korean League"]
+[Site "?"]
+[Date "2014.??.??"]
+[Round "?"]
+[White "Lkhagvasuren"]
+[Black "Kim Do Kyeong"]
+[Result "1-0"]
+[ECO "A29"]
+[PlyCount "79"]
+[EventDate "2014.??.??"]
+
+1. c4 e5 2. Nc3 Nf6 3. g3 Bc5 4. Bg2 d6 5. Nf3 Nc6 6. d3 h6 7. Na4 Bb6 8. Nxb6
+axb6 9. Bd2 Bg4 10. b4 O-O 11. b5 Ne7 12. O-O c6 13. a4 d5 14. Nxe5 dxc4 15.
+Nxg4 Nxg4 16. dxc4 Ne5 17. Rc1 Re8 18. Qc2 N7g6 19. Rfd1 Qf6 20. e4 Ng4 21. Bc3
+Qe7 22. h3 Nf6 23. e5 Nxe5 24. Re1 Nfd7 25. bxc6 bxc6 26. Bxc6 Rac8 27. Bd5 Qg5
+28. Kg2 Ng6 29. Kh2 Nf6 30. Qd3 Nxd5 31. cxd5 Ne5 32. Qe4 Ng4+ 33. Qxg4 Rxe1
+34. Qxc8+ Kh7 35. Rxe1 Qxd5 36. Re8 Qg5 37. Rh8+ Kg6 38. Rg8 Kh5 39. Rxg7 Qd5
+40. Qg4# 1-0
+
+[Event "Korean League"]
+[Site "?"]
+[Date "2014.??.??"]
+[Round "?"]
+[White "Hwang Sung Jae"]
+[Black "Lkhagvasuren"]
+[Result "0-1"]
+[ECO "D11"]
+[PlyCount "192"]
+[EventDate "2014.??.??"]
+
+1. d4 d5 2. c4 c6 3. Nf3 Nf6 4. Qc2 g6 5. g3 Bg7 6. Bg2 O-O 7. O-O Nbd7 8. b3
+a5 9. Bb2 a4 10. Rd1 Re8 11. Ne5 e6 12. f4 Bf8 13. Nxd7 Bxd7 14. c5 b6 15. b4
+Bc8 16. Bf3 Ba6 17. Nd2 Bb5 18. a3 bxc5 19. bxc5 Rb8 20. Bc3 Qc8 21. Bb4 Qa6
+22. Kf2 Bg7 23. Qc3 h5 24. h3 Nd7 25. Re1 f5 26. e3 Nf6 27. Be2 Bxe2 28. Rxe2
+Kf7 29. h4 Ng4+ 30. Kf3 Bf6 31. Rd1 Rb5 32. Nb1 Ra8 33. Qd3 Qc8 34. Qc2 Rb7 35.
+Nc3 Rba7 36. Qd3 Qd8 37. Rh1 Be7 38. Rb2 Nf6 39. Kf2 Ne4+ 40. Kg2 Kg7 41. Rbb1
+Qc8 42. Rb2 Bd8 43. Rhb1 Qd7 44. Qc2 Qe7 45. Qd3 Kh6 46. Ne2 Nf6 47. Bd2 Ne4
+48. Be1 Rc8 49. Ng1 Qd7 50. Nf3 Bf6 51. Rb6 Rcc7 52. Qc2 Rcb7 53. Qb2 Nxc5 54.
+Qc2 Nb3 55. Qxc6 Rxb6 56. Qxb6 Rc7 57. Qb4 Rc2+ 58. Kh3 Be7 59. Qb8 Rc8 60. Qb6
+Qc6 61. Qxc6 Rxc6 62. Bb4 Bxb4 63. axb4 Rb6 64. Ne5 Rxb4 65. Nd3 Rb7 66. Rb2
+Ra7 67. Ra2 a3 68. Nb4 Nc1 69. Ra1 a2 70. Rxc1 a1=Q 71. Rxa1 Rxa1 72. Kg2 Kg7
+73. Kf2 Kf7 74. Nd3 Ra8 75. Ne5+ Kg7 76. Nd3 Rg8 77. Ne5 Kf6 78. Nf3 Ke7 79.
+Ng5 Kd6 80. Ke2 Rg7 81. Kd3 Re7 82. Nf3 Ra7 83. Ke2 Ra2+ 84. Kf1 Kc6 85. Ne5+
+Kb5 86. Nxg6 Kc4 87. Ne5+ Kc3 88. Nc6 Rd2 89. Nd8 Kd3 90. Nxe6 Kxe3 91. Ng7
+Kxd4 92. Nxf5+ Ke4 93. Ng7 d4 94. f5 Ke3 95. Nxh5 Rf2+ 96. Ke1 d3 0-1
+
+[Event "Korean League"]
+[Site "?"]
+[Date "2014.??.??"]
+[Round "?"]
+[White "Lkhagavasuren"]
+[Black "Li"]
+[Result "0-1"]
+[ECO "A23"]
+[PlyCount "114"]
+[EventDate "2014.??.??"]
+
+1. c4 e5 2. Nc3 Nf6 3. g3 c6 4. Bg2 d5 5. cxd5 cxd5 6. Qb3 e4 7. d3 Nc6 8. dxe4
+dxe4 9. Nxe4 Bb4+ 10. Nc3 Nd4 11. Qd1 Bf5 12. Kf1 Bxc3 13. bxc3 Nc2 14. Be3
+Nxa1 15. Qxa1 O-O 16. Nf3 Qe7 17. Bd4 Be4 18. Bh3 Rfe8 19. Rg1 Bd5 20. Ne5 Qd6
+21. f4 Ne4 22. Qd1 Rad8 23. Qd3 f6 24. Nc4 Qa6 25. Ne3 Qxd3 26. exd3 Nd2+ 27.
+Kf2 Nf3 28. Rc1 Nxd4 29. cxd4 Bc6 30. d5 Bxd5 31. Rc7 Kf8 32. Rc2 Bc6 33. Rd2
+g6 34. Bf1 Rd4 35. Nc2 Ra4 36. Ne3 Rd8 37. Ng4 Kf7 38. Ne3 Bd5 39. Nxd5 Rxd5
+40. Ke3 Rda5 41. d4 Ke7 42. Rc2 Ra3+ 43. Bd3 Kd7 44. f5 Rxf5 45. Ke4 Rfa5 46.
+Bc4 Rg5 47. Be2 a6 48. g4 Ra4 49. h4 Re5+ 50. Kd3 Rd5 51. Bf3 Rdxd4+ 52. Ke3
+Rdb4 53. Rd2+ Ke7 54. Rc2 Rc4 55. Rd2 Rc3+ 56. Kf2 b5 57. h5 Rf4 0-1
+
+[Event "Korean League"]
+[Site "?"]
+[Date "2014.??.??"]
+[Round "?"]
+[White "Lkhagvasuren"]
+[Black "Kim Yu Bin"]
+[Result "1-0"]
+[ECO "C50"]
+[PlyCount "81"]
+[EventDate "2014.??.??"]
+
+1. e4 e5 2. Nf3 Nc6 3. Bc4 Bc5 4. O-O Nf6 5. d3 d6 6. h3 h6 7. a3 O-O 8. b4 Bb6
+9. Nc3 Qe7 10. Nd5 Nxd5 11. exd5 Nd4 12. c3 Nxf3+ 13. Qxf3 a5 14. b5 Bd7 15. a4
+Rac8 16. Qg3 Qf6 17. Kh2 Rfe8 18. Bd2 Bf5 19. Rae1 Bg6 20. f4 exf4 21. Rxf4 Qd8
+22. d4 Rxe1 23. Qxe1 c5 24. dxc6 d5 25. Be2 Bc7 26. cxb7 Rb8 27. Kg1 Bxf4 28.
+Bxf4 Rxb7 29. Qg3 Qe7 30. Bf3 Qe6 31. c4 Be4 32. c5 Bxf3 33. Qxf3 g5 34. Be5 f6
+35. Qxf6 Qxf6 36. Bxf6 Kf7 37. c6 Rc7 38. Be5 Rc8 39. c7 Ke7 40. b6 Kd7 41. b7
+1-0
+
+[Event "Korean League"]
+[Site "?"]
+[Date "2017.??.??"]
+[Round "?"]
+[White "Kim Do Yun"]
+[Black "Lkhagvasuren"]
+[Result "1/2-1/2"]
+[ECO "D00"]
+[PlyCount "137"]
+[EventDate "2017.??.??"]
+
+1. d4 d5 2. Bf4 c6 3. e3 Nf6 4. Bd3 e6 5. Nd2 Be7 6. Ngf3 Nbd7 7. c3 Nh5 8. Ne5
+Nxf4 9. exf4 Nxe5 10. fxe5 Bd7 11. Qg4 g6 12. h4 h5 13. Qg3 Qb6 14. Rb1 c5 15.
+dxc5 Bxc5 16. Nf3 Bb5 17. Bxb5+ Qxb5 18. Ng5 Be7 19. Rh3 Rc8 20. Qf4 Bxg5 21.
+hxg5 Rc4 22. Qf6 Re4+ 23. Re3 Rxe3+ 24. fxe3 Rh7 25. Kd2 Qa4 26. Qf1 a6 27. Qf4
+Qxa2 28. Kc2 Qa5 29. Rd1 h4 30. Rh1 Qb5 31. Rxh4 Qe2+ 32. Kb3 Rxh4 33. Qxh4
+Qb5+ 34. Kc2 Qf1 35. Qh8+ Kd7 36. Qb8 Qxg2+ 37. Kb3 Qxg5 38. Qxb7+ Ke8 39. Qc8+
+Ke7 40. Qc7+ Kf8 41. Qd6+ Kg7 42. Qxa6 Qxe5 43. Qd3 g5 44. Ka4 Qe4+ 45. Qxe4
+dxe4 46. c4 g4 47. c5 g3 48. c6 g2 49. c7 g1=Q 50. c8=Q Qxe3 51. Qb8 Qd3 52.
+Qe5+ Kg6 53. b4 e3 54. Qg3+ Kf6 55. Qh4+ Ke5 56. Qg5+ f5 57. Qg7+ Ke4 58. Qg2+
+Kd4 59. Qg7+ e5 60. Qd7+ Ke4 61. Qc6+ Qd5 62. Qc2+ Kf4 63. Qh2+ Ke4 64. Qh1+
+Kd4 65. Qd1+ Ke4 66. Qh1+ Kd4 67. Qd1+ Kc4 68. Qc2+ Kd4 69. Qd1+ 1/2-1/2
+
+[Event "Korean League"]
+[Site "?"]
+[Date "2017.??.??"]
+[Round "?"]
+[White "Lkhagvasuren"]
+[Black "Lee Kyung Seok"]
+[Result "1/2-1/2"]
+[ECO "A29"]
+[PlyCount "104"]
+[EventDate "2017.??.??"]
+
+1. c4 Nf6 2. Nc3 e5 3. Nf3 Nc6 4. g3 d5 5. cxd5 Nxd5 6. d3 Be7 7. Bg2 Be6 8.
+Bd2 f6 9. a3 Qd7 10. h4 O-O 11. h5 Rfd8 12. Ne4 a5 13. Rc1 a4 14. h6 g6 15. Nc5
+Bxc5 16. Rxc5 Nde7 17. O-O Bd5 18. Rc1 Bb3 19. Qe1 Bd5 20. Kh2 Nf5 21. e4 Be6
+22. exf5 Bxf5 23. Qe3 Bxd3 24. Rfd1 g5 25. Nxg5 fxg5 26. Qxg5+ Bg6 27. Bc3 Qf5
+28. Qxf5 Bxf5 29. Bxc6 bxc6 30. Bxe5 Rxd1 31. Rxd1 Re8 32. f4 Re6 33. Rd4 Rxh6+
+34. Kg2 Bc2 35. g4 Bb3 36. Kg3 Kf7 37. f5 Rh1 38. Kf4 Rd1 39. Re4 c5 40. Bxc7
+Rd4 41. g5 Rxe4+ 42. Kxe4 Bc2+ 43. Ke5 c4 44. Ba5 Bd3 45. Bc3 Bc2 46. Bd2 Bb1
+47. f6 Bc2 48. Kd5 Bb3 49. Bc3 Ba2 50. Kc5 Bb3 51. Kb5 Ke6 52. Kb4 Kf7 1/2-1/2
+
+[Event "Korea(Ch)"]
+[Site "?"]
+[Date "2023.??.??"]
+[Round "?"]
+[White "Jang Jun Young"]
+[Black "Lkhagvasuren"]
+[Result "0-1"]
+[ECO "E61"]
+[PlyCount "58"]
+[EventDate "2023.??.??"]
+
+1. d4 Nf6 2. c4 g6 3. Nc3 Bg7 4. Bf4 d6 5. Nf3 Na6 6. e3 O-O 7. Be2 c5 8. d5
+Nh5 9. Bg5 Re8 10. Rc1 Qb6 11. Qd2 h6 12. Bh4 Bg4 13. O-O g5 14. Nxg5 Bxe2 15.
+Qxe2 hxg5 16. Qxh5 gxh4 17. Ne4 Qxb2 18. f4 Nb4 19. Rb1 Qc2 20. Ng5 Qg6 21.
+Qxh4 Bf6 22. a3 Nc2 23. Rxb7 Nxe3 24. Rf3 Nf5 25. Qh3 Rab8 26. Rfb3 Rxb7 27.
+Rxb7 Bd4+ 28. Kh1 Kg7 29. Rxa7 Ne3 0-1
+
+[Event "Korea(Ch)"]
+[Site "?"]
+[Date "2023.??.??"]
+[Round "?"]
+[White "Lkhagvasuren"]
+[Black "Ahn Hong Jin"]
+[Result "1/2-1/2"]
+[ECO "A21"]
+[PlyCount "102"]
+[EventDate "2023.??.??"]
+
+1. c4 d6 2. g3 e5 3. Bg2 f5 4. d3 Nf6 5. Nc3 Be7 6. e3 O-O 7. Nge2 Qe8 8. b3
+Nc6 9. Bb2 Qh5 10. a3 f4 11. gxf4 Bh3 12. Bxh3 Qxh3 13. Kd2 Qf3 14. Qg1 exf4
+15. Nxf4 Nd4 16. Ncd5 Nxb3+ 17. Kc2 Nxa1+ 18. Bxa1 Rae8 19. h4 Ng4 20. Rh2 Rxf4
+21. Nxf4 Rf8 22. Rh3 Qxf2+ 23. Qxf2 Nxf2 24. Rg3 g6 25. h5 Bh4 26. Rg2 g5 27.
+Ne6 Rf5 28. e4 Ra5 29. Bc3 Rxa3 30. Nxg5 Ra2+ 31. Kb3 Re2 32. Nf3+ Kf8 33. Nxh4
+Nxd3 34. Rxe2 Nc1+ 35. Kb4 Nxe2 36. Nf5 Nf4 37. h6 Nd3+ 38. Ka5 Nc5 39. e5 Kf7
+40. exd6 cxd6 41. Nxd6+ Ke6 42. Ne8 Kf7 43. Nc7 a6 44. Bg7 b5 45. Nxa6 Nxa6 46.
+Kxa6 bxc4 47. Kb5 Kg6 48. Kxc4 Kf7 49. Kd5 Kg8 50. Kd6 Kf7 51. Bc3 Kg8 1/2-1/2
+
+[Event "Korea(Ch)"]
+[Site "?"]
+[Date "2023.??.??"]
+[Round "?"]
+[White "Ahn Sung Min"]
+[Black "Lkhagvasuren"]
+[Result "0-1"]
+[ECO "E67"]
+[PlyCount "94"]
+[EventDate "2023.??.??"]
+
+1. Nf3 g6 2. g3 Bg7 3. d4 Nf6 4. Bg2 O-O 5. O-O d6 6. c4 c6 7. Nc3 Nbd7 8. e4
+Qc7 9. Re1 e5 10. Rb1 exd4 11. Nxd4 Ne5 12. b3 Bg4 13. f3 Bd7 14. Be3 Rad8 15.
+Rc1 Qc8 16. Nc2 Bh3 17. Bxa7 Bxg2 18. Kxg2 c5 19. Bb6 Rd7 20. Ne3 Nc6 21. Ned5
+Nd4 22. Qd2 Nxd5 23. Nxd5 Qc6 24. Rb1 f5 25. Rf1 Rdf7 26. Qd3 Kh8 27. a4 fxe4
+28. fxe4 Rf3 29. Rxf3 Rxf3 30. Qd2 Qe8 31. Re1 Rxb3 32. Re3 Bh6 33. Qxd4+ cxd4
+34. Bxd4+ Bg7 35. Bxg7+ Kxg7 36. Rxb3 Qxe4+ 37. Kg1 Qxc4 38. Rxb7+ Kh6 39. Nf4
+Qxa4 40. Re7 d5 41. h4 Qa3 42. Re2 Qxg3+ 43. Ng2 d4 44. Rd2 Qc3 45. Rd1 Qc2 46.
+Re1 d3 47. Re4 d2 0-1
+
+[Event "Korea(Ch)"]
+[Site "?"]
+[Date "2023.??.??"]
+[Round "?"]
+[White "Lkhagvasuren"]
+[Black "Yun Hun Gi"]
+[Result "0-1"]
+[ECO "A28"]
+[PlyCount "92"]
+[EventDate "2023.??.??"]
+
+1. c4 e5 2. Nf3 Nc6 3. Nc3 Nf6 4. d3 d5 5. cxd5 Nxd5 6. g3 Bc5 7. Bg2 O-O 8.
+O-O Bb6 9. Qb3 Be6 10. Ng5 Nf4 11. Nxe6 Nxe6 12. Nd5 Ne7 13. Nxe7+ Qxe7 14.
+Bxb7 Rab8 15. Qd5 Nd4 16. e3 Nc2 17. Rb1 Nb4 18. Qg2 Nxd3 19. Bd2 Rfd8 20. Bc3
+Qg5 21. Be4 Qg4 22. Rbd1 Nc5 23. Bd5 Qf5 24. Kh1 Na4 25. e4 Qh5 26. g4 Qg5 27.
+Bd2 Qe7 28. f4 Nxb2 29. Rb1 Nd3 30. fxe5 Nxe5 31. Bc3 Rd7 32. Rf5 Rxd5 33. exd5
+Nc4 34. Re1 Qa3 35. Rf3 Qc5 36. Qe2 h6 37. Qe4 Rd8 38. Ref1 Rf8 39. h4 Ne3 40.
+Bb4 Qb5 41. Re1 Re8 42. Qf4 Qxd5 43. Kh2 Re4 44. Qg3 Rxb4 45. Rfxe3 Bxe3 46.
+Qxe3 Rxg4 0-1
+
+[Event "Korea(Ch)"]
+[Site "?"]
+[Date "2023.??.??"]
+[Round "?"]
+[White "Kim Tae Woo"]
+[Black "Lkhagvasuren"]
+[Result "1-0"]
+[ECO "E73"]
+[PlyCount "149"]
+[EventDate "2023.??.??"]
+
+1. d4 Nf6 2. c4 g6 3. Nc3 Bg7 4. e4 d6 5. Be2 O-O 6. Be3 e5 7. d5 a5 8. g4 Na6
+9. h4 Nc5 10. f3 h5 11. g5 Ne8 12. Qd2 a4 13. Nh3 Qe7 14. O-O-O Ra6 15. Rdg1
+Bd7 16. Nf2 Rb6 17. Nd3 a3 18. b3 Rxb3 19. Nxc5 Rb2 20. Nxd7 Rxd2 21. Nf6+ Kh8
+22. Kxd2 Nxf6 23. gxf6 Bxf6 24. Bf2 Bg7 25. Rb1 b6 26. Rb3 Bh6+ 27. Kc2 Ra8 28.
+Nb5 Qd8 29. Rxa3 Rxa3 30. Nxa3 Qa8 31. Kb3 Qa5 32. Nb1 Kg7 33. Rd1 Kf6 34. Nc3
+Ke7 35. a3 Kd7 36. Na2 Qa8 37. Bd3 Qd8 38. Be2 Qf6 39. Bg3 Bf4 40. Bf2 g5 41.
+Rh1 Qg6 42. hxg5 Qxg5 43. Bf1 Bg3 44. Bh3+ Ke7 45. Rg1 h4 46. Nc3 Qf4 47. Bxg3
+hxg3 48. Bg4 Kf6 49. Kc2 Qe3 50. Rg2 Kg5 51. Nd1 Qe1 52. Bh3 Kh4 53. Bg4 f6 54.
+a4 Qb4 55. Ne3 Qxa4+ 56. Kc3 Kg5 57. Rxg3 Kf4 58. Nf5 Qa1+ 59. Kc2 Qa3 60. Rh3
+Qb4 61. Rh6 Qxc4+ 62. Kd2 Qa2+ 63. Kd3 b5 64. Rh4 Qb1+ 65. Kd2 b4 66. Bh5+ Kg5
+67. Bf7 Qb2+ 68. Kd1 Qb3+ 69. Kd2 Qc3+ 70. Ke2 Qc2+ 71. Ke1 Qc3+ 72. Ke2 Qc4+
+73. Kf2 Qc5+ 74. Kg2 Qc2+ 75. Kg3 1-0
+
+[Event "Korea(Ch)"]
+[Site "?"]
+[Date "2023.??.??"]
+[Round "?"]
+[White "Lkhagvasuren"]
+[Black "Je Ji Woo"]
+[Result "1-0"]
+[ECO "C24"]
+[PlyCount "87"]
+[EventDate "2023.??.??"]
+
+1. e4 e5 2. Bc4 Nf6 3. d3 Nc6 4. Be3 d5 5. exd5 Nxd5 6. Bd2 Be7 7. Nc3 Nb6 8.
+Bb3 O-O 9. Qh5 a5 10. O-O-O a4 11. Bc4 Nxc4 12. dxc4 Be6 13. Be3 Qc8 14. Qe2 a3
+15. b3 Nb4 16. Kb1 Rd8 17. Nf3 Rxd1+ 18. Rxd1 Bf5 19. Rd2 f6 20. h3 c6 21. g4
+Bg6 22. Nh4 Qe8 23. Nf5 Bxf5 24. gxf5 Rd8 25. Bb6 Rxd2 26. Qxd2 Qc8 27. Ne2
+Qxf5 28. h4 Kf7 29. Ng3 Qf4 30. Qd7 e4 31. Nf5 Qe5 32. Qxe7+ Qxe7 33. Nxe7 g6
+34. Bc5 Na6 35. Bxa3 f5 36. Kc1 f4 37. Kd2 h6 38. Ke2 g5 39. hxg5 hxg5 40. Nf5
+Ke6 41. Nd6 Ke5 42. Nxb7 g4 43. Bd6+ Kf5 44. a3 1-0
+
+[Event "Korea(Ch)"]
+[Site "?"]
+[Date "2023.??.??"]
+[Round "?"]
+[White "Lkhagvasuren"]
+[Black "Fruit"]
+[Result "0-1"]
+[ECO "A36"]
+[PlyCount "148"]
+[EventDate "2023.??.??"]
+
+1. c4 c5 2. g3 g6 3. Bg2 Bg7 4. Nc3 Nc6 5. d3 d6 6. Nh3 Bd7 7. Nf4 e6 8. Nb5
+Qb8 9. O-O a6 10. Nc3 b5 11. Ne4 Nf6 12. Rb1 Nxe4 13. Bxe4 O-O 14. b3 Ra7 15.
+Bb2 Bxb2 16. Rxb2 b4 17. Qd2 a5 18. h4 Qd8 19. Nh3 Qf6 20. Ng5 a4 21. Bg2 axb3
+22. axb3 Rfa8 23. Ne4 Qe7 24. Qf4 f5 25. Ng5 Ra1 26. Rxa1 Rxa1+ 27. Kh2 Nd4 28.
+Qd2 Ra3 29. Qd1 h6 30. Nh3 Nxb3 31. Nf4 Kh7 32. e3 Qf6 33. Rxb3 Ba4 34. Qf3
+Rxb3 35. Qb7+ Qg7 36. Qb8 Qe7 37. h5 gxh5 38. e4 Be8 39. exf5 h4 40. f6 hxg3+
+41. fxg3 Qxf6 42. Qxe8 Rb2 43. Qd7+ Kg8 44. Qxd6 Qf5 45. Qd8+ Kg7 46. Qe7+ Kg8
+47. Qe8+ Kh7 48. Nxe6 Qf6 49. Qd7+ Kg8 50. Nf4 Rf2 51. Kg1 Rxf4 52. gxf4 Qxf4
+53. Bd5+ Kf8 54. Qc8+ Kg7 55. Qd7+ Kf6 56. Qe6+ Kg5 57. Qe7+ Kg4 58. Be6+ Kg3
+59. Qg7+ Kf3 60. Bd5+ Ke2 61. Be4 Qf2+ 62. Kh1 Qh4+ 63. Kg1 Qf2+ 64. Kh1 Qh4+
+65. Kg2 Qf2+ 66. Kh3 Qe3+ 67. Kh4 Qg5+ 68. Qxg5 hxg5+ 69. Kxg5 Ke3 70. d4 Kxe4
+71. dxc5 Ke5 72. Kg6 Ke6 73. c6 Kd6 74. Kf5 b3 0-1
+
+[Event "Korean League"]
+[Site "?"]
+[Date "2023.??.??"]
+[Round "?"]
+[White "Yun Hun Gi"]
+[Black "Lkhagvasuren"]
+[Result "1-0"]
+[ECO "B07"]
+[PlyCount "204"]
+[EventDate "2023.??.??"]
+
+1. e4 d6 2. d4 g6 3. Nc3 Bg7 4. Be3 Nf6 5. Qd2 c6 6. f3 Nbd7 7. h4 h5 8. Nh3 b5
+9. O-O-O Qa5 10. Kb1 b4 11. Ne2 Qb6 12. Ng5 a5 13. Nf4 Ba6 14. e5 Nd5 15. Nxd5
+cxd5 16. Bxa6 Rxa6 17. e6 fxe6 18. Nxe6 Kf7 19. Nf4 Qb5 20. g4 hxg4 21. fxg4
+Nf6 22. Rdf1 Rc6 23. h5 Ne4 24. Nxg6+ Ke6 25. Qd3 Qb7 26. Nf4+ Kd7 27. Nxd5
+Nc3+ 28. Nxc3 bxc3 29. b3 a4 30. Qf5+ Kd8 31. Qd5 axb3 32. axb3 Qa6 33. Rf7 Rc7
+34. Rxe7 Kxe7 35. Bg5+ Kd7 36. Re1 Kc8 37. Bf4 Rd8 38. Qf5+ Kb8 39. Qg5 Rcd7
+40. h6 Bxd4 41. h7 Rc8 42. Qg8 Ra7 43. Bxd6+ Qxd6 44. Re8 Qa6 45. Rxc8+ Qxc8
+46. Qd5 Qd7 47. Qg8+ Kb7 48. Qc4 Bg7 49. Qe4+ Qc6 50. Qe7+ Kb8 51. Qd8+ Qc8 52.
+Qd6+ Qc7 53. Qb4+ Rb7 54. Qe4 Qe7 55. Qf4+ Qe5 56. Qf2 Qe4 57. Qh2+ Qe5 58. Qh4
+Rd7 59. Qh1 Qd6 60. h8=Q+ Bxh8 61. Qxh8+ Rd8 62. Qxc3 Qd1+ 63. Ka2 Qxg4 64.
+Qe5+ Kb7 65. Qb5+ Kc7 66. Qc5+ Kd7 67. Qd5+ Ke7 68. Qe5+ Kf7 69. Qc7+ Rd7 70.
+Qc5 Qe6 71. Qb5 Ke7 72. Qc5+ Kd8 73. Qa5+ Kc8 74. Qa8+ Kc7 75. Qa7+ Kd6 76.
+Qa3+ Ke5 77. Qc5+ Qd5 78. Qe3+ Kd6 79. Qb6+ Qc6 80. Qb8+ Qc7 81. Qb4+ Kc6 82.
+Qe4+ Kb6 83. Qe3+ Kb7 84. Qe4+ Qc6 85. Qb4+ Ka7 86. Kb2 Qf6+ 87. Ka2 Rc7 88.
+Kb1 Qc3 89. Qa4+ Kb6 90. Qe4 Rc6 91. Qe2 Rf6 92. Qd1 Re6 93. Qd8+ Kb5 94. Qd5+
+Qc5 95. Qxe6 Qg1+ 96. Kb2 Qd4+ 97. Kc1 Qg1+ 98. Kd2 Qg5+ 99. Qe3 Qg7 100. Qd3+
+Kb4 101. Qd6+ Kb5 102. Kd3 Qg1 1-0
+
+[Event "Korean League"]
+[Site "?"]
+[Date "2023.??.??"]
+[Round "?"]
+[White "Lkhagvasuren"]
+[Black "Kim Tae Woo"]
+[Result "0-1"]
+[ECO "B30"]
+[PlyCount "50"]
+[EventDate "2023.??.??"]
+
+1. e4 c5 2. Nf3 Nc6 3. Bb5 e6 4. Bxc6 bxc6 5. d3 Ne7 6. O-O Ng6 7. e5 f6 8.
+exf6 gxf6 9. Nc3 d5 10. Re1 Kf7 11. Ne2 e5 12. Ng3 h5 13. Nf1 h4 14. h3 Be6 15.
+N1h2 Qd7 16. Qe2 Bh6 17. Bxh6 Rxh6 18. Qe3 Nf4 19. Nxe5+ fxe5 20. Qxe5 Rf6 21.
+Nf3 Rg8 22. Kf1 Bxh3 23. Ng5+ Rxg5 24. Qxg5 Bxg2+ 25. Kg1 Nh3+ 0-1
+
