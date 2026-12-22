@@ -66,9 +66,9 @@ export function App() {
   const [lastDecision, setLastDecision] = useState<MoveDecision | null>(null);
   const [whiteEvalCp, setWhiteEvalCp] = useState<number>(0);
 
-  // 연습 설정
+  // 연습 설정 (기본값: 기보 주인 원본 기력 0 + 스타일 모방 100%)
   const [eloOffset, setEloOffset] = useState<number>(0);
-  const [styleStrength, setStyleStrength] = useState<number>(0.85);
+  const [styleStrength, setStyleStrength] = useState<number>(1.0);
   const [showEvalBar, setShowEvalBar] = useState<boolean>(true);
   const [soundEnabled, setSoundEnabled] = useState<boolean>(true);
   const [copiedPgn, setCopiedPgn] = useState<boolean>(false);
@@ -374,10 +374,12 @@ export function App() {
     }
   };
 
-  // 페르소나 선택 변경 (지연 로딩 + 최근 상대 기록)
+  // 페르소나 선택 변경 (지연 로딩 + 최근 상대 기록 + 원본 동일 셋팅 초기화)
   const handleSelectPersona = async (summary: PersonaSummary) => {
     setSelectedPersonaId(summary.id);
     setRecentIds(recordRecentOpponentId(summary.id));
+    setEloOffset(0);
+    setStyleStrength(1.0);
     setIsLoadingDetail(true);
     try {
       const detail = await loadPersonaDetail(summary);
@@ -395,6 +397,8 @@ export function App() {
     setPersonaList(updated);
     setSelectedPersonaId(persona.id);
     setRecentIds(recordRecentOpponentId(persona.id));
+    setEloOffset(0);
+    setStyleStrength(1.0);
     setSelectedPersona(persona);
     startNewGame(userColor, persona);
   };

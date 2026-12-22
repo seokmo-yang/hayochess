@@ -379,7 +379,7 @@ export async function chooseStyledMove(
   options: StyleAiOptions = {},
 ): Promise<MoveDecision> {
   const aiColor = chess.turn();
-  const styleStrength = options.styleStrength ?? 0.85;
+  const styleStrength = options.styleStrength ?? 1.0;
   const effectiveElo = persona.estimatedElo + (options.eloOffset ?? 0);
 
   // 1단계: 기보 오프닝북 우선 조회
