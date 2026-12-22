@@ -1494,7 +1494,7 @@
     "name": "양하윤",
     "description": "적극적인 기물 교환 · 견고한 캐슬링 수비 스타일",
     "targetPlayer": "Yang Ha Yoon",
-    "gamesAnalyzed": 28,
+    "gamesAnalyzed": 30,
     "estimatedElo": 1350,
     "file": "yang_ha_yoon.json",
     "source": "builtin"
@@ -2334,7 +2334,7 @@
     "name": "최정운",
     "description": "공격적인 압박 · 적극적인 기물 교환 · 견고한 캐슬링 수비 스타일",
     "targetPlayer": "Choi Jung Woon",
-    "gamesAnalyzed": 216,
+    "gamesAnalyzed": 218,
     "estimatedElo": 1735,
     "file": "choi_jung_woon.json",
     "source": "builtin"

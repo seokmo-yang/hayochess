@@ -4075,3 +4075,39 @@ Ke1 Kg3 86. Kd2 Kh4 87. Ke1 Be3 88. Bg6 Kg3 89. Kf1 Bf3 90. Be8 Bf2 91. Bg6 Bd5
 92. Ke2 Bc4+ 93. Kd2 Kh4 94. Be8 Bd5 95. Ke2 Kg3 96. Bg6 Bc4+ 97. Kd2 Bd4 98.
 Ke1 Bb6 99. Be8 Ba5+ 100. Kd1 Kh4 101. Bg6 Be6 102. Ke2 Bg4+ 1/2-1/2
 
+
+[Event "hayoon21's Study: 최정운-양하윤"]
+[Date "2026.12.21"]
+[White "Choi Jung Woon"]
+[Black "Yang Ha Yoon"]
+[Result "*"]
+[Variant "Standard"]
+[ECO "C45"]
+[Opening "Scotch Game: Potter Variation"]
+[StudyName "hayoon21's Study"]
+[ChapterName "최정운-양하윤"]
+[ChapterURL "https://lichess.org/study/Q3elP4X6/Dv6wEVyW"]
+[Annotator "https://lichess.org/@/hayoon21"]
+[UTCDate "2026.12.21"]
+[UTCTime "07:36:44"]
+[Orientation "black"]
+
+1. e4 e5 2. Nf3 Nc6 3. d4 exd4 4. Nxd4 Bc5 5. Nb3 Bb6 6. Qe2 d6 7. Nc3 Nf6 8. Bg5 h6 9. Bh4 g5 10. Bg3 Be6 11. h4 g4 12. O-O-O Nh5 13. Bh2 Qxh4 14. Nd5 O-O-O 15. Nxb6+ axb6 16. Qe3 f5 17. Bb5 Na7 18. Be5 f4 19. Qe2 Qg5 20. Bxh8 Rxh8 21. Nd4 Bf7 22. Bd3 Nf6 23. f3 Rg8 24. Nf5 Nh5 25. fxg4 Ng3 26. Nxg3 fxg3+ 27. Kb1 Be6 28. Rdf1 Bxg4 29. Qe1 Be6 30. Rf3 h5 31. Rhf1 Qg7 32. Qe2 Nc6 33. Bc4 Bxc4 34. Qxc4 Ne5 35. Qxg8+ *
+
+[Event "hayoon21's Study: 양하윤-최정운"]
+[Date "2026.12.21"]
+[White "Yang Ha Yoon"]
+[Black "Choi Jung Woon"]
+[Result "*"]
+[Variant "Standard"]
+[ECO "B36"]
+[Opening "Sicilian Defense: Accelerated Dragon, Maróczy Bind, Gurgenidze Variation"]
+[StudyName "hayoon21's Study"]
+[ChapterName "양하윤-최정운"]
+[ChapterURL "https://lichess.org/study/Q3elP4X6/Uby7ynIe"]
+[Annotator "https://lichess.org/@/hayoon21"]
+[UTCDate "2026.12.21"]
+[UTCTime "07:43:00"]
+[Orientation "white"]
+
+1. e4 c5 2. Nf3 Nc6 3. d4 cxd4 4. Nxd4 g6 5. c4 Nf6 6. Nc3 Nxd4 7. Qxd4 d6 8. Bg5 Bg7 9. Nd5 Nh5 10. Qd2 f6 11. Be3 f5 12. exf5 Bxf5 13. Be2 Nf6 14. Nc3 O-O 15. O-O Rc8 16. Rad1 Ne4 17. Nxe4 Bxe4 18. Bg4 Bf5 19. Bxf5 Rxf5 20. b3 Qc7 21. Rfe1 d5 22. Bg5 Re8 23. Qe3 Re5 24. Bf4 Rxe3 25. Bxc7 Rxe1+ 26. Rxe1 dxc4 27. bxc4 Kf7 28. Ba5 Rc8 29. Re4 b6 *
