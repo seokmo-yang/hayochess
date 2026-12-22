@@ -15,10 +15,12 @@ import {
   Swords,
   BookOpen,
   Search,
+  Sparkles,
 } from 'lucide-react';
 import { ChessBoardView } from './components/ChessBoardView';
 import { StyleRadarChart } from './components/StyleRadarChart';
 import { PersonaManagerModal } from './components/PersonaManagerModal';
+import { GameReviewModal } from './components/GameReviewModal';
 import { chooseStyledMove } from './engine/styleAi';
 import { stockfishService } from './engine/stockfishService';
 import {
@@ -37,6 +39,7 @@ import type {
   PersonaProfile,
   PersonaSummary,
   PieceColor,
+  ReviewInputMove,
 } from './types/chess';
 
 /**
@@ -52,6 +55,7 @@ export function App() {
   const [isLoadingPersonas, setIsLoadingPersonas] = useState(true);
   const [isLoadingDetail, setIsLoadingDetail] = useState(false);
   const [showPersonaModal, setShowPersonaModal] = useState(false);
+  const [reviewModalTab, setReviewModalTab] = useState<'current' | 'pgn' | null>(null);
 
   // 대국 상태
   const chessRef = useRef<Chess>(new Chess());
@@ -417,6 +421,19 @@ export function App() {
     }
   };
 
+  // 현재 대국 수 목록을 복기 입력 형식으로 변환
+  const currentReviewMoves = useMemo<ReviewInputMove[]>(() => {
+    const startFen = new Chess().fen();
+    return moves.map((m, idx) => ({
+      moveNumber: m.moveNumber,
+      color: m.color,
+      san: m.san,
+      uci: m.uci,
+      fenBefore: idx === 0 ? startFen : moves[idx - 1].fenAfter,
+      fenAfter: m.fenAfter,
+    }));
+  }, [moves]);
+
   // 현재 기보 PGN 복사
   const handleCopyPgn = async () => {
     const pgn = chessRef.current.pgn();
@@ -700,6 +717,14 @@ export function App() {
             </button>
             <button
               type="button"
+              className="control-btn review-cta-btn"
+              onClick={() => setReviewModalTab(moves.length > 0 ? 'current' : 'pgn')}
+            >
+              <Sparkles size={16} />
+              복기하기
+            </button>
+            <button
+              type="button"
               className="control-btn primary-outline"
               onClick={() => startNewGame(userColor)}
             >
@@ -878,6 +903,15 @@ export function App() {
           <button
             type="button"
             className="icon-pill-btn"
+            onClick={() => setReviewModalTab('pgn')}
+            title="외부 기보(PGN) 복기"
+          >
+            <Sparkles size={16} />
+            <span>기보 복기</span>
+          </button>
+          <button
+            type="button"
+            className="icon-pill-btn"
             onClick={() => setSoundEnabled((v) => !v)}
             title={soundEnabled ? '소리 끄기' : '소리 켜기'}
           >
@@ -899,6 +933,21 @@ export function App() {
         <PersonaManagerModal
           onClose={() => setShowPersonaModal(false)}
           onSavePersona={handleSavePersona}
+        />
+      )}
+
+      {reviewModalTab && (
+        <GameReviewModal
+          currentGameMoves={currentReviewMoves}
+          currentWhiteName={
+            userColor === 'w' ? '나 (백)' : selectedPersona?.name ?? 'AI'
+          }
+          currentBlackName={
+            userColor === 'b' ? '나 (흑)' : selectedPersona?.name ?? 'AI'
+          }
+          defaultOrientation={userColor}
+          initialTab={reviewModalTab}
+          onClose={() => setReviewModalTab(null)}
         />
       )}
     </div>

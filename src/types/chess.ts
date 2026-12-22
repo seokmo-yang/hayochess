@@ -184,3 +184,68 @@ export interface DetectedPlayer {
   blackGames: number;
   avgElo: number | null;
 }
+
+/**
+ * 복기 수 판정 등급
+ */
+export type MoveClassification =
+  | 'best'
+  | 'good'
+  | 'inaccuracy'
+  | 'mistake'
+  | 'blunder';
+
+/**
+ * 복기 분석 대상이 되는 개별 수 입력 데이터
+ */
+export interface ReviewInputMove {
+  moveNumber: number;
+  color: PieceColor;
+  san: string;
+  uci: string;
+  fenBefore: string;
+  fenAfter: string;
+}
+
+/**
+ * 복기 분석이 완료된 개별 수 결과
+ */
+export interface MoveReview extends ReviewInputMove {
+  plyIndex: number;
+  /** 해당 수 두기 직전 엔진이 추천한 최선수 UCI */
+  bestMoveUci: string | null;
+  /** 해당 수 두기 직전 엔진이 추천한 최선수 SAN */
+  bestMoveSan: string | null;
+  /** 수 두기 직전 백 기준 평가치 (센티폰) */
+  evalBeforeWhiteCp: number;
+  /** 수 둔 직후 백 기준 평가치 (센티폰) */
+  evalAfterWhiteCp: number;
+  /** 수 둔 직후 메이트 정보 (양수: 백 승, 음수: 흑 승) */
+  mateAfter: number | null;
+  /** 실제 수를 둔 플레이어 기준 평가치 손실 (0 이상) */
+  cpLoss: number;
+  /** 기대 승률 손실 (0 ~ 100%) */
+  winLoss: number;
+  /** 최종 판정 등급 */
+  classification: MoveClassification;
+}
+
+/**
+ * 백/흑 한쪽의 복기 요약 통계
+ */
+export interface ReviewSummary {
+  /** 정확도 점수 (0 ~ 100%) */
+  accuracy: number;
+  /** 평균 센티폰 손실 */
+  avgCpLoss: number;
+  counts: Record<MoveClassification, number>;
+}
+
+/**
+ * 전체 대국 복기 리포트
+ */
+export interface GameReviewReport {
+  moves: MoveReview[];
+  white: ReviewSummary;
+  black: ReviewSummary;
+}

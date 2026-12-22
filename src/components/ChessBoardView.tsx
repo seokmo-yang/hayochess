@@ -6,6 +6,12 @@ import type { DrawShape } from 'chessground/draw';
 import type { Chess } from 'chess.js';
 import type { PieceColor } from '../types/chess';
 
+export interface BoardArrow {
+  from: string;
+  to: string;
+  brush: 'green' | 'red' | 'yellow' | 'blue';
+}
+
 interface ChessBoardViewProps {
   /** 현재 체스 게임 인스턴스 */
   chess: Chess;
@@ -19,6 +25,8 @@ interface ChessBoardViewProps {
   lastMove?: [string, string];
   /** 힌트 화살표 [from, to] */
   hintMove?: [string, string] | null;
+  /** 복기 등 추가 화살표 목록 */
+  arrows?: BoardArrow[];
   /** 사용자가 수를 뒀을 때 콜백 */
   onUserMove: (from: string, to: string, promotion?: 'q' | 'r' | 'b' | 'n') => void;
 }
@@ -40,6 +48,7 @@ export function ChessBoardView({
   canMove,
   lastMove,
   hintMove,
+  arrows,
   onUserMove,
 }: ChessBoardViewProps) {
   const boardContainerRef = useRef<HTMLDivElement | null>(null);
@@ -139,6 +148,15 @@ export function ChessBoardView({
     const dests = canMove ? computeDests(chess) : new Map<Key, Key[]>();
 
     const autoShapes: DrawShape[] = [];
+    if (arrows && arrows.length > 0) {
+      for (let i = 0; i < arrows.length; i++) {
+        autoShapes.push({
+          orig: arrows[i].from as Key,
+          dest: arrows[i].to as Key,
+          brush: arrows[i].brush,
+        });
+      }
+    }
     if (hintMove) {
       autoShapes.push({
         orig: hintMove[0] as Key,
@@ -162,7 +180,7 @@ export function ChessBoardView({
         autoShapes,
       },
     });
-  }, [chess, fen, orientation, canMove, lastMove, hintMove]);
+  }, [chess, fen, orientation, canMove, lastMove, hintMove, arrows]);
 
   const handleSelectPromotion = (piece: 'q' | 'r' | 'b' | 'n') => {
     if (!pendingPromotion) {
