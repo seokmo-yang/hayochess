@@ -17,7 +17,8 @@ import { EvalGraph } from './EvalGraph';
 import {
   analyzeGameForReview,
   CLASSIFICATION_META,
-  parsePgnForReview,
+  parsePgnGamesForReview,
+  type ParsedReviewGame,
 } from '../engine/gameReviewer';
 import { stockfishService } from '../engine/stockfishService';
 import type {
@@ -43,9 +44,18 @@ interface GameReviewModalProps {
 /**
  * 아이 눈높이에 맞춘 친절한 한국어 해설 문구 생성
  */
-function buildMoveFeedback(move: MoveReview): string {
+function buildMoveFeedback(
+  move: MoveReview,
+  whiteName: string,
+  blackName: string,
+): string {
   const bestSan = move.bestMoveSan;
-  const sideLabel = move.color === 'w' ? '백' : '흑';
+  const playerName = move.color === 'w' ? whiteName : blackName;
+  const colorLabel = move.color === 'w' ? '백' : '흑';
+  const sideLabel =
+    playerName !== '백' && playerName !== '흑'
+      ? `${playerName}(${colorLabel})`
+      : colorLabel;
   const prefix = `${move.moveNumber}.${move.color === 'b' ? '..' : ''} ${move.san}`;
 
   if (move.classification === 'best') {
@@ -81,6 +91,13 @@ export function GameReviewModal({
     initialTab === 'current' && currentGameMoves.length === 0 ? 'pgn' : initialTab,
   );
   const [pgnInput, setPgnInput] = useState('');
+  const [parsedGames, setParsedGames] = useState<ParsedReviewGame[]>([]);
+  const [activeGameMeta, setActiveGameMeta] = useState<{
+    index: number;
+    total: number;
+    date?: string;
+    opening?: string;
+  } | null>(null);
   const [errorMsg, setErrorMsg] = useState<string | null>(null);
 
   const [whiteName, setWhiteName] = useState(currentWhiteName);
@@ -121,6 +138,7 @@ export function GameReviewModal({
     movesToAnalyze: ReviewInputMove[],
     wName: string,
     bName: string,
+    meta: { index: number; total: number; date?: string; opening?: string } | null = null,
   ) => {
     setErrorMsg(null);
     if (movesToAnalyze.length === 0) {
@@ -131,6 +149,7 @@ export function GameReviewModal({
     cancelledRef.current = false;
     setWhiteName(wName);
     setBlackName(bName);
+    setActiveGameMeta(meta);
     setReport(null);
     setSelectedIdx(-1);
     setIsAnalyzing(true);
@@ -166,16 +185,46 @@ export function GameReviewModal({
     }
   };
 
-  // 현재 대국 탭 진입 시 자동 시작은 하지 않고 버튼 한 번으로 명확히 시작 (또는 바로 실행)
+  // 현재 대국 탭 진입 시 버튼 한 번으로 명확히 시작
   const handleStartCurrentReview = () => {
-    void startReview(currentGameMoves, currentWhiteName, currentBlackName);
+    setParsedGames([]);
+    void startReview(currentGameMoves, currentWhiteName, currentBlackName, null);
+  };
+
+  // PGN 텍스트 변경 시 포함된 대국 목록 자동 감지
+  const handlePgnTextChange = (text: string) => {
+    setPgnInput(text);
+    setErrorMsg(null);
+    if (!text.trim()) {
+      setParsedGames([]);
+      return;
+    }
+    try {
+      const games = parsePgnGamesForReview(text);
+      setParsedGames(games);
+    } catch {
+      setParsedGames([]);
+    }
+  };
+
+  const handleRunParsedGame = (game: ParsedReviewGame, totalCount: number) => {
+    void startReview(game.moves, game.whiteName, game.blackName, {
+      index: game.index,
+      total: totalCount,
+      date: game.date,
+      opening: game.opening,
+    });
   };
 
   const handleStartPgnReview = () => {
     setErrorMsg(null);
     try {
-      const parsed = parsePgnForReview(pgnInput);
-      void startReview(parsed.moves, parsed.whiteName, parsed.blackName);
+      const games = parsePgnGamesForReview(pgnInput);
+      setParsedGames(games);
+      if (games.length === 1) {
+        handleRunParsedGame(games[0], 1);
+      }
+      // 2개 이상이면 아래 대국 선택 카드에서 원하는 대국을 클릭하게 유도
     } catch (err) {
       setErrorMsg(err instanceof Error ? err.message : 'PGN 파싱에 실패했습니다.');
     }
@@ -185,8 +234,7 @@ export function GameReviewModal({
     const file = e.target.files?.[0];
     if (!file) return;
     const text = await file.text();
-    setPgnInput(text);
-    setErrorMsg(null);
+    handlePgnTextChange(text);
   };
 
   const handleCancelAnalysis = () => {
@@ -376,20 +424,62 @@ export function GameReviewModal({
                 </label>
                 <textarea
                   className="pgn-textarea"
-                  rows={6}
+                  rows={5}
                   placeholder='1. e4 e5 2. Nf3 Nc6 3. d4 exd4 ...'
                   value={pgnInput}
-                  onChange={(e) => setPgnInput(e.target.value)}
+                  onChange={(e) => handlePgnTextChange(e.target.value)}
                 />
-                <button
-                  type="button"
-                  className="primary-btn full-width"
-                  onClick={handleStartPgnReview}
-                  disabled={!pgnInput.trim()}
-                >
-                  <Sparkles size={18} />
-                  이 기보 복기 시작하기
-                </button>
+
+                {parsedGames.length > 1 && (
+                  <div className="parsed-games-panel">
+                    <div className="parsed-games-title">
+                      총 <strong>{parsedGames.length}개</strong> 대국이 감지됐어요! 복기할 대국을
+                      선택하세요:
+                    </div>
+                    <div className="parsed-games-list">
+                      {parsedGames.map((g) => (
+                        <button
+                          key={g.index}
+                          type="button"
+                          className="parsed-game-card"
+                          onClick={() => handleRunParsedGame(g, parsedGames.length)}
+                        >
+                          <div className="parsed-game-top">
+                            <span className="game-index-badge">{g.index}번째 대국</span>
+                            <span className="parsed-game-players">
+                              <span className="color-badge white">백</span> {g.whiteName}
+                              <span className="vs-sep">vs</span>
+                              <span className="color-badge black">흑</span> {g.blackName}
+                            </span>
+                            <span className="muted-small">
+                              {Math.ceil(g.moves.length / 2)}수
+                            </span>
+                          </div>
+                          {(g.date || g.opening) && (
+                            <div className="parsed-game-meta">
+                              {g.date && <span>{g.date}</span>}
+                              {g.opening && <span>{g.opening}</span>}
+                            </div>
+                          )}
+                        </button>
+                      ))}
+                    </div>
+                  </div>
+                )}
+
+                {parsedGames.length <= 1 && (
+                  <button
+                    type="button"
+                    className="primary-btn full-width"
+                    onClick={handleStartPgnReview}
+                    disabled={!pgnInput.trim()}
+                  >
+                    <Sparkles size={18} />
+                    {parsedGames.length === 1
+                      ? `${parsedGames[0].whiteName}(백) vs ${parsedGames[0].blackName}(흑) 복기 시작하기`
+                      : '이 기보 복기 시작하기'}
+                  </button>
+                )}
               </div>
             )}
           </div>
@@ -414,15 +504,41 @@ export function GameReviewModal({
 
         {/* 분석 완료 화면 */}
         {report && !isAnalyzing && (
-          <div className="review-result-layout">
+          <>
+            <div className="review-banner">
+              <div className="review-banner-left">
+                {activeGameMeta && (
+                  <span className="game-index-badge">
+                    {activeGameMeta.total > 1
+                      ? `${activeGameMeta.index} / ${activeGameMeta.total}번째 대국`
+                      : '1번째 대국'}
+                  </span>
+                )}
+                <span className="review-banner-players">
+                  <span className="color-badge white">백</span> <strong>{whiteName}</strong>
+                  <span className="vs-sep">vs</span>
+                  <span className="color-badge black">흑</span> <strong>{blackName}</strong>
+                </span>
+              </div>
+              <div className="review-banner-right">
+                {activeGameMeta?.date && (
+                  <span className="muted-small">{activeGameMeta.date}</span>
+                )}
+                {activeGameMeta?.opening && (
+                  <span className="banner-opening">{activeGameMeta.opening}</span>
+                )}
+              </div>
+            </div>
+
+            <div className="review-result-layout">
             {/* 왼쪽: 복기 보드 + 컨트롤 */}
             <div className="review-board-col">
               <div className="review-match-meta">
                 <span>
-                  <strong>백:</strong> {whiteName} ({report.white.accuracy}%)
+                  <span className="color-badge white">백</span> {whiteName} ({report.white.accuracy}%)
                 </span>
                 <span>
-                  <strong>흑:</strong> {blackName} ({report.black.accuracy}%)
+                  <span className="color-badge black">흑</span> {blackName} ({report.black.accuracy}%)
                 </span>
                 <span className="eval-pill">형세 {evalLabel}</span>
               </div>
@@ -599,7 +715,9 @@ export function GameReviewModal({
                         </span>
                       )}
                     </div>
-                    <p className="feedback-text">{buildMoveFeedback(selectedMove)}</p>
+                    <p className="feedback-text">
+                      {buildMoveFeedback(selectedMove, whiteName, blackName)}
+                    </p>
                     {isIssueMove && selectedMove.bestMoveSan && (
                       <p className="feedback-legend">
                         <span className="legend-dot" style={{ background: '#f87171' }} /> 빨간
@@ -669,11 +787,12 @@ export function GameReviewModal({
                     setTab('pgn');
                   }}
                 >
-                  다른 기보(PGN) 복기하기
+                  {parsedGames.length > 1 ? '다른 대국 선택 / 다른 PGN 복기하기' : '다른 기보(PGN) 복기하기'}
                 </button>
               </div>
             </div>
           </div>
+          </>
         )}
       </div>
     </div>

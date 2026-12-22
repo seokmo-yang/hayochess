@@ -102,92 +102,195 @@ function buildSummary(sideMoves: MoveReview[]): ReviewSummary {
   };
 }
 
-/**
- * 현재 대국(MoveRecord 배열) 또는 외부 PGN을 복기 입력 배열로 변환한다.
- */
-export function parsePgnForReview(pgnText: string): {
-  moves: ReviewInputMove[];
+export interface ParsedReviewGame {
+  /** PGN 내 대국 순번 (1부터 시작) */
+  index: number;
+  /** 표시용 제목 (예: Event 또는 ChapterName) */
+  title: string;
+  /** 날짜 */
+  date: string;
+  /** 오프닝 이름 */
+  opening: string;
   whiteName: string;
   blackName: string;
   result: string;
+  moves: ReviewInputMove[];
+}
+
+/**
+ * 다중 PGN 텍스트를 개별 게임 블록(헤더 + 본문)으로 분리한다.
+ */
+function splitRawPgnBlocks(pgnText: string): { headers: Record<string, string>; body: string; raw: string }[] {
+  const normalized = pgnText.replace(/\r\n/g, '\n').trim();
+  if (!normalized) return [];
+
+  const lines = normalized.split('\n');
+  const blocks: { headers: Record<string, string>; body: string; raw: string }[] = [];
+  let headers: Record<string, string> = {};
+  let moveLines: string[] = [];
+  let rawLines: string[] = [];
+  let inMoves = false;
+
+  const flush = () => {
+    const body = moveLines.join(' ').trim();
+    if (body.length > 0 || Object.keys(headers).length > 0) {
+      blocks.push({ headers, body, raw: rawLines.join('\n').trim() });
+    }
+    headers = {};
+    moveLines = [];
+    rawLines = [];
+    inMoves = false;
+  };
+
+  for (let i = 0; i < lines.length; i++) {
+    const line = lines[i].trim();
+    if (!line) continue;
+    const headerMatch = line.match(/^\[([A-Za-z0-9_]+)\s+"(.*)"\]$/);
+    if (headerMatch) {
+      if (inMoves) {
+        flush();
+      }
+      headers[headerMatch[1]] = headerMatch[2];
+      rawLines.push(line);
+    } else {
+      inMoves = true;
+      moveLines.push(line);
+      rawLines.push(line);
+    }
+  }
+  flush();
+
+  return blocks.filter((b) => b.body.length > 0);
+}
+
+/**
+ * `[White]`/`[Black]` 헤더가 없을 때 `ChapterName`이나 `Event`의
+ * `"최정운-양하윤"` / `"A vs B"` 패턴에서 백/흑 이름을 추론한다.
+ */
+function resolvePlayerNames(headers: Record<string, string>): {
+  whiteName: string;
+  blackName: string;
+  title: string;
 } {
-  const trimmed = pgnText.trim();
-  if (!trimmed) {
-    throw new Error('복기할 PGN 기보를 입력해 주세요.');
+  let whiteName = (headers.White ?? '').trim();
+  let blackName = (headers.Black ?? '').trim();
+  const chapter = (headers.ChapterName ?? '').trim();
+  const event = (headers.Event ?? '').trim();
+  const title = chapter || event || '기보 대국';
+
+  const isInvalid = (n: string) => !n || n === '?' || n === 'White' || n === 'Black';
+
+  if (isInvalid(whiteName) || isInvalid(blackName)) {
+    const sourceText = chapter || event.replace(/^[^:]+:\s*/, '');
+    const pairMatch = sourceText.match(/^(.+?)\s*(?:[-–—]|vs\.?)\s*(.+?)$/i);
+    if (pairMatch) {
+      if (isInvalid(whiteName)) whiteName = pairMatch[1].trim();
+      if (isInvalid(blackName)) blackName = pairMatch[2].trim();
+    }
   }
 
-  // 헤더 정보 추출
-  const whiteMatch = trimmed.match(/\[White\s+"([^"]*)"\]/);
-  const blackMatch = trimmed.match(/\[Black\s+"([^"]*)"\]/);
-  const resultMatch = trimmed.match(/\[Result\s+"([^"]*)"\]/);
+  return {
+    whiteName: whiteName && whiteName !== '?' ? whiteName : '백',
+    blackName: blackName && blackName !== '?' ? blackName : '흑',
+    title,
+  };
+}
 
+/**
+ * 단일 PGN 블록의 수순을 파싱해 ReviewInputMove 배열로 변환한다.
+ */
+function parseMovesFromBlock(raw: string, body: string): ReviewInputMove[] {
   const game = new Chess();
   try {
-    game.loadPgn(trimmed);
-  } catch {
-    // 헤더가 손상되었거나 결과 기호(*)만 있는 경우 수순만 직접 파싱 재시도
-    const stripped = trimmed
-      .replace(/^\[[^\]]*\]\s*$/gm, ' ')
-      .replace(/\{[^}]*\}/g, ' ')
-      .replace(/\([^()]*\)/g, ' ')
-      .replace(/\$\d+/g, ' ')
-      .replace(/\b(1-0|0-1|1\/2-1\/2|\*)\b/g, ' ')
-      .trim();
-
-    const tokens = stripped
-      .split(/\s+/)
-      .map((t) => t.replace(/^\d+\.+/, '').replace(/[!?]+$/g, '').trim())
-      .filter((t) => t.length > 0);
-
-    if (tokens.length === 0) {
-      throw new Error('올바른 PGN 수순을 찾지 못했습니다.');
-    }
-
-    const replay = new Chess();
-    for (let i = 0; i < tokens.length; i++) {
-      try {
-        replay.move(tokens[i]);
-      } catch {
-        break;
-      }
-    }
-    const verbose = replay.history({ verbose: true });
-    if (verbose.length === 0) {
-      throw new Error('유효한 체스 수를 읽지 못했습니다.');
-    }
-    return {
-      moves: verbose.map((m, idx) => ({
+    game.loadPgn(raw);
+    const verbose = game.history({ verbose: true });
+    if (verbose.length > 0) {
+      return verbose.map((m, idx) => ({
         moveNumber: Math.floor(idx / 2) + 1,
         color: m.color,
         san: m.san,
         uci: `${m.from}${m.to}${m.promotion ?? ''}`,
         fenBefore: m.before,
         fenAfter: m.after,
-      })),
-      whiteName: whiteMatch?.[1] || '백',
-      blackName: blackMatch?.[1] || '흑',
-      result: resultMatch?.[1] || '*',
-    };
+      }));
+    }
+  } catch {
+    // 폴백으로 토큰 직접 파싱
   }
 
-  const verbose = game.history({ verbose: true });
-  if (verbose.length === 0) {
-    throw new Error('복기할 수순이 없습니다. 최소 1수 이상 포함된 기보를 넣어 주세요.');
+  const stripped = body
+    .replace(/\{[^}]*\}/g, ' ')
+    .replace(/\([^()]*\)/g, ' ')
+    .replace(/\$\d+/g, ' ')
+    .replace(/\b(1-0|0-1|1\/2-1\/2|\*)\b/g, ' ')
+    .trim();
+
+  const tokens = stripped
+    .split(/\s+/)
+    .map((t) => t.replace(/^\d+\.+/, '').replace(/[!?]+$/g, '').trim())
+    .filter((t) => t.length > 0);
+
+  const replay = new Chess();
+  for (let i = 0; i < tokens.length; i++) {
+    try {
+      replay.move(tokens[i]);
+    } catch {
+      break;
+    }
   }
 
-  return {
-    moves: verbose.map((m, idx) => ({
-      moveNumber: Math.floor(idx / 2) + 1,
-      color: m.color,
-      san: m.san,
-      uci: `${m.from}${m.to}${m.promotion ?? ''}`,
-      fenBefore: m.before,
-      fenAfter: m.after,
-    })),
-    whiteName: whiteMatch?.[1] || '백',
-    blackName: blackMatch?.[1] || '흑',
-    result: resultMatch?.[1] || '*',
-  };
+  const verbose = replay.history({ verbose: true });
+  return verbose.map((m, idx) => ({
+    moveNumber: Math.floor(idx / 2) + 1,
+    color: m.color,
+    san: m.san,
+    uci: `${m.from}${m.to}${m.promotion ?? ''}`,
+    fenBefore: m.before,
+    fenAfter: m.after,
+  }));
+}
+
+/**
+ * 외부 PGN 텍스트(단일 또는 다중 대국)를 전부 파싱해 목록으로 반환한다.
+ */
+export function parsePgnGamesForReview(pgnText: string): ParsedReviewGame[] {
+  const trimmed = pgnText.trim();
+  if (!trimmed) {
+    throw new Error('복기할 PGN 기보를 입력해 주세요.');
+  }
+
+  const blocks = splitRawPgnBlocks(trimmed);
+  const games: ParsedReviewGame[] = [];
+
+  for (let i = 0; i < blocks.length; i++) {
+    const block = blocks[i];
+    const moves = parseMovesFromBlock(block.raw, block.body);
+    if (moves.length === 0) continue;
+    const { whiteName, blackName, title } = resolvePlayerNames(block.headers);
+    games.push({
+      index: games.length + 1,
+      title,
+      date: (block.headers.Date ?? '').trim(),
+      opening: (block.headers.Opening ?? '').trim(),
+      whiteName,
+      blackName,
+      result: (block.headers.Result ?? '*').trim(),
+      moves,
+    });
+  }
+
+  if (games.length === 0) {
+    throw new Error('유효한 체스 수순을 찾지 못했습니다. PGN 형식을 확인해 주세요.');
+  }
+
+  return games;
+}
+
+/**
+ * 하위 호환용 단일 게임 파서
+ */
+export function parsePgnForReview(pgnText: string): ParsedReviewGame {
+  return parsePgnGamesForReview(pgnText)[0];
 }
 
 export interface ReviewProgress {
